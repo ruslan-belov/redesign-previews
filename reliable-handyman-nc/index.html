@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reliable Handyman Service, LLC — North Carolina Home Repairs &amp; Remodeling</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700;800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--wood:#241c17;--wood2:#362921;--rust:#c2592a;--brass:#d99b38;--cream:#faf7f2;--card:#ffffff;--ink:#231d19;--muted:#63574f;--line:#e7dfd5}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Work Sans",system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+.wrap{width:min(1120px,100% - 36px);margin-inline:auto}
+header{position:sticky;top:0;z-index:30;background:rgba(250,247,242,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:74px;gap:14px}
+.brand{text-decoration:none;color:var(--wood)}
+.brand strong{display:block;font-family:Bitter,Georgia,serif;font-size:19px;font-weight:800;line-height:1.15}
+.brand small{display:block;font-size:11.5px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+nav{display:flex;align-items:center;gap:22px}
+nav a{text-decoration:none;color:var(--wood);font-weight:600;font-size:14.5px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;border-radius:10px;font-weight:700;font-size:14.5px;text-decoration:none}
+.btn-rust{background:var(--rust);color:#fff}
+.btn-light{background:#fff;color:var(--wood)}
+.btn-outline{border:1px solid rgba(255,255,255,.32);color:#fff}
+
+.hero{background:radial-gradient(620px 360px at 85% 15%,rgba(217,155,56,.22),transparent 62%),linear-gradient(155deg,var(--wood2),var(--wood));color:#fff;padding:78px 0 74px}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.pill{display:inline-block;padding:6px 13px;border-radius:999px;background:rgba(217,155,56,.16);border:1px solid rgba(217,155,56,.38);color:#f3cb7b;font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+h1,h2,h3{font-family:Bitter,Georgia,serif;letter-spacing:-.015em;line-height:1.15;margin:0}
+.hero h1{font-size:clamp(34px,4.8vw,52px);margin:16px 0 18px}
+.hero p{color:#ded4cb;font-size:17px;margin:0 0 28px;max-width:560px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.owner-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:26px}
+.owner-card h3{font-size:20px;color:#f3cb7b;margin-bottom:10px}
+.owner-card p{font-size:14.5px;color:#e7ded6;margin:0 0 14px}
+.badges{display:flex;flex-wrap:wrap;gap:8px}
+.badges span{padding:5px 11px;border-radius:8px;background:rgba(255,255,255,.1);font-size:12.5px;font-weight:600}
+
+section{padding:68px 0}
+.kicker{font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--rust);margin-bottom:8px}
+.sec-head{max-width:650px;margin-bottom:34px}
+.sec-head h2{font-size:clamp(26px,3.6vw,38px);margin-bottom:10px;color:var(--wood)}
+.sec-head p{margin:0;color:var(--muted)}
+
+.svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;font-weight:600;font-size:14.5px;color:var(--wood);display:flex;align-items:center;gap:10px}
+.svc::before{content:"";width:8px;height:8px;border-radius:99px;background:var(--rust);flex:none}
+
+.two-col{display:grid;grid-template-columns:1.1fr .9fr;gap:26px;align-items:stretch}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:30px}
+.panel h3{font-size:22px;margin-bottom:12px;color:var(--wood)}
+.panel p{margin:0 0 12px;color:var(--muted);font-size:15px}
+.pay-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.pay-tags span{padding:7px 13px;border-radius:999px;background:var(--cream);border:1px solid var(--line);font-size:13.5px;font-weight:600;color:var(--wood)}
+
+footer{border-top:1px solid var(--line);padding:26px 0 36px;text-align:center;color:var(--muted);font-size:13px}
+footer a{color:var(--wood)}
+
+@media (max-width:920px){
+  .hero-grid,.svc-grid,.two-col{grid-template-columns:1fr}
+  nav{display:none}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#">
+      <strong>Reliable Handyman Service, LLC</strong>
+      <small>Insured &amp; Bonded · North Carolina</small>
+    </a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#about">About Evelio</a>
+      <a href="#contact">Free Estimate</a>
+      <a class="btn btn-rust" href="tel:7046488248">Call / Text (704) 648-8248</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="pill">Family-Owned Since 2009 · Insured &amp; Bonded</span>
+      <h1>Honest Home Repairs, Remodeling &amp; Construction</h1>
+      <p>From carpentry and certified welding to decks, flooring, drywall, and full remodeling — we come out to give practical suggestions and free estimates tailored to your needs and budget.</p>
+      <div class="actions">
+        <a class="btn btn-rust" href="tel:7046488248">Call or Text (704) 648-8248</a>
+        <a class="btn btn-outline" href="mailto:reliablehandymannc@gmail.com?subject=Free%20Estimate%20Request">Email for Free Estimate</a>
+      </div>
+    </div>
+    <div class="owner-card">
+      <h3>Meet Evelio Robledo</h3>
+      <p>Owner of Reliable Handyman Service in North Carolina since 2009. Certified welder with 12 years of residential and commercial construction experience, including major renovations and bridge work.</p>
+      <div class="badges">
+        <span>Insured &amp; Bonded</span>
+        <span>Certified Welder</span>
+        <span>Free Estimates</span>
+        <span>Family-Owned</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Full Trade Capabilities</div>
+      <h2>Services We Provide</h2>
+      <p>One dependable family-owned crew for interior repairs, exterior builds, and property maintenance.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc">Carpentry</div>
+      <div class="svc">Certified Welding &amp; Metal Work</div>
+      <div class="svc">Interior &amp; Exterior Painting</div>
+      <div class="svc">Home Remodeling</div>
+      <div class="svc">Concrete Installation &amp; Repair</div>
+      <div class="svc">Deck &amp; Porches</div>
+      <div class="svc">Window &amp; Door Installation</div>
+      <div class="svc">Drywall Repair &amp; Texturing</div>
+      <div class="svc">Plumbing &amp; Electrical</div>
+      <div class="svc">Flooring &amp; Hardwood Flooring</div>
+      <div class="svc">Tile Installation &amp; Repair</div>
+      <div class="svc">Fence Installation &amp; Repairs</div>
+      <div class="svc">Demolition &amp; Paving</div>
+      <div class="svc">Gutter Clean-Up &amp; Maintenance</div>
+      <div class="svc">Pressure Washing &amp; Trash Removal</div>
+      <div class="svc">Gardening &amp; Tree Service</div>
+    </div>
+  </div>
+</section>
+
+<section id="about" style="padding-top:0">
+  <div class="wrap two-col">
+    <div class="panel">
+      <div class="kicker">Our Promise</div>
+      <h3>Built on Trust, Loyalty &amp; Respect</h3>
+      <p>My wife and I work around the clock to make sure every detail is covered and every client is treated with honesty and respect. We aim for 100% satisfaction and long-term relationships with North Carolina homeowners.</p>
+      <p><strong>Forms of Payment Accepted:</strong></p>
+      <div class="pay-tags">
+        <span>Cash</span><span>Checks</span><span>PayPal</span><span>Credit or Debit (service charge applies)</span>
+      </div>
+    </div>
+    <div class="panel" id="contact" style="background:var(--wood);color:#fff;border-color:var(--wood)">
+      <div class="kicker" style="color:#f3cb7b">Request a Free Estimate</div>
+      <h3 style="color:#fff">Let's Talk About Your Project</h3>
+      <p style="color:#ded4cb">Call, text, or email us with your repair or remodeling list — we'll come out and provide a free estimate based on your goals and budget.</p>
+      <p style="margin:18px 0 8px"><a style="color:#f3cb7b;font-family:Bitter,serif;font-size:26px;font-weight:800;text-decoration:none" href="tel:7046488248">(704) 648-8248</a></p>
+      <p style="margin:0 0 20px"><a style="color:#fff" href="mailto:reliablehandymannc@gmail.com">reliablehandymannc@gmail.com</a></p>
+      <a class="btn btn-rust" href="tel:7046488248">Call or Text Now</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">Redesign Preview for Reliable Handyman Service, LLC · Built by Ruslan Belov (<a href="https://ruslan-belov.github.io">ruslan-belov.github.io</a>)</div>
+</footer>
+</body>
+</html>

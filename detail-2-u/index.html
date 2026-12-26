@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Detail 2 U — Auto Detailing &amp; Paint Correction | Meridian &amp; Boise, ID</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0d10;--surface:#13171d;--surface2:#1b212a;--line:#262e3a;--text:#f3f5f8;--muted:#9aa5b5;--gold:#f5a623;--gold2:#ffc861;--ink:#0b0d10}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+.wrap{width:min(1140px,100% - 36px);margin-inline:auto}
+a{color:inherit}
+.topbar{background:#06080a;border-bottom:1px solid var(--line);font-size:13px;color:var(--muted)}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:9px 0;flex-wrap:wrap}
+.topbar a{text-decoration:none;color:var(--gold2);font-weight:600}
+header.nav{position:sticky;top:0;z-index:40;background:rgba(11,13,16,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand-mark{width:40px;height:40px;border-radius:10px;background:linear-gradient(135deg,var(--gold),#c97b06);color:var(--ink);display:grid;place-items:center;font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:17px}
+.brand strong{display:block;font-family:"Space Grotesk",sans-serif;font-size:18px;letter-spacing:-.01em}
+.brand small{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.nav nav{display:flex;gap:24px;align-items:center}
+.nav nav a{text-decoration:none;font-size:14.5px;font-weight:500;color:#d6dce6}
+.nav nav a:hover{color:var(--gold2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;border-radius:10px;font-weight:700;font-size:14.5px;text-decoration:none;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn-gold{background:var(--gold);color:var(--ink)}
+.btn-gold:hover{background:var(--gold2)}
+.btn-ghost{border:1px solid var(--line);background:var(--surface);color:var(--text)}
+.btn-ghost:hover{border-color:var(--gold)}
+
+.hero{position:relative;padding:78px 0 72px;background:radial-gradient(700px 380px at 85% 5%,rgba(245,166,35,.22),transparent 62%),linear-gradient(180deg,#10141a 0%,var(--bg) 100%);border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:42px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:6px 13px;border-radius:999px;background:rgba(245,166,35,.12);border:1px solid rgba(245,166,35,.32);color:var(--gold2);font-size:12.5px;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+h1,h2,h3{font-family:"Space Grotesk",sans-serif;letter-spacing:-.02em;line-height:1.12;margin:0}
+.hero h1{font-size:clamp(34px,5vw,56px);margin:18px 0 18px}
+.hero h1 span{color:var(--gold)}
+.hero p.lead{font-size:17.5px;color:#c3ccd8;margin:0 0 28px;max-width:560px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.stat-card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:26px}
+.stat-card h3{font-size:15px;text-transform:uppercase;letter-spacing:.1em;color:var(--gold2);margin-bottom:16px}
+.facts{display:grid;gap:14px}
+.fact{display:flex;justify-content:space-between;gap:12px;padding-bottom:12px;border-bottom:1px solid var(--line);font-size:14.5px}
+.fact:last-child{border-bottom:0;padding-bottom:0}
+.fact span{color:var(--muted)}
+.fact strong{text-align:right;color:var(--text)}
+
+section{padding:72px 0}
+.sec-head{max-width:650px;margin-bottom:38px}
+.kicker{font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.sec-head h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:10px}
+.sec-head p{margin:0;color:var(--muted);font-size:16px}
+
+.pkg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.pkg{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:28px;display:flex;flex-direction:column}
+.pkg.featured{border-color:var(--gold);background:linear-gradient(180deg,rgba(245,166,35,.08),var(--surface) 45%)}
+.pkg-badge{font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gold2);margin-bottom:8px}
+.pkg h3{font-size:24px;margin-bottom:6px}
+.price{font-family:"Space Grotesk",sans-serif;font-size:38px;font-weight:700;color:var(--gold);margin:10px 0 18px}
+.price small{font-size:13px;font-weight:500;color:var(--muted)}
+.pkg ul{margin:0 0 24px;padding:0;list-style:none;display:grid;gap:9px;font-size:14px;color:#cfd6e1;flex:1}
+.pkg li{padding-left:18px;position:relative}
+.pkg li::before{content:"✓";position:absolute;left:0;color:var(--gold);font-weight:700}
+
+.upgrades{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.up{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14.5px}
+.up strong{color:var(--gold2);white-space:nowrap}
+
+.about-band{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
+.box{background:var(--surface2);border:1px solid var(--line);border-radius:16px;padding:26px}
+.box h3{font-size:21px;margin-bottom:10px}
+.box p{margin:0 0 12px;color:#c3ccd8;font-size:15px}
+.box p:last-child{margin-bottom:0}
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.areas span{padding:6px 12px;border-radius:999px;background:var(--bg);border:1px solid var(--line);font-size:13px;color:#d6dce6}
+
+.contact-card{background:linear-gradient(135deg,#181f29,#11151c);border:1px solid var(--line);border-radius:20px;padding:38px;display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center}
+.contact-card h2{font-size:clamp(26px,3.2vw,36px);margin-bottom:12px}
+.contact-card p{color:#c3ccd8;margin:0 0 20px}
+.contact-list{display:grid;gap:14px;font-size:15px}
+.contact-list div{background:rgba(11,13,16,.65);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.contact-list small{display:block;font-size:11.5px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:3px}
+.contact-list a{text-decoration:none;color:var(--gold2);font-weight:600}
+
+footer{border-top:1px solid var(--line);padding:26px 0 36px;color:var(--muted);font-size:13px;text-align:center}
+footer a{color:#cfd6e1}
+
+@media (max-width:920px){
+  .hero-grid,.pkg-grid,.two-col,.contact-card,.upgrades{grid-template-columns:1fr}
+  .nav nav{display:none}
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="wrap">
+    <span>2435 E. Commercial St. Suite 110, Meridian, ID 83642 · Mobile &amp; In-Shop Service</span>
+    <span>Call <a href="tel:2084401780">(208) 440-1780</a> · Toll Free <a href="tel:8888929692">(888) 892-9692</a></span>
+  </div>
+</div>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#">
+      <div class="brand-mark">D2U</div>
+      <div><strong>Detail 2 U</strong><small>Treasure Valley Car Care Since 1998</small></div>
+    </a>
+    <nav>
+      <a href="#packages">Packages</a>
+      <a href="#upgrades">Upgrades</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="btn btn-gold" href="tel:2084401780">Call (208) 440-1780</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="pill">Car Care Experts Since 1998 · Meridian &amp; Boise</span>
+      <h1>Mobile &amp; In-Shop <span>Auto Detailing</span> Across Treasure Valley</h1>
+      <p class="lead">From express touch-ups to 3-stage paint correction, Detail 2 U delivers certified detailing for autos, boats, RVs, and aircraft — at our Meridian facility or right at your home or office.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="tel:2084401780">Book by Phone: (208) 440-1780</a>
+        <a class="btn btn-ghost" href="mailto:sales@detail2u.com?subject=Detailing%20Appointment%20Request">Email sales@detail2u.com</a>
+      </div>
+    </div>
+    <div class="stat-card">
+      <h3>Quick Shop Details</h3>
+      <div class="facts">
+        <div class="fact"><span>Experience</span><strong>Since 1998</strong></div>
+        <div class="fact"><span>Service Options</span><strong>Meridian Shop + Mobile</strong></div>
+        <div class="fact"><span>Products</span><strong>Meguiar's Professional Line</strong></div>
+        <div class="fact"><span>Specialty</span><strong>Paint Correction &amp; Eco-Safe</strong></div>
+        <div class="fact"><span>Direct Phone</span><strong>(208) 440-1780</strong></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="packages">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Transparent Detailing Packages</div>
+      <h2>Choose the Level of Care Your Vehicle Needs</h2>
+      <p>Prices can vary depending on the size and condition of your vehicle. Available at our Meridian shop or via mobile service.</p>
+    </div>
+    <div class="pkg-grid">
+      <article class="pkg">
+        <div class="pkg-badge">Express Refresh</div>
+        <h3>The "Touch Up"</h3>
+        <div class="price">$99.00</div>
+        <ul>
+          <li>Complete thorough vacuum &amp; light upholstery/carpet cleaning</li>
+          <li>1-stage leather clean &amp; condition</li>
+          <li>Express clean gauges, buttons, knobs, vents, vinyl &amp; trim</li>
+          <li>Professional hand wash, clay &amp; paint decontamination</li>
+          <li>1-stage polish &amp; Carnauba wax paint protection</li>
+          <li>Clean door jambs, tires, wheels &amp; streak-free glass</li>
+          <li>Vehicle Inspection Report</li>
+        </ul>
+        <a class="btn btn-ghost" href="mailto:sales@detail2u.com?subject=The%20Touch%20Up%20Package%20Inquiry">Request "Touch Up"</a>
+      </article>
+      <article class="pkg featured">
+        <div class="pkg-badge">Most Popular</div>
+        <h3>The "Classic"</h3>
+        <div class="price">$165.00</div>
+        <ul>
+          <li>Thorough vacuum of every nook &amp; cranny</li>
+          <li>Ultra-plush upholstery &amp; carpet cleaning + deodorize</li>
+          <li>2-stage leather clean &amp; condition</li>
+          <li>Full dash, gauges, vents, vinyl, plastic &amp; trim clean</li>
+          <li>Hand wash, clay &amp; paint decontamination</li>
+          <li>2-stage polish for high-gloss paint reflection</li>
+          <li>Durable polymer paint protection &amp; photos/inspection report</li>
+        </ul>
+        <a class="btn btn-gold" href="mailto:sales@detail2u.com?subject=The%20Classic%20Package%20Inquiry">Request "Classic"</a>
+      </article>
+      <article class="pkg">
+        <div class="pkg-badge">Full Restoration</div>
+        <h3>The "Premier"</h3>
+        <div class="price">$265.00</div>
+        <ul>
+          <li>Specialized interior deep extraction cleaning process</li>
+          <li>Leather treatment + carpet, fabric, vinyl &amp; rubber protection</li>
+          <li>Paint technology evaluation &amp; specialized decontamination</li>
+          <li>3-stage paint defect restoration &amp; scratch/blemish repair</li>
+          <li>3-stage reflection polishing + 1-step paint jeweling</li>
+          <li>Durable polymer paint protection &amp; plastic moisturizing</li>
+          <li>Complete hand wheel polishing &amp; sealant + full report</li>
+        </ul>
+        <a class="btn btn-ghost" href="mailto:sales@detail2u.com?subject=The%20Premier%20Package%20Inquiry">Request "Premier"</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="upgrades" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Add-On Upgrades</div>
+      <h2>Targeted Restoration &amp; Protection</h2>
+    </div>
+    <div class="upgrades">
+      <div class="up"><span>Fabric &amp; Upholstery Protectant</span><strong>From $40</strong></div>
+      <div class="up"><span>Permanent Paint Coatings</span><strong>From $300</strong></div>
+      <div class="up"><span>Ozone Permanent Odor Removal</span><strong>From $50</strong></div>
+      <div class="up"><span>Headlight Restoration</span><strong>From $50 / light</strong></div>
+      <div class="up"><span>Black Trim Restoration</span><strong>From $75</strong></div>
+      <div class="up"><span>Windshield Chip Repair</span><strong>From $50</strong></div>
+      <div class="up"><span>Overspray Removal</span><strong>From $200</strong></div>
+      <div class="up"><span>Wheel Polishing</span><strong>From $25 / wheel</strong></div>
+      <div class="up"><span>Rag Top Clean &amp; Seal</span><strong>From $50</strong></div>
+      <div class="up"><span>Paint Sealant</span><strong>From $150</strong></div>
+      <div class="up"><span>Water Spot Removal</span><strong>From $50</strong></div>
+      <div class="up"><span>Oxidation Removal</span><strong>Onsite Estimate</strong></div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="about-band">
+  <div class="wrap two-col">
+    <div class="box">
+      <h3>Why Treasure Valley Drivers Choose Detail 2 U</h3>
+      <p>Based in Meridian, Idaho, Detail 2 U is a full-service auto detailing and reconditioning company serving drivers since 1998. We work on autos, boats, RVs, and aircraft using the Meguiar's professional chemical line and eco-friendly water-conservation cleaning systems.</p>
+      <p>Contracted detailer for Auto Club Speedway with detailing experience for NASCAR and IndyCar vehicles — bringing track-level standards to every local appointment.</p>
+    </div>
+    <div class="box">
+      <h3>Areas Served Across the Treasure Valley</h3>
+      <p>Visit our Meridian shop or request convenient mobile detailing right at your home or office.</p>
+      <div class="areas">
+        <span>Boise</span><span>Meridian</span><span>Eagle</span><span>Nampa</span><span>Star</span><span>Kuna</span><span>Middleton</span><span>Caldwell</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact-card">
+      <div>
+        <div class="kicker">Get On the Books</div>
+        <h2>Ready for a Showroom Finish?</h2>
+        <p>Call or email with your vehicle's make, model, color, preferred package, and requested day and time.</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="tel:2084401780">Call (208) 440-1780</a>
+          <a class="btn btn-ghost" href="mailto:sales@detail2u.com">Email sales@detail2u.com</a>
+        </div>
+      </div>
+      <div class="contact-list">
+        <div><small>Shop Location</small>2435 E. Commercial St. Suite 110, Meridian, ID 83642</div>
+        <div><small>Phone &amp; Toll Free</small><a href="tel:2084401780">(208) 440-1780</a> &nbsp;·&nbsp; <a href="tel:8888929692">(888) 892-9692</a></div>
+        <div><small>Email</small><a href="mailto:sales@detail2u.com">sales@detail2u.com</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">Redesign Preview for Detail 2 U · Built by Ruslan Belov (<a href="https://ruslan-belov.github.io">ruslan-belov.github.io</a>)</div>
+</footer>
+</body>
+</html>

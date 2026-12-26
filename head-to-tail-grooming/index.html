@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Head to Tail Professional Grooming — Fairfield, CT</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,600;0,700;1,600&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--sage:#3f6251;--sage2:#527a66;--oat:#fbf9f5;--blush:#f1e8df;--card:#ffffff;--ink:#232c27;--muted:#5c6962;--line:#e5e0d8}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Nunito Sans",system-ui,sans-serif;background:var(--oat);color:var(--ink);line-height:1.65}
+.wrap{width:min(1060px,100% - 36px);margin-inline:auto}
+header{position:sticky;top:0;z-index:30;background:rgba(251,249,245,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:74px;gap:14px}
+.brand{text-decoration:none;color:var(--sage)}
+.brand strong{display:block;font-family:Lora,Georgia,serif;font-size:20px;font-weight:700;line-height:1.15}
+.brand small{display:block;font-size:11.5px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+nav{display:flex;align-items:center;gap:22px}
+nav a{text-decoration:none;color:var(--ink);font-weight:600;font-size:14.5px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;border-radius:999px;font-weight:700;font-size:14.5px;text-decoration:none}
+.btn-sage{background:var(--sage);color:#fff}
+.btn-soft{background:#fff;border:1px solid var(--line);color:var(--ink)}
+
+.hero{padding:76px 0 70px;background:radial-gradient(640px 360px at 85% 15%,rgba(82,122,102,.12),transparent 62%),linear-gradient(180deg,var(--blush) 0%,var(--oat) 100%);border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.tag{display:inline-block;padding:6px 14px;border-radius:999px;background:#e4efe9;color:var(--sage);font-size:12.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase}
+h1,h2,h3{font-family:Lora,Georgia,serif;line-height:1.18;margin:0}
+.hero h1{font-size:clamp(34px,4.8vw,50px);margin:16px 0 18px;color:var(--ink)}
+.hero p{color:var(--muted);font-size:17px;margin:0 0 26px;max-width:560px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.bio-card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px;box-shadow:0 12px 30px rgba(35,44,39,.05)}
+.bio-card h3{font-size:21px;color:var(--sage);margin-bottom:10px}
+.bio-card p{margin:0 0 12px;font-size:14.5px;color:var(--muted)}
+.bio-card p:last-child{margin-bottom:0}
+
+section{padding:66px 0}
+.kicker{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--sage);margin-bottom:8px}
+.sec-head{max-width:640px;margin-bottom:32px}
+.sec-head h2{font-size:clamp(26px,3.5vw,36px);margin-bottom:10px}
+.sec-head p{margin:0;color:var(--muted)}
+
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px}
+.card h3{font-size:22px;color:var(--sage);margin-bottom:12px}
+.card p{color:var(--muted);font-size:15px;margin:0 0 12px}
+.menu{display:grid;gap:12px;margin-top:10px}
+.menu-row{display:flex;justify-content:space-between;gap:14px;padding-bottom:12px;border-bottom:1px solid var(--line);font-size:15px}
+.menu-row:last-child{border-bottom:0;padding-bottom:0}
+.menu-row strong{color:var(--sage);white-space:nowrap}
+.menu-row small{display:block;color:var(--muted);font-size:13px}
+
+.appt-band{background:var(--sage);color:#fff;border-radius:22px;padding:38px;display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:center}
+.appt-band h2{font-size:clamp(24px,3.2vw,34px);margin-bottom:10px}
+.appt-band p{margin:0;color:#dfece5}
+.appt-info{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:22px;font-size:15px;display:grid;gap:10px}
+.appt-info a{color:#fff;font-weight:700}
+
+footer{border-top:1px solid var(--line);padding:26px 0 36px;text-align:center;color:var(--muted);font-size:13px}
+footer a{color:var(--sage)}
+
+@media (max-width:900px){
+  .hero-grid,.two-col,.appt-band{grid-template-columns:1fr}
+  nav{display:none}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#">
+      <strong>Head to Tail Grooming</strong>
+      <small>Fairfield, Connecticut · Est. 2007</small>
+    </a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#appointments">Appointments</a>
+      <a class="btn btn-sage" href="mailto:qphantran@gmail.com?subject=Grooming%20Appointment%20Request">Email to Book</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="tag">16+ Years in Fairfield · Gentle, Calm Care</span>
+      <h1>The Kindest Dog Grooming Salon in Fairfield</h1>
+      <p>Head to Tail Professional Grooming is a small, peaceful salon dedicated to providing patient, attentive grooming for local dogs for over 16 years. We welcome a small number of new canine clients each month.</p>
+      <div class="actions">
+        <a class="btn btn-sage" href="mailto:qphantran@gmail.com?subject=Grooming%20Appointment%20Request">Request an Appointment</a>
+        <a class="btn btn-soft" href="#services">View Services &amp; Add-Ons</a>
+      </div>
+    </div>
+    <div class="bio-card">
+      <h3>Meet Quynh Rodriguez</h3>
+      <p>Owner and groomer at Head to Tail since 2007 and a Fairfield resident since 2006. Previously an occupational therapist in NYC for 10 years and a certified Reiki Master (Jiiva Yoga).</p>
+      <p><em>"Safe and successful grooming is only possible if a dog allows it. I strive to create an atmosphere of peace and safety where every dog receives my best attention and care."</em></p>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Grooming Menu</div>
+      <h2>Thoughtful Grooming Tailored to Your Dog</h2>
+      <p>Prices vary depending on breed, size, haircut difficulty, behavior, coat condition, and overall time spent with your dog.</p>
+    </div>
+    <div class="two-col">
+      <article class="card">
+        <h3>Basic Grooming</h3>
+        <p>Every full grooming session includes a gentle bath, brush-out, and haircut or trimming — plus these essentials included at no extra charge:</p>
+        <div class="menu">
+          <div class="menu-row"><span>Blueberry Facial</span><strong>Included</strong></div>
+          <div class="menu-row"><span>Nail Clipping</span><strong>Included</strong></div>
+          <div class="menu-row"><span>Ear Cleaning</span><strong>Included</strong></div>
+          <div class="menu-row"><span>De-Matting<small>We do not de-mat beyond 10 minutes for your dog's comfort</small></span><strong>Free (up to 10 min)</strong></div>
+        </div>
+        <p style="margin-top:14px;font-size:13.5px"><em>Note: We do not offer hand-stripping services at this time.</em></p>
+      </article>
+      <article class="card">
+        <h3>Additional Services</h3>
+        <div class="menu">
+          <div class="menu-row"><span>Walk-In Nail Trimming<small>Please email or call ahead for availability</small></span><strong>$8 – $12</strong></div>
+          <div class="menu-row"><span>Teeth Brushing</span><strong>$5</strong></div>
+          <div class="menu-row"><span>Flea &amp; Tick Treatment<small>Please let us know ASAP if you suspect fleas</small></span><strong>$10 – $15 extra</strong></div>
+          <div class="menu-row"><span>Anal Sacs Expression<small>Only recommended if advised by your veterinarian</small></span><strong>$15</strong></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="appointments" style="padding-top:0">
+  <div class="wrap">
+    <div class="appt-band">
+      <div>
+        <div class="kicker" style="color:#d4ece0">By Appointment Only</div>
+        <h2>Book Your Dog's Next Visit</h2>
+        <p>Because availability is limited for our loyal Fairfield clients, pre-booking is highly encouraged. Email us your dog's name, breed, age, mobile phone number, and preferred date &amp; time.</p>
+      </div>
+      <div class="appt-info">
+        <div><strong>Email to Book:</strong><br><a href="mailto:qphantran@gmail.com">qphantran@gmail.com</a></div>
+        <div><strong>Address:</strong><br>416 Old Stratfield Rd, Fairfield, CT 06825</div>
+        <div><strong>Hours:</strong> By appointment only</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">Redesign Preview for Head to Tail Professional Grooming · Built by Ruslan Belov (<a href="https://ruslan-belov.github.io">ruslan-belov.github.io</a>)</div>
+</footer>
+</body>
+</html>

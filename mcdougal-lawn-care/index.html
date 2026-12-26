@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>McDougal &amp; Sons Lawn Care — West Des Moines &amp; Greater Des Moines Metro</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--green:#14452f;--green2:#1e6344;--lime:#84cc16;--cream:#f7f8f3;--card:#ffffff;--ink:#13231b;--muted:#4d6157;--line:#dce5de}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Plus Jakarta Sans",system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+.wrap{width:min(1080px,100% - 36px);margin-inline:auto}
+header{position:sticky;top:0;z-index:30;background:rgba(247,248,243,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:74px;gap:14px}
+.brand{text-decoration:none;color:var(--green)}
+.brand strong{display:block;font-family:Fraunces,Georgia,serif;font-size:20px;font-weight:800;line-height:1.1}
+.brand small{display:block;font-size:11.5px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+nav{display:flex;align-items:center;gap:22px}
+nav a{text-decoration:none;color:var(--green);font-weight:600;font-size:14.5px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;border-radius:11px;font-weight:700;font-size:14.5px;text-decoration:none}
+.btn-green{background:var(--green);color:#fff}
+.btn-lime{background:var(--lime);color:#102914}
+.btn-outline{border:1px solid rgba(255,255,255,.32);color:#fff}
+
+.hero{background:radial-gradient(650px 360px at 85% 10%,rgba(132,204,22,.22),transparent 60%),linear-gradient(155deg,var(--green2),var(--green));color:#fff;padding:78px 0 74px}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.tag{display:inline-block;padding:6px 13px;border-radius:999px;background:rgba(132,204,22,.16);border:1px solid rgba(132,204,22,.38);color:#d9f99d;font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;letter-spacing:-.02em;line-height:1.12;margin:0}
+.hero h1{font-size:clamp(34px,5vw,54px);margin:16px 0 18px}
+.hero p{color:#d7e7dd;font-size:17px;margin:0 0 28px;max-width:560px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.story-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:26px}
+.story-card h3{font-size:20px;color:#d9f99d;margin-bottom:10px}
+.story-card p{font-size:14.5px;color:#e3f0e7;margin:0}
+
+section{padding:68px 0}
+.kicker{font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--green2);margin-bottom:8px}
+.sec-head{max-width:640px;margin-bottom:34px}
+.sec-head h2{font-size:clamp(26px,3.6vw,38px);margin-bottom:10px;color:var(--green)}
+.sec-head p{margin:0;color:var(--muted)}
+
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.card h3{font-size:19px;color:var(--green);margin-bottom:8px}
+.card p{margin:0;color:var(--muted);font-size:14.5px}
+
+.split{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chips span{padding:6px 12px;border-radius:999px;background:#eaf2ec;color:var(--green);font-size:13.5px;font-weight:600}
+
+.contact-band{background:var(--green);color:#fff;border-radius:20px;padding:38px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.contact-band h2{font-size:clamp(24px,3.2vw,34px);margin-bottom:8px}
+.contact-band p{margin:0;color:#d7e7dd}
+
+footer{border-top:1px solid var(--line);padding:26px 0 36px;text-align:center;color:var(--muted);font-size:13px}
+footer a{color:var(--green)}
+
+@media (max-width:900px){
+  .hero-grid,.grid-4,.split{grid-template-columns:1fr}
+  nav{display:none}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#">
+      <strong>McDougal &amp; Sons Lawn Care</strong>
+      <small>West Des Moines, Iowa · Est. 2009</small>
+    </a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#areas">Metro Area</a>
+      <a href="#contact">Get a Quote</a>
+      <a class="btn btn-green" href="tel:5159916644">Call 515-991-6644</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="tag">Established 2009 · Residential &amp; Commercial</span>
+      <h1>Sharp, Dependable Lawn Care Across Greater Des Moines</h1>
+      <p>McDougal &amp; Sons focuses exclusively on professional mowing, string trimming, edging, and blower cleanup — delivering consistent quality at a competitive rate for homes and businesses.</p>
+      <div class="actions">
+        <a class="btn btn-lime" href="tel:5159916644">Call for a Quote: 515-991-6644</a>
+        <a class="btn btn-outline" href="mailto:mcdougalandsons@gmail.com?subject=Lawn%20Care%20Quote%20Request">Email Us</a>
+      </div>
+    </div>
+    <div class="story-card">
+      <h3>Our Family Story</h3>
+      <p>Started in 2009 to help the "sons" pay for Des Moines Oak Leafs club hockey — and later college — McDougal &amp; Sons has grown to care for thousands of lawns and serves as a trusted residential mowing partner for one of Central Iowa's largest lawn &amp; landscaping companies.</p>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Focused Craftsmanship</div>
+      <h2>What Every Lawn Visit Includes</h2>
+      <p>Our narrow focus on weekly maintenance lets us deliver outstanding quality at a competitive rate.</p>
+    </div>
+    <div class="grid-4">
+      <article class="card"><h3>Lawn Mowing</h3><p>Clean, even cuts for residential yards and commercial properties across the metro.</p></article>
+      <article class="card"><h3>String Trimming</h3><p>Detail trimming along fences, trees, beds, and tight corners.</p></article>
+      <article class="card"><h3>Crisp Edging</h3><p>Defined borders along sidewalks, driveways, and curbs.</p></article>
+      <article class="card"><h3>Blower Cleanup</h3><p>Complete cleanup of walkways, patios, and drives before we leave.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="areas" style="padding-top:0">
+  <div class="wrap split">
+    <div class="card">
+      <div class="kicker">Service Area</div>
+      <h3>Greater Des Moines Metro</h3>
+      <div class="chips">
+        <span>Altoona</span><span>Ankeny</span><span>Clive</span><span>Des Moines</span><span>Grimes</span><span>Johnston</span><span>Urbandale</span><span>Waukee</span><span>West Des Moines</span><span>Windsor Heights</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="kicker">Additional Lawn Care</div>
+      <h3>Partnered Full-Service Coverage</h3>
+      <p style="margin-top:10px">For other lawn care needs beyond mowing, we partner with one of Central Iowa's largest lawn &amp; landscaping companies so you can get just about any lawn care product or service you need.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="contact-band">
+      <div>
+        <h2>Call Us Now for a Lawn Care Quote</h2>
+        <p>606 76th Street, West Des Moines, IA 50266 · <a style="color:#d9f99d" href="mailto:mcdougalandsons@gmail.com">mcdougalandsons@gmail.com</a></p>
+      </div>
+      <div class="actions">
+        <a class="btn btn-lime" href="tel:5159916644">515-991-6644</a>
+        <a class="btn btn-outline" href="mailto:mcdougalandsons@gmail.com">Email Quote Request</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">Redesign Preview for McDougal &amp; Sons Lawn Care · Built by Ruslan Belov (<a href="https://ruslan-belov.github.io">ruslan-belov.github.io</a>)</div>
+</footer>
+</body>
+</html>
