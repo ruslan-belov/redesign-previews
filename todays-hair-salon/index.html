@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Today's Hair Salon — Hair Cuts, Color &amp; Eyebrow Waxing | College Park, MD</title>
+<meta name="description" content="Family-owned hair salon on Route One in College Park, MD, serving the University of Maryland community for over 22 years. Men's cuts from $18, women's cuts from $25. Walk-ins welcome. Call (301) 277-4861.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ivory:#faf6ef;--cream:#f3ebdf;--sand:#e9dccb;--espresso:#2b2320;--espresso2:#3a2f2a;--ink:#332a26;--muted:#75675e;--gold:#b08d57;--gold2:#c9a86f;--sage:#8a9a7b;--sage-soft:#e6ebdf;--line:#e4d8c8;--white:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Jost,system-ui,-apple-system,"Segoe UI",sans-serif;font-weight:400;color:var(--ink);background:var(--ivory);line-height:1.65;-webkit-font-smoothing:antialiased}
+svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;font-weight:500;line-height:1.08;margin:0;letter-spacing:.005em}
+.wrap{width:min(1140px,100% - 40px);margin-inline:auto}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:12px;font-weight:500;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
+.eyebrow::before,.eyebrow::after{content:"";width:28px;height:1px;background:var(--gold)}
+.eyebrow.left::before{display:none}
+.eyebrow.left::after{display:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 26px;border-radius:999px;font-weight:500;font-size:15px;letter-spacing:.04em;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .15s ease,background .15s ease,color .15s ease;font-family:inherit}
+.btn:hover{transform:translateY(-1px)}
+.btn svg{width:17px;height:17px;flex:none}
+.btn-dark{background:var(--espresso);color:var(--ivory)}
+.btn-dark:hover{background:var(--espresso2)}
+.btn-gold{background:var(--gold);color:#fff}
+.btn-gold:hover{background:var(--gold2)}
+.btn-line{border-color:var(--espresso);color:var(--espresso)}
+.btn-line:hover{background:var(--espresso);color:var(--ivory)}
+.btn-light{border-color:rgba(250,246,239,.5);color:var(--ivory)}
+.btn-light:hover{background:rgba(250,246,239,.1)}
+
+.topbar{background:var(--espresso);color:#e6dccf;font-size:13px;letter-spacing:.03em}
+.topbar .wrap{display:flex;justify-content:center;gap:8px 28px;padding:8px 0;flex-wrap:wrap}
+.topbar a,.topbar span{display:inline-flex;align-items:center;gap:7px;text-decoration:none}
+.topbar svg{width:14px;height:14px;color:var(--gold2);flex:none}
+
+header.nav{position:sticky;top:0;z-index:50;background:rgba(250,246,239,.93);backdrop-filter:saturate(150%) blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:80px;gap:20px}
+.brand{text-decoration:none;display:flex;flex-direction:column;line-height:1}
+.brand strong{font-family:"Cormorant Garamond",Georgia,serif;font-size:30px;font-weight:600;color:var(--espresso);letter-spacing:.01em}
+.brand small{font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-top:5px;font-weight:500}
+.nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+.nav ul a{text-decoration:none;font-weight:400;font-size:15px;letter-spacing:.06em;color:var(--espresso)}
+.nav ul a:hover{color:var(--gold)}
+.nav .cta{padding:11px 20px;font-size:14px}
+.menu-btn{display:none;background:none;border:0;padding:8px;color:var(--espresso);cursor:pointer}
+
+.hero{position:relative;overflow:hidden;background:var(--ivory)}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;padding:88px 0 92px}
+.hero h1{font-size:clamp(46px,6.4vw,82px);color:var(--espresso);margin:20px 0 20px}
+.hero h1 em{font-style:italic;color:var(--gold)}
+.hero p.lead{font-size:18px;color:var(--muted);max-width:520px;margin:0 0 30px;font-weight:300}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.hero-meta{display:flex;gap:26px;flex-wrap:wrap;margin-top:34px;padding-top:24px;border-top:1px solid var(--line)}
+.hero-meta div small{display:block;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:500}
+.hero-meta div span,.hero-meta div a{font-size:15.5px;color:var(--espresso);text-decoration:none}
+
+.hero-art{position:relative;aspect-ratio:4/5;max-width:440px;width:100%;margin-left:auto}
+.arch{position:absolute;inset:0;border-radius:220px 220px 18px 18px;background:linear-gradient(165deg,var(--espresso2),var(--espresso));overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--ivory);text-align:center;padding:40px}
+.arch::before{content:"";position:absolute;inset:14px;border:1px solid rgba(201,168,111,.45);border-radius:206px 206px 10px 10px}
+.arch .mono{font-family:"Cormorant Garamond",Georgia,serif;font-size:120px;line-height:1;color:var(--gold2);font-style:italic}
+.arch .t{font-family:"Cormorant Garamond",Georgia,serif;font-size:34px;margin-top:10px}
+.arch .s{font-size:11.5px;letter-spacing:.3em;text-transform:uppercase;color:#d8c7ad;margin-top:10px}
+.arch .rule{width:60px;height:1px;background:var(--gold);margin:22px 0}
+.arch .yrs{font-size:14px;color:#e6dccf;letter-spacing:.06em}
+.badge{position:absolute;left:-22px;bottom:44px;background:var(--ivory);border:1px solid var(--line);border-radius:999px;padding:12px 20px;box-shadow:0 18px 40px -24px rgba(43,35,32,.5);display:flex;align-items:center;gap:10px;font-size:14px;color:var(--espresso)}
+.badge svg{width:18px;height:18px;color:var(--sage)}
+
+section{padding:88px 0}
+.sec-head{max-width:660px;margin:0 auto 48px;text-align:center}
+.sec-head h2{font-size:clamp(36px,4.4vw,54px);margin:14px 0 12px;color:var(--espresso)}
+.sec-head p{margin:0;color:var(--muted);font-size:17px;font-weight:300}
+
+.services{background:var(--cream)}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.svc{background:var(--ivory);border:1px solid var(--line);border-radius:18px;padding:34px 30px;display:flex;flex-direction:column;position:relative}
+.svc .ic{width:54px;height:54px;border-radius:50%;border:1px solid var(--gold);color:var(--gold);display:grid;place-items:center;margin-bottom:22px}
+.svc .ic svg{width:26px;height:26px}
+.svc h3{font-size:32px;color:var(--espresso);margin-bottom:10px}
+.svc p{margin:0 0 22px;color:var(--muted);font-size:15.5px;font-weight:300}
+.price{margin-top:auto;padding-top:18px;border-top:1px solid var(--line);display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.price small{font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.price strong{font-family:"Cormorant Garamond",Georgia,serif;font-size:38px;color:var(--gold);font-weight:600;line-height:1}
+.svc .incl{margin-top:8px;font-size:13.5px;color:var(--muted)}
+.walkin{margin:34px auto 0;max-width:640px;text-align:center;background:var(--sage-soft);border-radius:999px;padding:12px 24px;color:#4d5a43;font-size:15.5px;display:flex;align-items:center;justify-content:center;gap:10px}
+.walkin svg{width:18px;height:18px;flex:none}
+
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.about-grid h2{font-size:clamp(36px,4.4vw,54px);color:var(--espresso);margin:14px 0 18px}
+.about-grid p{color:var(--muted);font-weight:300;font-size:16.5px;margin:0 0 16px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
+.stat{border-top:1px solid var(--gold);padding-top:12px}
+.stat strong{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-size:34px;color:var(--espresso);line-height:1.1;font-weight:600}
+.stat span{font-size:13px;color:var(--muted);letter-spacing:.04em}
+.team-card{background:var(--espresso);color:var(--ivory);border-radius:22px;padding:40px 36px;position:relative;overflow:hidden}
+.team-card::after{content:"";position:absolute;right:-70px;top:-70px;width:220px;height:220px;border-radius:50%;border:1px solid rgba(201,168,111,.35)}
+.team-card h3{font-size:34px;margin-bottom:6px}
+.team-card p{color:#d8c7ad;font-weight:300;margin:0 0 24px;font-size:15px}
+.team{display:flex;flex-wrap:wrap;gap:12px}
+.member{display:flex;align-items:center;gap:10px;padding:8px 16px 8px 8px;border-radius:999px;border:1px solid rgba(201,168,111,.4);font-size:15px;letter-spacing:.04em}
+.member i{font-style:normal;width:32px;height:32px;border-radius:50%;background:rgba(201,168,111,.2);color:var(--gold2);display:grid;place-items:center;font-family:"Cormorant Garamond",Georgia,serif;font-size:18px}
+
+.reviews{background:var(--cream)}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.rev{background:var(--ivory);border:1px solid var(--line);border-radius:18px;padding:30px 28px;display:flex;flex-direction:column}
+.rev .q{font-family:"Cormorant Garamond",Georgia,serif;font-size:64px;line-height:.6;color:var(--gold);height:30px}
+.rev blockquote{margin:0 0 20px;font-family:"Cormorant Garamond",Georgia,serif;font-size:20px;line-height:1.4;color:var(--espresso);font-style:italic}
+.rev .who{margin-top:auto;font-size:13.5px;color:var(--muted);letter-spacing:.04em}
+.rev .who strong{display:block;color:var(--espresso);font-weight:500;font-size:14.5px}
+.rev-src{text-align:center;margin-top:28px;font-size:14px;color:var(--muted)}
+.rev-src a{color:var(--gold)}
+
+.visit{background:var(--ivory)}
+.visit-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:48px;align-items:start}
+.hours{width:100%;border-collapse:collapse;margin-top:8px}
+.hours td{padding:11px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.hours td:last-child{text-align:right;color:var(--espresso);font-weight:500}
+.hours td:first-child{color:var(--muted)}
+.contact-bits{display:grid;gap:14px;margin-top:26px}
+.cb{display:flex;gap:14px;align-items:flex-start}
+.cb .ic{width:42px;height:42px;border-radius:50%;background:var(--cream);color:var(--gold);display:grid;place-items:center;flex:none}
+.cb .ic svg{width:19px;height:19px}
+.cb small{display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:500}
+.cb a,.cb strong{font-size:16px;color:var(--espresso);text-decoration:none;font-weight:500}
+.social{display:flex;gap:10px;margin-top:22px}
+.social a{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--espresso);text-decoration:none}
+.social a:hover{border-color:var(--gold);color:var(--gold)}
+.social svg{width:19px;height:19px}
+
+form.card{background:var(--espresso);color:var(--ivory);border-radius:24px;padding:38px 36px}
+form.card h3{font-size:36px;margin-bottom:6px}
+form.card .sub{color:#d8c7ad;font-size:14.5px;margin:0 0 24px;font-weight:300}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.field{display:flex;flex-direction:column;gap:6px;margin-bottom:14px}
+.field label{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#d8c7ad}
+.field input,.field select,.field textarea{font:inherit;font-size:15px;padding:12px 14px;border-radius:10px;border:1px solid rgba(250,246,239,.18);background:rgba(250,246,239,.06);color:var(--ivory);width:100%}
+.field select option{color:var(--espresso)}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--gold2);outline-offset:1px}
+.field textarea{min-height:104px;resize:vertical}
+form .btn{width:100%;margin-top:6px}
+.form-msg{display:none;margin-top:14px;padding:12px 14px;border-radius:10px;background:rgba(138,154,123,.18);border:1px solid rgba(138,154,123,.5);color:#e3eadb;font-size:14.5px}
+.form-msg.show{display:block}
+.form-msg a{color:#fff;font-weight:500}
+
+footer.site{background:var(--espresso);color:#cdbfae;padding:44px 0 34px;font-size:14.5px;border-top:1px solid rgba(201,168,111,.25)}
+footer.site .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+footer.site strong{color:var(--ivory);font-family:"Cormorant Garamond",Georgia,serif;font-size:24px;font-weight:600}
+footer.site a{color:#e6dccf}
+.preview-note{width:100%;border-top:1px solid rgba(250,246,239,.1);margin-top:16px;padding-top:16px;text-align:center;font-size:12.5px;color:#9c8d7e}
+.preview-note a{color:#cdbfae}
+
+@media (max-width:980px){
+  .hero .wrap,.about-grid,.visit-grid{grid-template-columns:1fr;gap:44px}
+  .hero .wrap{padding:64px 0 72px}
+  .hero-art{margin:0 auto;max-width:400px}
+  .svc-grid,.rev-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:860px){
+  .nav ul{display:none;position:absolute;left:0;right:0;top:80px;background:var(--ivory);flex-direction:column;gap:0;border-bottom:1px solid var(--line);padding:8px 20px 14px;box-shadow:0 20px 30px -24px rgba(0,0,0,.3)}
+  .nav ul.open{display:flex}
+  .nav ul li a{display:block;padding:11px 0}
+  .menu-btn{display:block}
+  .nav .cta{display:none}
+  section{padding:66px 0}
+}
+@media (max-width:600px){
+  .wrap{width:min(1140px,100% - 32px)}
+  .svc-grid,.rev-grid,.row2{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .hero .wrap{padding:48px 0 60px}
+  .hero-actions .btn{width:100%}
+  .badge{left:50%;transform:translateX(-50%);bottom:-18px;white-space:nowrap}
+  .hero-art{margin-bottom:20px}
+  form.card,.team-card{padding:28px 22px}
+  .walkin{border-radius:18px}
+  .brand strong{font-size:26px}
+  .topbar .wrap{gap:4px 16px}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <a href="tel:3012774861"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>(301) 277-4861</a>
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>4437 Lehigh Rd, College Park, MD 20740</span>
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>We accommodate all walk-ins</span>
+  </div>
+</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><strong>Today's Hair</strong><small>Salon · College Park</small></a>
+    <nav aria-label="Main">
+      <ul id="nav">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#visit">Hours &amp; Visit</a></li>
+        <li><a href="#book">Appointments</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-dark cta" href="tel:3012774861"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call (301) 277-4861</a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false" onclick="var n=document.getElementById('nav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow left">Family-owned · Route One, College Park</div>
+      <h1>Your hair, treated <em>like royalty</em></h1>
+      <p class="lead">Today's Hair Salon has been serving the University of Maryland community and neighboring areas for over 22 years — cuts, coloring, highlights, perms, relaxers and eyebrow waxing for men, women and children.</p>
+      <div class="hero-actions">
+        <a class="btn btn-dark" href="tel:3012774861"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call (301) 277-4861</a>
+        <a class="btn btn-line" href="#book">Request an appointment</a>
+      </div>
+      <div class="hero-meta">
+        <div><small>Visit us</small><span>4437 Lehigh Rd<br>College Park, MD 20740</span></div>
+        <div><small>Today</small><span>Open 7 days a week</span></div>
+        <div><small>Walk-ins</small><span>Always welcome</span></div>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="arch">
+        <div class="mono">TH</div>
+        <div class="t">Today's Hair Salon</div>
+        <div class="s">College Park · Maryland</div>
+        <div class="rule"></div>
+        <div class="yrs">Serving College Park for over 22 years</div>
+      </div>
+      <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>Family business · Personalized service</div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Services &amp; Pricing</div>
+      <h2>Cuts, color &amp; care for everyone</h2>
+      <p>Explore our diverse range of quality hair &amp; beauty services.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4L8.1 15.9M14.5 14.5L20 20M8.1 8.1L12 12"/></svg></div>
+        <h3>Men's Hair</h3>
+        <p>All of our hair dressers are skilled in cutting men's hair, including three barbers that specialize in this area. Whether you need a buzz, a lengthy cut, or just a trim, we can do it all.</p>
+        <div class="price"><small>Starting price</small><strong>$18</strong></div>
+        <div class="incl">Price includes: cut, wash, and dry</div>
+      </article>
+      <article class="svc">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c-3.5 0-6 3-6 7 0 3 .5 6-1 9 2.5 0 4-1 5-2.5"/><path d="M12 3c3.5 0 6 3 6 7 0 3-.5 6 1 9-2.5 0-4-1-5-2.5"/><path d="M9.5 9c.5 2 1.5 3 2.5 3s2-1 2.5-3"/></svg></div>
+        <h3>Women's Hair</h3>
+        <p>We offer hair cuts, trims, hair coloring, highlights, perms, relaxers, or a combination.</p>
+        <div class="price"><small>Starting price</small><strong>$25</strong></div>
+        <div class="incl">Price includes hair cut, wash, and blow dry</div>
+      </article>
+      <article class="svc">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="2.6"/><path d="M5 5.5c2-1.2 4.3-2 7-2s5 .8 7 2"/></svg></div>
+        <h3>Waxing</h3>
+        <p>We are trained in eyebrow waxing for men and women. We remove hair above, below, and in between the eyebrows, and can create the perfect arch for your face type.</p>
+        <div class="price"><small>Starting price</small><strong>$10</strong></div>
+        <div class="incl">Eyebrow waxing for men and women</div>
+      </article>
+    </div>
+    <div class="walkin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>We accommodate all walk-ins. Come in today!</div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about-grid">
+    <div>
+      <div class="eyebrow left">About Us</div>
+      <h2>A family business that cares</h2>
+      <p>Today's Hair, located on Route One in College Park, has been serving the University of Maryland community and neighboring areas for over 22 years. We offer a variety of services for men, women, and children, including cuts, coloring, highlights, perms, relaxers, and eyebrow waxing.</p>
+      <p>We are a family business that cares about providing exceptional service and a personalized experience. Our mission is to give the best hair cut in College Park, starting with you!</p>
+      <div class="stats">
+        <div class="stat"><strong>22+</strong><span>years in College Park</span></div>
+        <div class="stat"><strong>7</strong><span>days a week</span></div>
+        <div class="stat"><strong>3</strong><span>barbers specializing in men's hair</span></div>
+      </div>
+    </div>
+    <div class="team-card">
+      <h3>Meet our hairdressers</h3>
+      <p>The team behind your cut, color and style.</p>
+      <div class="team">
+        <span class="member"><i>P</i>Pola</span>
+        <span class="member"><i>W</i>Wanda</span>
+        <span class="member"><i>S</i>Sophea</span>
+        <span class="member"><i>T</i>Tam</span>
+        <span class="member"><i>S</i>Solkha</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Reviews</div>
+      <h2>What our customers say</h2>
+    </div>
+    <div class="rev-grid">
+      <figure class="rev" style="margin:0">
+        <div class="q">“</div>
+        <blockquote>This is a top-notch family run business with hair stylists that do a great job. In fact they do such a great job that I've been going here since I was a student at the University of Maryland.</blockquote>
+        <figcaption class="who"><strong>Uly H.</strong>Silver Spring, MD · Men's Hair Cuts</figcaption>
+      </figure>
+      <figure class="rev" style="margin:0">
+        <div class="q">“</div>
+        <blockquote>Went in for a regular men's cut in the late morning and didn't have to wait at all. Barber did a great job listening to how I wanted my hair cut… In and out in under 30 minutes very efficient. Will go back again.</blockquote>
+        <figcaption class="who"><strong>Doug K.</strong>Columbia, MD · Men's Hair Cuts</figcaption>
+      </figure>
+      <figure class="rev" style="margin:0">
+        <div class="q">“</div>
+        <blockquote>Called the day of to see if they could fit me in for a wash and blow out. They kindly made an appointment for me at the time I needed. I saw Wanda. She did a great job and was attentive to my hair type.</blockquote>
+        <figcaption class="who"><strong>M A</strong>Denver, CO · Women's Hair Cuts</figcaption>
+      </figure>
+    </div>
+    <p class="rev-src">Yelp reviews from our customers · <a href="http://www.yelp.com/biz/todays-hair-college-park" target="_blank" rel="noopener">More reviews on Yelp</a></p>
+  </div>
+</section>
+
+<section class="visit" id="book">
+  <div class="wrap visit-grid">
+    <div>
+      <div class="eyebrow left">Hours &amp; Visit</div>
+      <h2 style="font-size:clamp(36px,4.4vw,52px);color:var(--espresso);margin:14px 0 18px">Come in today</h2>
+      <table class="hours">
+        <tr><td>Monday</td><td>10:00 a.m. – 7:00 p.m.</td></tr>
+        <tr><td>Tuesday</td><td>10:00 a.m. – 7:00 p.m.</td></tr>
+        <tr><td>Wednesday</td><td>10:00 a.m. – 7:00 p.m.</td></tr>
+        <tr><td>Thursday</td><td>10:00 a.m. – 7:00 p.m.</td></tr>
+        <tr><td>Friday</td><td>10:00 a.m. – 7:00 p.m.</td></tr>
+        <tr><td>Saturday</td><td>9:00 a.m. – 5:00 p.m.</td></tr>
+        <tr><td>Sunday</td><td>12:00 p.m. – 4:00 p.m.</td></tr>
+      </table>
+      <div class="contact-bits">
+        <div class="cb"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span><div><small>Phone</small><a href="tel:3012774861">(301) 277-4861</a></div></div>
+        <div class="cb"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div><small>Address</small><a href="https://www.google.com/maps/search/?api=1&amp;query=4437+Lehigh+Rd+College+Park+MD+20740" target="_blank" rel="noopener">4437 Lehigh Rd, College Park, MD 20740</a></div></div>
+        <div class="cb"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><div><small>Email</small><a href="mailto:todayshaircp2@gmail.com">todayshaircp2@gmail.com</a></div></div>
+      </div>
+      <div class="social">
+        <a href="https://www.facebook.com/Todays-Hair-College-Park-1740549846190115/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.5-1.5h1.4V5c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8V11H8v3h2.5v7z"/></svg></a>
+        <a href="https://www.instagram.com/todayshaircollegepark/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor"/></svg></a>
+      </div>
+    </div>
+    <form class="card" id="bookForm" novalidate>
+      <h3>Request an appointment</h3>
+      <p class="sub">Send us a note and we'll get back to you. Walk-ins are always welcome too.</p>
+      <div class="row2">
+        <div class="field"><label for="first">First name *</label><input id="first" name="first" autocomplete="given-name"></div>
+        <div class="field"><label for="last">Last name</label><input id="last" name="last" autocomplete="family-name"></div>
+      </div>
+      <div class="row2">
+        <div class="field"><label for="email">Email *</label><input id="email" name="email" type="email" autocomplete="email"></div>
+        <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
+      </div>
+      <div class="field"><label for="service">Service</label>
+        <select id="service" name="service">
+          <option>Men's hair</option>
+          <option>Women's hair</option>
+          <option>Coloring / highlights</option>
+          <option>Perms / relaxers</option>
+          <option>Eyebrow waxing</option>
+          <option>Something else</option>
+        </select>
+      </div>
+      <div class="field"><label for="comment">Message *</label><textarea id="comment" name="comment" placeholder="Preferred day and time, and what you'd like done"></textarea></div>
+      <button class="btn btn-gold" type="submit">Send request</button>
+      <div class="form-msg" id="formMsg" role="status"></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div><strong>Today's Hair Salon</strong><br>4437 Lehigh Rd, College Park, MD 20740</div>
+    <div>(301) 277-4861 · <a href="mailto:todayshaircp2@gmail.com">todayshaircp2@gmail.com</a></div>
+    <div class="preview-note">Redesign Preview · Built by Ruslan Belov (<a href="https://ruslan-belov.github.io">ruslan-belov.github.io</a>)</div>
+  </div>
+</footer>
+
+<script>
+document.getElementById('bookForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  var msg = document.getElementById('formMsg');
+  var f = this;
+  if(!f.first.value.trim() || !f.email.value.trim() || !f.comment.value.trim()){
+    msg.textContent = 'Please fill in your first name, email and a short message.';
+    msg.style.background = 'rgba(201,168,111,.16)'; msg.style.borderColor = 'rgba(201,168,111,.55)'; msg.style.color = '#f1e3c8';
+    msg.classList.add('show'); return;
+  }
+  msg.style.background = ''; msg.style.borderColor = ''; msg.style.color = '';
+  msg.innerHTML = 'Thank you, ' + f.first.value.trim().replace(/[<>&]/g,'') + '! This is a redesign preview, so the form is not connected yet. To book now, call Today\'s Hair at <a href="tel:3012774861">(301) 277-4861</a> or email <a href="mailto:todayshaircp2@gmail.com">todayshaircp2@gmail.com</a>.';
+  msg.classList.add('show');
+});
+document.querySelectorAll('.nav ul a').forEach(function(a){a.addEventListener('click',function(){document.getElementById('nav').classList.remove('open')})});
+</script>
+</body>
+</html>

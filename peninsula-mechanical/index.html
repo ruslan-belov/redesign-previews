@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Peninsula Mechanical Solutions — Plumbing, Water Heaters, Sewer &amp; HVAC | Kenai Peninsula, Alaska</title>
+<meta name="description" content="Licensed and insured plumbing, water heater, sewer and HVAC service for Soldotna, Kenai, Seward, Homer and the surrounding areas. 24/7 emergency service available. Call (907) 395-7133.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0f2236;--navy2:#17324d;--slate:#1f3a55;--deep:#0a1826;--copper:#d9772f;--copper2:#f0924a;--copper-soft:#fbe9da;--ice:#f4f7fa;--ice2:#e8eef4;--ink:#162433;--muted:#56677a;--line:#dbe3eb;--white:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased}
+svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;font-weight:700;line-height:1.12;margin:0;letter-spacing:-.015em}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--copper)}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--copper)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 22px;border-radius:10px;font-weight:700;font-size:15.5px;text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:transform .15s ease,background .15s ease;font-family:inherit}
+.btn:hover{transform:translateY(-1px)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-copper{background:var(--copper);color:#fff;box-shadow:0 12px 26px -14px rgba(217,119,47,.95)}
+.btn-copper:hover{background:var(--copper2)}
+.btn-ghost{border-color:rgba(255,255,255,.38);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.08)}
+.btn-navy{background:var(--navy);color:#fff}
+
+.topbar{background:var(--deep);color:#cfd9e4;font-size:13.5px}
+.topbar .wrap{display:flex;justify-content:space-between;gap:10px 22px;padding:8px 0;flex-wrap:wrap}
+.topbar a,.topbar span{display:inline-flex;align-items:center;gap:7px;text-decoration:none}
+.topbar svg{width:14px;height:14px;color:var(--copper2);flex:none}
+.topbar .tb-right{display:flex;gap:18px;flex-wrap:wrap}
+.topbar .em{color:#fff;font-weight:600}
+
+header.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:saturate(160%) blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:74px;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+.brand .mark{width:44px;height:44px;border-radius:11px;background:var(--navy);display:grid;place-items:center;color:var(--copper2);flex:none}
+.brand .mark svg{width:26px;height:26px}
+.brand strong{display:block;font-family:Archivo,sans-serif;font-size:18.5px;color:var(--navy);line-height:1.1}
+.brand small{display:block;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+.nav ul a{text-decoration:none;font-weight:600;font-size:15px;color:var(--navy)}
+.nav ul a:hover{color:var(--copper)}
+.nav .cta{padding:11px 18px;font-size:14.5px}
+.menu-btn{display:none;background:none;border:0;padding:8px;color:var(--navy);cursor:pointer}
+
+.hero{position:relative;background:radial-gradient(900px 500px at 90% -10%,rgba(217,119,47,.28),transparent 60%),linear-gradient(160deg,var(--navy2) 0%,var(--deep) 100%);color:#fff;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:44px 44px;pointer-events:none}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;padding:84px 0 88px}
+.hero .eyebrow{color:var(--copper2)}
+.hero h1{font-size:clamp(36px,5vw,58px);margin:16px 0 18px;font-weight:800}
+.hero h1 span{color:var(--copper2)}
+.hero p.lead{font-size:18px;color:#d3dde8;max-width:560px;margin:0 0 28px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.hero-actions .btn{font-size:16px}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);font-size:13.5px;color:#e6edf4;font-weight:500}
+.chip svg{width:15px;height:15px;color:var(--copper2)}
+
+.hero-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:26px;backdrop-filter:blur(6px)}
+.hero-card h3{font-size:18px;margin-bottom:16px;color:#fff}
+.contact-row{display:flex;gap:14px;align-items:center;padding:13px 0;border-top:1px solid rgba(255,255,255,.1);text-decoration:none}
+.contact-row:first-of-type{border-top:0;padding-top:0}
+.contact-row .ic{width:42px;height:42px;border-radius:11px;background:rgba(217,119,47,.18);display:grid;place-items:center;color:var(--copper2);flex:none}
+.contact-row .ic svg{width:20px;height:20px}
+.contact-row small{display:block;font-size:12.5px;color:#aebccc;letter-spacing:.04em;text-transform:uppercase;font-weight:600}
+.contact-row strong{display:block;font-size:17px;color:#fff;font-weight:700}
+.hero-card .btn{width:100%;margin-top:16px}
+
+section{padding:84px 0}
+.sec-head{max-width:680px;margin-bottom:42px}
+.sec-head h2{font-size:clamp(28px,3.4vw,40px);margin:12px 0 12px;color:var(--navy)}
+.sec-head p{margin:0;color:var(--muted);font-size:17px}
+.center{margin-inline:auto;text-align:center}
+.center .eyebrow::before{display:none}
+
+.services{background:var(--ice)}
+.svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.svc{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px 22px;display:flex;flex-direction:column;transition:transform .18s,box-shadow .18s}
+.svc:hover{transform:translateY(-3px);box-shadow:0 20px 40px -28px rgba(15,34,54,.45)}
+.svc .ic{width:52px;height:52px;border-radius:14px;background:var(--navy);color:var(--copper2);display:grid;place-items:center;margin-bottom:18px}
+.svc .ic svg{width:27px;height:27px}
+.svc h3{font-size:20px;color:var(--navy);margin-bottom:8px}
+.svc p{margin:0 0 14px;color:var(--muted);font-size:15px}
+.svc ul{margin:0;padding:0;list-style:none;display:grid;gap:7px}
+.svc li{display:flex;gap:8px;font-size:14.5px;align-items:flex-start}
+.svc li svg{width:16px;height:16px;color:var(--copper);flex:none;margin-top:4px}
+.svc .tag{margin-top:auto;padding-top:16px;font-size:13px;font-weight:700;color:var(--copper)}
+
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.check-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 22px;margin:0;padding:0;list-style:none}
+.check-grid li{display:flex;gap:9px;font-size:15px;align-items:flex-start}
+.check-grid li svg{width:17px;height:17px;color:var(--copper);flex:none;margin-top:4px}
+
+.panel{background:var(--navy);color:#fff;border-radius:22px;padding:34px;position:relative;overflow:hidden}
+.panel::before{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(217,119,47,.35),transparent 70%)}
+.panel h3{font-size:22px;margin-bottom:10px;position:relative}
+.panel p{color:#cfd9e4;margin:0 0 18px;position:relative}
+.panel ul{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:10px;position:relative}
+.panel li{display:flex;gap:10px;align-items:flex-start;font-size:15px}
+.panel li svg{width:18px;height:18px;color:var(--copper2);flex:none;margin-top:3px}
+.panel .btn{position:relative}
+
+.why{background:var(--deep);color:#fff}
+.why .sec-head h2{color:#fff}
+.why .sec-head p{color:#b9c6d4}
+.why .eyebrow{color:var(--copper2)}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.why-card{border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:24px;background:rgba(255,255,255,.035)}
+.why-card .ic{width:46px;height:46px;border-radius:12px;background:rgba(217,119,47,.18);color:var(--copper2);display:grid;place-items:center;margin-bottom:16px}
+.why-card .ic svg{width:23px;height:23px}
+.why-card h3{font-size:17.5px;margin-bottom:8px}
+.why-card p{margin:0;color:#b9c6d4;font-size:14.5px}
+
+.area{background:var(--ice)}
+.area-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.towns{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.town{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;display:flex;align-items:center;gap:12px;font-weight:700;color:var(--navy);font-family:Archivo,sans-serif}
+.town svg{width:20px;height:20px;color:var(--copper);flex:none}
+.town.wide{grid-column:1/-1;font-weight:600;font-family:Inter,sans-serif;color:var(--muted)}
+
+.schedule{background:#fff}
+.sched-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
+.info-list{display:grid;gap:14px;margin-top:26px}
+.info{display:flex;gap:14px;align-items:flex-start}
+.info .ic{width:44px;height:44px;border-radius:12px;background:var(--copper-soft);color:var(--copper);display:grid;place-items:center;flex:none}
+.info .ic svg{width:21px;height:21px}
+.info small{display:block;font-size:12.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:700}
+.info a,.info strong{font-weight:600;color:var(--navy);text-decoration:none;font-size:16px}
+.info span.sub{display:block;color:var(--muted);font-size:14.5px}
+
+form.card{background:var(--ice);border:1px solid var(--line);border-radius:22px;padding:32px}
+form.card h3{font-size:22px;color:var(--navy);margin-bottom:6px}
+form.card .sub{color:var(--muted);font-size:14.5px;margin:0 0 22px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.field{display:flex;flex-direction:column;gap:6px;margin-bottom:14px}
+.field label{font-size:13.5px;font-weight:600;color:var(--navy)}
+.field input,.field select,.field textarea{font:inherit;font-size:15px;padding:12px 14px;border-radius:10px;border:1px solid #cfd9e3;background:#fff;color:var(--ink);width:100%}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--copper);outline-offset:1px;border-color:var(--copper)}
+.field textarea{min-height:110px;resize:vertical}
+form .btn{width:100%;margin-top:4px}
+.form-msg{display:none;margin-top:14px;padding:12px 14px;border-radius:10px;background:#e8f5ec;border:1px solid #b7dfc3;color:#1d5c33;font-size:14.5px}
+.form-msg.show{display:block}
+.form-msg a{font-weight:700}
+
+footer.site{background:var(--deep);color:#b9c6d4;padding:40px 0 34px;font-size:14.5px}
+footer.site .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+footer.site strong{color:#fff;font-family:Archivo,sans-serif;font-size:16px}
+footer.site a{color:#dbe4ee}
+.preview-note{width:100%;border-top:1px solid rgba(255,255,255,.1);margin-top:14px;padding-top:16px;text-align:center;font-size:12.5px;color:#8b9bad}
+.preview-note a{color:#b9c6d4}
+
+@media (max-width:1000px){
+  .svc-grid,.why-grid{grid-template-columns:1fr 1fr}
+  .hero .wrap,.split,.area-grid,.sched-grid{grid-template-columns:1fr;gap:36px}
+  .hero .wrap{padding:64px 0 68px}
+}
+@media (max-width:860px){
+  .nav ul{display:none;position:absolute;left:0;right:0;top:74px;background:#fff;flex-direction:column;gap:0;border-bottom:1px solid var(--line);padding:8px 20px 14px;box-shadow:0 20px 30px -24px rgba(0,0,0,.4)}
+  .nav ul.open{display:flex}
+  .nav ul li a{display:block;padding:11px 0}
+  .menu-btn{display:block}
+  .nav .cta{display:none}
+  section{padding:64px 0}
+}
+@media (max-width:560px){
+  .wrap{width:min(1160px,100% - 32px)}
+  .svc-grid,.why-grid,.check-grid,.towns,.row2{grid-template-columns:1fr}
+  .hero .wrap{padding:48px 0 56px}
+  .hero-actions .btn{width:100%}
+  form.card,.panel{padding:24px 20px}
+  .brand strong{font-size:16.5px}
+  .topbar .wrap{justify-content:center;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span class="em"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>24/7 Emergency Service Available</span>
+    <div class="tb-right">
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Mon–Fri: 8am–6pm</span>
+      <a href="tel:9073957133"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Cell: (907) 395-7133</a>
+    </div>
+  </div>
+</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.4 6 10.5A6 6 0 0 1 6 13.5C6 9.4 12 3 12 3z"/><path d="M9.5 14a2.5 2.5 0 0 0 2.5 2.5"/></svg></span>
+      <span><strong>Peninsula Mechanical Solutions</strong><small>Plumbing · HVAC · Kenai Peninsula, AK</small></span>
+    </a>
+    <nav aria-label="Main">
+      <ul id="nav">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#plumbing">Plumbing</a></li>
+        <li><a href="#area">Service Area</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#schedule">Schedule an Appointment</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-copper cta" href="tel:9073957133"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call (907) 395-7133</a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false" onclick="var n=document.getElementById('nav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Licensed &amp; Insured · Kenai Peninsula, Alaska</div>
+      <h1>Plumbing, heating &amp; sewer service across the <span>Kenai Peninsula</span></h1>
+      <p class="lead">Peninsula Mechanical Solutions services Soldotna, Kenai, Seward, Homer, and the surrounding areas — HVAC, plumbing, water heaters, sewer services and emergency heating.</p>
+      <div class="hero-actions">
+        <a class="btn btn-copper" href="tel:9073957133"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call now · (907) 395-7133</a>
+        <a class="btn btn-ghost" href="#schedule">Schedule an Appointment</a>
+      </div>
+      <div class="chips">
+        <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>Licensed &amp; Insured</span>
+        <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 3h10v18H7z"/><path d="M10 8h4M10 12h4M10 16h2"/></svg>Written, up-front estimates</span>
+        <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg>Residential &amp; commercial</span>
+      </div>
+    </div>
+    <aside class="hero-card" aria-label="Contact details">
+      <h3>Get in touch</h3>
+      <a class="contact-row" href="tel:9073957133"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span><span><small>Cell</small><strong>(907) 395-7133</strong></span></a>
+      <a class="contact-row" href="tel:9074204049"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span><span><small>Office</small><strong>(907) 420-4049</strong></span></a>
+      <a class="contact-row" href="mailto:frostyplumber@yahoo.com"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span><small>Email</small><strong>frostyplumber@yahoo.com</strong></span></a>
+      <div class="contact-row"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span><small>Hours</small><strong>Monday–Friday: 8am–6pm</strong><small style="text-transform:none;letter-spacing:0;color:#f0b98c">24/7 Emergency Service Available</small></span></div>
+      <a class="btn btn-copper" href="#schedule">Schedule an Appointment</a>
+    </aside>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Our Services</div>
+      <h2>Full-service plumbing, water heaters, sewer &amp; HVAC</h2>
+      <p>Our team takes the time and care to make sure our customers receive only the very best service possible.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.1L3 17.7 6.3 21l6.3-6.3a4 4 0 0 0 5.1-5.4l-2.6 2.6-2.3-.6-.6-2.3z"/></svg></div>
+        <h3>Plumbing</h3>
+        <p>Routine maintenance or a major repair — we work around your schedule, seven days a week.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>Leak, faucet &amp; toilet repair</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>Drain cleaning &amp; video pipe inspection</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>Well systems, sump &amp; ejector pumps</li>
+        </ul>
+        <div class="tag">Residential &amp; commercial</div>
+      </article>
+      <article class="svc">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="3" width="12" height="18" rx="3"/><path d="M12 8c-1.5 1.8-2 2.8-2 3.8a2 2 0 0 0 4 0c0-1-.5-2-2-3.8z"/><path d="M9 21v1M15 21v1"/></svg></div>
+        <h3>Water Heaters</h3>
+        <p>Installation &amp; repair with same day service, seven days a week.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>Gas &amp; electric hot water heaters</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>Tankless water heaters</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>Inspection &amp; water filtration</li>
+        </ul>
+        <div class="tag">Same day service</div>
+      </article>
+      <article class="svc">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h11a3 3 0 1 0-3-3"/><path d="M3 12h16a3 3 0 1 1-3 3"/><path d="M3 16h7"/></svg></div>
+        <h3>Sewer Services</h3>
+        <p>Sewer line repair and replacement, drain cleaning and sewer line inspection.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>Video camera inspections</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>Trenchless drain replacement</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>Root infiltration &amp; backups</li>
+        </ul>
+        <div class="tag">Free sewer line replacement estimates</div>
+      </article>
+      <article class="svc">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c1 3-2 4.5-2 7a2 2 0 0 0 4 0c0-.8-.3-1.4-.3-1.4C16 10 17 12.4 17 14.5A5 5 0 0 1 7 14.5C7 10 12 8.5 12 3z"/><path d="M5 21h14"/></svg></div>
+        <h3>HVAC</h3>
+        <p>Heating and HVAC service for homes and businesses, including emergency heating needs.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>Residential HVAC</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>HVAC maintenance</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>Commercial HVAC</li>
+        </ul>
+        <div class="tag">Emergency heating</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="plumbing">
+  <div class="wrap split">
+    <div>
+      <div class="eyebrow">Trusted Plumbing Repairs</div>
+      <h2 style="font-size:clamp(28px,3.4vw,38px);margin:12px 0 14px;color:var(--navy)">If you're dealing with any of these, our licensed Kenai plumbers can help</h2>
+      <p style="color:var(--muted);margin:0 0 26px">Our licensed plumbing technicians will arrive promptly, listen to your needs and offer quality plumbing solutions.</p>
+      <ul class="check-grid">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>Leaky faucet repair and replacement</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>Running, leaky or clogged toilets</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>Cracked or leaking pipe repair</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>Ceiling or wall leak repair</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>Garbage disposal repair</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>Sump pump repair and replacement</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>Sewage ejector pits and pumps</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>Gas line installation and repair</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>Well system and well pump repair</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>Clogged or slow drain repair</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>Whole house re-piping</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>Water leak detection</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>Outside hose bibb repair</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>Low water pressure repair</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>Ice maker line installation</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>Flooded basements</li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h3>Sewer line repair &amp; replacement</h3>
+      <p>As a homeowner, you're responsible for the portion of your sewer line that leads from your house to the main sewer lateral under the street. We specialize in sewer line repair and replacement.</p>
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5L20 7"/></svg>Video camera inspections</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5L20 7"/></svg>Free sewer line replacement estimates</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5L20 7"/></svg>Discounts on your sewer line replacement</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5L20 7"/></svg>Competitive financing</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5L20 7"/></svg>Free full plumbing inspection after your sewer job is complete</li>
+      </ul>
+      <a class="btn btn-copper" href="tel:9073957133"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call (907) 395-7133</a>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="about">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Why Peninsula Mechanical Solutions</div>
+      <h2>Quality work and prompt, professional service</h2>
+      <p>We've been providing trusted residential and commercial plumbing services for many years across the Kenai, Seward and Homer areas.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Licensed and insured</h3><p>Our plumbers arrive at your door on time, inspect the problem, and provide a written, up-front estimate.</p></div>
+      <div class="why-card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>On-time, on schedule</h3><p>Timely, accurate assessments and precise, effective repairs, with attention to detail on every job.</p></div>
+      <div class="why-card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20l6-6"/><path d="M14 4l6 6-7 7-6-6z"/><path d="M3 21h6"/></svg></div><h3>Clean-up included</h3><p>Once the job is completed, our technician will clean up the area as if he were never there.</p></div>
+      <div class="why-card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg></div><h3>Trenchless options</h3><p>High-quality trenchless drain replacement can save your yard and driveway from getting dug up.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="area" id="area">
+  <div class="wrap area-grid">
+    <div>
+      <div class="eyebrow">Service Area</div>
+      <h2 style="font-size:clamp(28px,3.4vw,38px);margin:12px 0 14px;color:var(--navy)">Serving the Kenai Peninsula</h2>
+      <p style="color:var(--muted);margin:0">Peninsula Mechanical Solutions services Soldotna, Kenai, Seward, Homer, and the surrounding areas.</p>
+    </div>
+    <div class="towns">
+      <div class="town"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Soldotna</div>
+      <div class="town"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Kenai</div>
+      <div class="town"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Seward</div>
+      <div class="town"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Homer</div>
+      <div class="town wide">…and the surrounding areas</div>
+    </div>
+  </div>
+</section>
+
+<section class="schedule" id="schedule">
+  <div class="wrap sched-grid">
+    <div>
+      <div class="eyebrow">Schedule an Appointment</div>
+      <h2 style="font-size:clamp(28px,3.4vw,38px);margin:12px 0 14px;color:var(--navy)">Schedule today</h2>
+      <p style="color:var(--muted);margin:0">Tell us what's going on and the best way to reach you. For urgent issues, calling is the fastest way to reach us.</p>
+      <div class="info-list">
+        <div class="info"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span><div><small>Cell</small><a href="tel:9073957133">(907) 395-7133</a></div></div>
+        <div class="info"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span><div><small>Office</small><a href="tel:9074204049">(907) 420-4049</a></div></div>
+        <div class="info"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><div><small>Email</small><a href="mailto:frostyplumber@yahoo.com">frostyplumber@yahoo.com</a></div></div>
+        <div class="info"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><small>Hours</small><strong>Monday–Friday: 8am–6pm</strong><span class="sub">24/7 Emergency Service Available</span></div></div>
+      </div>
+    </div>
+    <form class="card" id="apptForm" novalidate>
+      <h3>Request an appointment</h3>
+      <p class="sub">Fields marked * are required.</p>
+      <div class="row2">
+        <div class="field"><label for="first">First name *</label><input id="first" name="first" autocomplete="given-name"></div>
+        <div class="field"><label for="last">Last name</label><input id="last" name="last" autocomplete="family-name"></div>
+      </div>
+      <div class="row2">
+        <div class="field"><label for="phone">Phone number *</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
+        <div class="field"><label for="email">Email *</label><input id="email" name="email" type="email" autocomplete="email"></div>
+      </div>
+      <div class="field"><label for="service">Service needed</label>
+        <select id="service" name="service">
+          <option>Plumbing</option>
+          <option>Water heaters</option>
+          <option>Sewer services</option>
+          <option>HVAC</option>
+          <option>Emergency service</option>
+          <option>Something else</option>
+        </select>
+      </div>
+      <div class="field"><label for="comment">How can we help? *</label><textarea id="comment" name="comment"></textarea></div>
+      <button class="btn btn-copper" type="submit">Send request</button>
+      <div class="form-msg" id="formMsg" role="status"></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div><strong>Peninsula Mechanical Solutions</strong><br>Plumbing · Water Heaters · Sewer · HVAC · Kenai Peninsula, Alaska</div>
+    <div>Cell (907) 395-7133 · Office (907) 420-4049<br><a href="mailto:frostyplumber@yahoo.com">frostyplumber@yahoo.com</a></div>
+    <div class="preview-note">Redesign Preview · Built by Ruslan Belov (<a href="https://ruslan-belov.github.io">ruslan-belov.github.io</a>)</div>
+  </div>
+</footer>
+
+<script>
+document.getElementById('apptForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  var msg = document.getElementById('formMsg');
+  var f = this;
+  if(!f.first.value.trim() || !f.phone.value.trim() || !f.email.value.trim() || !f.comment.value.trim()){
+    msg.textContent = 'Please fill in your first name, phone number, email and a short description of the job.';
+    msg.style.background = '#fdf1e6'; msg.style.borderColor = '#f0c49a'; msg.style.color = '#7a3f0c';
+    msg.classList.add('show'); return;
+  }
+  msg.style.background = ''; msg.style.borderColor = ''; msg.style.color = '';
+  msg.innerHTML = 'Thanks, ' + f.first.value.trim().replace(/[<>&]/g,'') + '! This is a redesign preview, so the form is not connected yet. To reach Peninsula Mechanical Solutions now, call <a href="tel:9073957133">(907) 395-7133</a> or email <a href="mailto:frostyplumber@yahoo.com">frostyplumber@yahoo.com</a>.';
+  msg.classList.add('show');
+});
+document.querySelectorAll('.nav ul a').forEach(function(a){a.addEventListener('click',function(){document.getElementById('nav').classList.remove('open')})});
+</script>
+</body>
+</html>
