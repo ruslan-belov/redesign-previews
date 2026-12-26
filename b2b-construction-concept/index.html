@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>APEX STRUCTURAL — Commercial B2B Construction Concept</title>
+<meta name="description" content="APEX STRUCTURAL — Commercial B2B Construction Concept. Custom homepage concept by Ruslan Belov.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --graphite:#15181c;
+  --slate:#1c2127;
+  --slate-2:#232930;
+  --concrete:#e3ded3;
+  --chalk:#f1ede4;
+  --ink:#17191c;
+  --ochre:#d96b27;
+  --ochre-2:#e07a22;
+  --line:rgba(227,222,211,.16);
+  --line-strong:rgba(227,222,211,.32);
+  --line-ink:rgba(23,25,28,.22);
+  --muted:#b9b3a7;
+  --muted-ink:#55514a;
+  --display:"Space Grotesk",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,monospace;
+  --body:"Inter",system-ui,sans-serif;
+  --pad:clamp(20px,4vw,56px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--graphite);color:var(--concrete);font-family:var(--body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--ochre-2);outline-offset:3px}
+.mono{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.wrap{width:min(1360px,100% - 2*var(--pad));margin-inline:auto}
+
+/* concept banner */
+.concept{background:var(--ochre);color:var(--ink);border-bottom:1px solid var(--ink)}
+.concept .wrap{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:9px 0;font-family:var(--mono);font-size:12px;letter-spacing:.04em;line-height:1.4}
+.concept b{font-weight:600}
+.concept .tag{white-space:nowrap;border:1px solid var(--ink);padding:2px 8px}
+
+/* nav */
+.nav{border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20;background:rgba(21,24,28,.94);backdrop-filter:blur(8px)}
+.nav .wrap{display:grid;grid-template-columns:auto 1fr auto;align-items:stretch;min-height:72px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none;padding-right:28px;border-right:1px solid var(--line)}
+.mark{width:34px;height:34px;border:1px solid var(--concrete);position:relative;flex:none}
+.mark::before{content:"";position:absolute;inset:6px;border:1px solid var(--ochre);transform:rotate(45deg)}
+.brand-name{font-family:var(--display);font-weight:700;font-size:18px;letter-spacing:.02em;line-height:1}
+.brand-name small{display:block;font-family:var(--mono);font-weight:400;font-size:10px;letter-spacing:.14em;color:var(--muted);margin-top:5px}
+.navlinks{display:flex;align-items:center;gap:0;padding-left:8px}
+.navlinks a{text-decoration:none;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:0 18px;color:var(--muted);height:100%;display:flex;align-items:center;border-right:1px solid transparent}
+.navlinks a:hover{color:var(--concrete)}
+.navlinks a span{color:var(--ochre);margin-right:8px}
+.nav-cta{display:flex;align-items:center;gap:10px;background:var(--concrete);color:var(--ink);text-decoration:none;padding:0 26px;font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:600}
+.nav-cta:hover{background:var(--ochre)}
+
+/* hero */
+.hero{position:relative;border-bottom:1px solid var(--line);overflow:hidden}
+.hero-grid{position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:100% 25%,calc((min(1360px,100% - 2*var(--pad)))/12) 100%;background-position:0 0,var(--pad) 0;opacity:.9}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);border-left:1px solid var(--line);border-right:1px solid var(--line)}
+.hero-copy{min-width:0;padding:clamp(40px,6vw,88px) clamp(20px,3.5vw,56px) clamp(36px,5vw,64px) clamp(20px,3vw,48px);border-right:1px solid var(--line);display:flex;flex-direction:column}
+.kicker{display:flex;flex-wrap:wrap;align-items:center;gap:12px;color:var(--muted);margin:0 0 28px}
+.kicker i{width:28px;height:1px;background:var(--ochre);display:inline-block}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(46px,6.6vw,104px);line-height:.9;letter-spacing:-.035em;margin:0 0 28px;text-transform:uppercase}
+h1 .outline{color:transparent;-webkit-text-stroke:1.5px var(--concrete)}
+h1 .accent{color:var(--ochre)}
+.lead{max-width:520px;color:#cfc9bd;font-size:clamp(16px,1.25vw,18.5px);margin:0 0 36px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:auto}
+.btn{display:inline-flex;align-items:center;gap:14px;text-decoration:none;padding:16px 22px;font-family:var(--mono);font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;border:1px solid transparent;cursor:pointer;transition:background .15s,color .15s}
+.btn-primary{background:var(--ochre);color:var(--ink)}
+.btn-primary:hover{background:var(--ochre-2)}
+.btn-ghost{border-color:var(--line-strong);color:var(--concrete)}
+.btn-ghost:hover{border-color:var(--concrete)}
+.btn .arr{font-size:16px;line-height:1}
+.hero-meta{display:grid;grid-template-columns:repeat(3,1fr);margin-top:56px;border-top:1px solid var(--line)}
+.hero-meta div{padding:18px 16px 0 0;border-right:1px solid var(--line);margin-right:16px}
+.hero-meta div:last-child{border-right:0}
+.hero-meta dt{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.hero-meta dd{margin:6px 0 0;font-family:var(--display);font-weight:700;font-size:clamp(17px,1.5vw,21px);letter-spacing:-.01em}
+
+.hero-visual{min-width:0;position:relative;background:var(--concrete);color:var(--ink);display:flex;flex-direction:column;min-height:640px}
+.sheet-head,.sheet-foot{display:flex;justify-content:space-between;gap:12px;padding:12px 18px;font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+.sheet-head{border-bottom:1px solid var(--line-ink)}
+.sheet-foot{border-top:1px solid var(--line-ink);margin-top:auto}
+.sheet-head b,.sheet-foot b{font-weight:600}
+.drawing{flex:1;position:relative;padding:18px}
+.drawing svg{width:100%;height:100%}
+.stamp{position:absolute;right:26px;top:26px;border:1px solid var(--ochre);color:#a34c14;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;padding:5px 8px;transform:rotate(-4deg);text-transform:uppercase}
+
+/* section heads */
+.sec{border-bottom:1px solid var(--line)}
+.sec-head{display:grid;grid-template-columns:220px 1fr auto;gap:24px;align-items:end;padding:clamp(56px,7vw,104px) 0 36px;border-bottom:1px solid var(--line)}
+.sec-id{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.sec-id b{display:block;color:var(--ochre);font-size:40px;font-family:var(--display);letter-spacing:-.02em;line-height:1;margin-bottom:8px;font-weight:700}
+h2{font-family:var(--display);font-weight:700;font-size:clamp(32px,4.2vw,60px);line-height:.95;letter-spacing:-.03em;margin:0;text-transform:uppercase}
+.sec-note{max-width:300px;color:var(--muted);font-size:14.5px;margin:0}
+
+/* estimator */
+.estimator{background:var(--slate)}
+.est-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);border-left:1px solid var(--line);border-right:1px solid var(--line)}
+.est-controls{padding:clamp(24px,3vw,44px);border-right:1px solid var(--line)}
+.est-label{display:flex;justify-content:space-between;font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 14px}
+.types{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);border-left:1px solid var(--line);margin-bottom:40px}
+.type{appearance:none;background:transparent;border:0;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-align:left;padding:18px 16px;cursor:pointer;min-height:104px;display:flex;flex-direction:column;justify-content:space-between;gap:14px;transition:background .15s}
+.type .n{font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--muted)}
+.type .t{font-family:var(--display);font-weight:700;font-size:19px;line-height:1.05;letter-spacing:-.01em}
+.type:hover{background:var(--slate-2)}
+.type[aria-pressed="true"]{background:var(--ochre);color:var(--ink)}
+.type[aria-pressed="true"] .n{color:var(--ink)}
+.area-readout{display:flex;align-items:baseline;gap:10px;margin-bottom:10px}
+.area-readout output{font-family:var(--display);font-weight:700;font-size:clamp(44px,4.6vw,68px);line-height:1;letter-spacing:-.03em}
+.area-readout span{font-family:var(--mono);font-size:13px;letter-spacing:.1em;color:var(--muted)}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:28px;background:transparent;margin:0;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:2px;background:linear-gradient(90deg,var(--ochre) var(--p,30%),rgba(227,222,211,.28) var(--p,30%))}
+input[type=range]::-moz-range-track{height:2px;background:rgba(227,222,211,.28)}
+input[type=range]::-moz-range-progress{height:2px;background:var(--ochre)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;background:var(--concrete);border:5px solid var(--ochre);margin-top:-10px;border-radius:0}
+input[type=range]::-moz-range-thumb{width:14px;height:14px;background:var(--concrete);border:5px solid var(--ochre);border-radius:0}
+.ticks{display:flex;justify-content:space-between;font-family:var(--mono);font-size:11px;color:var(--muted);margin-top:4px}
+.complexity{margin-top:40px}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line)}
+.seg button{appearance:none;background:transparent;border:0;border-right:1px solid var(--line);padding:13px 8px;font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;color:var(--muted)}
+.seg button:last-child{border-right:0}
+.seg button[aria-pressed="true"]{background:var(--concrete);color:var(--ink)}
+.demo-note{margin:36px 0 0;padding:14px 16px;border-left:2px solid var(--ochre);background:rgba(217,107,39,.08);font-size:13.5px;color:#cfc9bd}
+
+.est-out{display:flex;flex-direction:column}
+.out-top{display:grid;grid-template-columns:1.2fr 1fr 1fr;border-bottom:1px solid var(--line)}
+.out-top>div{padding:clamp(22px,2.6vw,36px);border-right:1px solid var(--line)}
+.out-top>div:last-child{border-right:0}
+.out-k{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:10px}
+.out-v{font-family:var(--display);font-weight:700;font-size:clamp(30px,3.2vw,46px);line-height:1;letter-spacing:-.03em}
+.out-v small{font-family:var(--mono);font-weight:400;font-size:13px;letter-spacing:.08em;color:var(--muted);margin-left:6px}
+.out-sub{display:block;margin-top:10px;font-size:13.5px;color:var(--muted)}
+.phases{padding:clamp(22px,2.6vw,36px);flex:1}
+.phase{display:grid;grid-template-columns:44px 190px 1fr 96px;gap:16px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line)}
+.phase:last-child{border-bottom:0}
+.phase .pn{font-family:var(--mono);font-size:12px;color:var(--ochre)}
+.phase .pt{font-family:var(--display);font-weight:700;font-size:17px;letter-spacing:-.01em}
+.bar{position:relative;height:26px;background:repeating-linear-gradient(90deg,rgba(227,222,211,.07) 0 1px,transparent 1px 10%)}
+.bar i{position:absolute;top:8px;height:10px;background:var(--concrete);transition:left .35s ease,width .35s ease}
+.phase:nth-child(odd) .bar i{background:var(--ochre)}
+.phase .pw{font-family:var(--mono);font-size:12.5px;text-align:right;color:var(--concrete)}
+.scope{border-top:1px solid var(--line);padding:clamp(22px,2.6vw,36px);display:grid;grid-template-columns:160px 1fr;gap:20px}
+.scope ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px 24px}
+.scope li{position:relative;padding-left:18px;font-size:14.5px;color:#d6d0c4}
+.scope li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;border:1px solid var(--ochre)}
+
+/* delivery matrix */
+.matrix{display:grid;grid-template-columns:repeat(4,1fr);border-left:1px solid var(--line);border-right:1px solid var(--line)}
+.mcell{border-right:1px solid var(--line);display:flex;flex-direction:column;min-width:0}
+.mcell:last-child{border-right:0}
+.mfig{aspect-ratio:1/1;border-bottom:1px solid var(--line);padding:22px;background-image:linear-gradient(rgba(227,222,211,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(227,222,211,.05) 1px,transparent 1px);background-size:20px 20px;position:relative}
+.mfig svg{width:100%;height:100%}
+.mfig .coord{position:absolute;left:12px;top:10px;font-family:var(--mono);font-size:10px;letter-spacing:.1em;color:var(--muted)}
+.mbody{padding:26px 24px 34px}
+.mnum{font-family:var(--display);font-weight:700;font-size:56px;line-height:.9;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1.2px var(--ochre);display:block;margin-bottom:18px}
+.mbody h3{font-family:var(--display);font-weight:700;font-size:23px;letter-spacing:-.015em;margin:0 0 10px;line-height:1.05}
+.mbody p{margin:0 0 18px;color:var(--muted);font-size:14.5px}
+.mbody ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.mbody li{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;padding:9px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:8px;color:#cfc9bd}
+.mbody li span{color:var(--muted)}
+
+/* sectors */
+.sectors{background:var(--concrete);color:var(--ink);border-bottom:1px solid var(--ink)}
+.sectors .sec-head{border-color:var(--line-ink)}
+.sectors .sec-id{color:var(--muted-ink)}
+.sectors .sec-id b{color:#a34c14}
+.sectors .sec-note{color:var(--muted-ink)}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);border-left:1px solid var(--line-ink);border-right:1px solid var(--line-ink);border-bottom:1px solid var(--line-ink)}
+.tab{appearance:none;background:transparent;border:0;border-right:1px solid var(--line-ink);padding:22px 20px;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:10px;color:var(--ink)}
+.tab:last-child{border-right:0}
+.tab .n{font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--muted-ink)}
+.tab .t{font-family:var(--display);font-weight:700;font-size:clamp(17px,1.5vw,21px);letter-spacing:-.01em;line-height:1.05}
+.tab:hover{background:rgba(23,25,28,.05)}
+.tab[aria-selected="true"]{background:var(--ink);color:var(--concrete)}
+.tab[aria-selected="true"] .n{color:var(--ochre-2)}
+.sector-panel{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,4fr) minmax(0,3fr);border-left:1px solid var(--line-ink);border-right:1px solid var(--line-ink)}
+.sector-panel[hidden]{display:none}
+.sp-main{padding:clamp(28px,3.5vw,52px);border-right:1px solid var(--line-ink)}
+.sp-code{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#a34c14}
+.sp-main h3{font-family:var(--display);font-weight:700;font-size:clamp(30px,3.4vw,48px);line-height:.98;letter-spacing:-.03em;margin:14px 0 18px;text-transform:uppercase}
+.sp-main p{margin:0 0 26px;max-width:520px;color:#3d3a35;font-size:16.5px}
+.sp-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line-ink)}
+.sp-list li{display:grid;grid-template-columns:40px 1fr;padding:12px 0;border-bottom:1px solid var(--line-ink);font-size:15px}
+.sp-list li span{font-family:var(--mono);font-size:12px;color:var(--muted-ink);padding-top:3px}
+.sp-fig{border-right:1px solid var(--line-ink);padding:28px;display:flex;align-items:center;background-image:linear-gradient(rgba(23,25,28,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(23,25,28,.06) 1px,transparent 1px);background-size:24px 24px}
+.sp-fig svg{width:100%;height:auto}
+.sp-specs{display:flex;flex-direction:column}
+.sp-specs div{padding:22px 24px;border-bottom:1px solid var(--line-ink)}
+.sp-specs div:last-child{border-bottom:0}
+.sp-specs dt{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-ink)}
+.sp-specs dd{margin:6px 0 0;font-family:var(--display);font-weight:700;font-size:20px;letter-spacing:-.01em;line-height:1.15}
+
+/* standards strip */
+.standards{border-bottom:1px solid var(--line)}
+.std-grid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);border-left:1px solid var(--line);border-right:1px solid var(--line)}
+.std-intro{padding:clamp(32px,4vw,56px) clamp(20px,3vw,44px);border-right:1px solid var(--line)}
+.std-intro .sec-id{margin-bottom:18px}
+.std-intro h2{font-size:clamp(28px,3vw,42px)}
+.std-intro p{color:var(--muted);font-size:14.5px;margin:18px 0 0}
+.std-items{display:grid;grid-template-columns:repeat(3,1fr)}
+.std{padding:30px 26px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);min-height:170px;display:flex;flex-direction:column;justify-content:space-between;gap:22px}
+.std:nth-child(3n){border-right:0}
+.std:nth-child(n+4){border-bottom:0}
+.std .code{font-family:var(--mono);font-size:12px;letter-spacing:.1em;color:var(--ochre)}
+.std h3{font-family:var(--display);font-weight:700;font-size:20px;margin:0 0 6px;letter-spacing:-.01em}
+.std p{margin:0;color:var(--muted);font-size:14px}
+
+/* RFP */
+.rfp{background:var(--chalk);color:var(--ink)}
+.rfp-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);border-left:1px solid var(--line-ink);border-right:1px solid var(--line-ink)}
+.rfp-copy{padding:clamp(40px,5vw,80px) clamp(20px,3.5vw,52px);border-right:1px solid var(--line-ink);display:flex;flex-direction:column}
+.rfp-copy .sec-id{color:var(--muted-ink);margin-bottom:22px}
+.rfp-copy .sec-id b{color:#a34c14}
+.rfp-copy h2{margin-bottom:22px}
+.rfp-copy p{color:#3d3a35;max-width:440px;margin:0 0 32px}
+.rfp-steps{list-style:none;margin:auto 0 0;padding:0;border-top:1px solid var(--line-ink)}
+.rfp-steps li{display:grid;grid-template-columns:48px 1fr;gap:10px;padding:14px 0;border-bottom:1px solid var(--line-ink);font-size:15px}
+.rfp-steps li span{font-family:var(--mono);font-size:12px;color:#a34c14;padding-top:3px}
+.rfp-form{padding:clamp(32px,4vw,64px) clamp(20px,3.5vw,52px)}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px 24px}
+.field{display:flex;flex-direction:column;gap:8px;min-width:0}
+.field.full{grid-column:1/-1}
+.field label{font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-ink)}
+.field input,.field select,.field textarea{width:100%;background:transparent;border:0;border-bottom:1px solid rgba(23,25,28,.45);padding:10px 0;border-radius:0;color:var(--ink);font-size:16px}
+.field textarea{min-height:110px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-bottom-color:var(--ochre);box-shadow:0 1px 0 var(--ochre)}
+.field select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--ink) 50%),linear-gradient(135deg,var(--ink) 50%,transparent 50%);background-position:calc(100% - 14px) 50%,calc(100% - 8px) 50%;background-size:6px 6px;background-repeat:no-repeat}
+.checks{display:flex;flex-wrap:wrap;gap:8px}
+.checks label{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(23,25,28,.4);padding:8px 12px;cursor:pointer;font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink)}
+.checks input{accent-color:var(--ochre);margin:0}
+.checks label:has(input:checked){background:var(--ink);color:var(--concrete)}
+.form-foot{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;margin-top:34px;padding-top:24px;border-top:1px solid var(--line-ink)}
+.form-foot p{margin:0;font-size:13px;color:var(--muted-ink);max-width:340px}
+.btn-dark{background:var(--ink);color:var(--concrete);border:0}
+.btn-dark:hover{background:var(--ochre);color:var(--ink)}
+.form-msg{margin:18px 0 0;font-family:var(--mono);font-size:12.5px;letter-spacing:.04em;color:#8a3f10;min-height:1.4em}
+
+/* footer */
+footer{padding:0}
+.foot-big{border-bottom:1px solid var(--line);overflow:hidden}
+.foot-big .wrap{padding:clamp(36px,5vw,72px) 0}
+.foot-word{font-family:var(--display);font-weight:700;font-size:clamp(52px,13.2vw,190px);line-height:.85;letter-spacing:-.05em;text-transform:uppercase;white-space:nowrap}
+.foot-word span{color:transparent;-webkit-text-stroke:1.5px var(--concrete)}
+.foot-row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:22px 0 30px;font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.foot-row a{color:var(--concrete)}
+
+/* mobile bar */
+.mobile-bar{display:none}
+
+@media (max-width:1080px){
+  .navlinks{display:none}
+  .nav .wrap{grid-template-columns:1fr auto}
+  .brand{border-right:0}
+  .hero .wrap{grid-template-columns:minmax(0,1fr)}
+  .hero-copy{border-right:0;border-bottom:1px solid var(--line)}
+  .hero-visual{min-height:0}
+  .drawing{aspect-ratio:16/11}
+  .sec-head{grid-template-columns:140px 1fr}
+  .sec-note{grid-column:2;max-width:520px}
+  .est-grid,.rfp-grid{grid-template-columns:minmax(0,1fr)}
+  .est-controls{border-right:0;border-bottom:1px solid var(--line)}
+  .rfp-copy{border-right:0;border-bottom:1px solid var(--line-ink)}
+  .matrix{grid-template-columns:repeat(2,1fr)}
+  .mcell:nth-child(2){border-right:0}
+  .mcell:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .sector-panel{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .sp-main{grid-column:1/-1;border-right:0;border-bottom:1px solid var(--line-ink)}
+  .std-grid{grid-template-columns:1fr}
+  .std-intro{border-right:0;border-bottom:1px solid var(--line)}
+}
+@media (max-width:680px){
+  body{padding-bottom:64px}
+  .concept .wrap{flex-direction:column;align-items:flex-start;gap:6px;font-size:11.5px}
+  .concept .tag{display:none}
+  .nav .wrap{min-height:62px}
+  .nav-cta{padding:0 16px}
+  .brand-name small{font-size:9px}
+  h1{font-size:clamp(44px,13.5vw,64px)}
+  .hero-meta{grid-template-columns:1fr;margin-top:40px}
+  .hero-meta div{border-right:0;margin-right:0;border-bottom:1px solid var(--line);padding:12px 0;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+  .hero-meta div:last-child{border-bottom:0}
+  .hero-meta dd{margin:0;text-align:right}
+  .drawing{aspect-ratio:5/4;padding:10px}
+  .stamp{right:16px;top:16px}
+  .sec-head{grid-template-columns:1fr;gap:14px;align-items:start}
+  .sec-note{grid-column:1}
+  .types{grid-template-columns:1fr 1fr}
+  .type{min-height:92px;padding:14px 12px}
+  .type .t{font-size:17px}
+  .out-top{grid-template-columns:1fr 1fr}
+  .out-top>div:first-child{grid-column:1/-1;border-right:0;border-bottom:1px solid var(--line)}
+  .phase{grid-template-columns:32px 1fr auto;gap:10px;row-gap:8px}
+  .phase .bar{grid-column:2/4;height:18px}
+  .phase .bar i{top:5px;height:8px}
+  .scope{grid-template-columns:1fr;gap:12px}
+  .scope ul{grid-template-columns:1fr}
+  .matrix{grid-template-columns:1fr}
+  .mcell{border-right:0;border-bottom:1px solid var(--line)}
+  .mcell:last-child{border-bottom:0}
+  .mfig{aspect-ratio:4/3}
+  .tabs{grid-template-columns:1fr 1fr}
+  .tab{padding:16px 14px}
+  .tab:nth-child(2){border-right:0}
+  .tab:nth-child(-n+2){border-bottom:1px solid var(--line-ink)}
+  .sector-panel{grid-template-columns:1fr}
+  .sp-fig{border-right:0;border-bottom:1px solid var(--line-ink)}
+  .std-items{grid-template-columns:1fr}
+  .std{border-right:0;border-bottom:1px solid var(--line);min-height:0}
+  .std:nth-child(n+4){border-bottom:1px solid var(--line)}
+  .std:last-child{border-bottom:0}
+  .form-grid{grid-template-columns:1fr}
+  .foot-word{white-space:normal}
+  .mobile-bar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:30;height:64px;border-top:1px solid var(--ink)}
+  .mobile-bar a{display:flex;align-items:center;justify-content:center;text-decoration:none;font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:600}
+  .mobile-bar a:first-child{background:var(--concrete);color:var(--ink)}
+  .mobile-bar a:last-child{background:var(--ochre);color:var(--ink)}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.hero .wrap>*,.est-grid>*,.est-out,.est-controls,.out-top>*,.sec-head>*,.sector-panel>*,.matrix>*,.std-grid>*,.std-items>*,.rfp-grid>*,.scope>*,.phase>*{min-width:0}
+.sec-head,.out-top,.sector-panel,.tabs,.std-items{grid-template-columns:minmax(0,1fr)}
+@media (min-width:681px){
+  .sec-head{grid-template-columns:140px minmax(0,1fr)}
+  .out-top{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,1fr)}
+  .sector-panel{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .tabs{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .std-items{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (min-width:1081px){
+  .sec-head{grid-template-columns:220px minmax(0,1fr) auto}
+  .sector-panel{grid-template-columns:minmax(0,5fr) minmax(0,4fr) minmax(0,3fr)}
+}
+h1{font-size:clamp(40px,5.4vw,84px)}
+.foot-word{font-size:clamp(44px,9.6vw,138px);white-space:normal}
+.nav .wrap{grid-template-columns:minmax(0,1fr) auto}
+@media (min-width:1081px){.nav .wrap{grid-template-columns:auto minmax(0,1fr) auto}}
+
+@media (max-width:680px){
+  .tabs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .phase .pn{grid-column:1;grid-row:1}
+  .phase .pt{grid-column:2;grid-row:1}
+  .phase .pw{grid-column:3;grid-row:1;align-self:center}
+  .phase .bar{grid-column:2/4;grid-row:2}
+  .stamp{display:none}
+  .sheet-foot span{white-space:nowrap}
+  .sheet-foot{font-size:10px}
+  .brand-name{font-size:16px}
+}
+</style>
+</head>
+<body>
+
+<div class="concept">
+  <div class="wrap">
+    <span><b>Custom B2B Construction Homepage Concept</b> by Ruslan Belov — tailored to your company's real projects &amp; branding</span>
+    <span class="tag">DEMO CONCEPT</span>
+  </div>
+</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Apex Structural concept home">
+      <span class="mark" aria-hidden="true"></span>
+      <span class="brand-name">APEX STRUCTURAL<small>COMMERCIAL B2B CONSTRUCTION CONCEPT</small></span>
+    </a>
+    <nav class="navlinks" aria-label="Primary">
+      <a href="#estimator"><span>01</span>Estimator</a>
+      <a href="#delivery"><span>02</span>Delivery</a>
+      <a href="#sectors"><span>03</span>Sectors</a>
+      <a href="#standards"><span>04</span>Standards</a>
+    </nav>
+    <a class="nav-cta" href="#rfp">Submit RFP →</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-grid" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="hero-copy">
+      <p class="kicker mono"><i></i>APEX STRUCTURAL — Commercial B2B Construction Concept</p>
+      <h1 id="hero-title">Built to<br><span class="outline">drawing.</span><br><span class="accent">Delivered</span><br>to programme.</h1>
+      <p class="lead">Commercial construction for developers, operators and corporate occupiers — warehouses, industrial shells, office fit-outs and retail complexes, run from tender to handover against one coordinated programme.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#rfp">Request a tender response <span class="arr">→</span></a>
+        <a class="btn btn-ghost" href="#estimator">Estimate scope &amp; timeline</a>
+      </div>
+      <dl class="hero-meta">
+        <div><dt>Sectors</dt><dd>Logistics · Industrial · Workplace · Retail</dd></div>
+        <div><dt>Engagement</dt><dd>Tender / RFP / Design &amp; Build</dd></div>
+        <div><dt>Delivery</dt><dd>Single point of contact</dd></div>
+      </dl>
+    </div>
+    <div class="hero-visual">
+      <div class="sheet-head"><span>DWG <b>A-101</b> · PORTAL FRAME ELEVATION</span><span>SCALE NTS</span></div>
+      <div class="drawing">
+        <span class="stamp">Concept · Not for construction</span>
+        <svg viewBox="0 0 520 400" role="img" aria-label="Blueprint-style elevation of a steel portal frame warehouse with dimension lines and grid references">
+          <defs>
+            <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#17191c" stroke-width=".6" opacity=".35"/></pattern>
+          </defs>
+          <g stroke="#17191c" fill="none" stroke-linecap="square">
+            <!-- grid lines -->
+            <g stroke-dasharray="10 4 2 4" stroke-width=".7" opacity=".55">
+              <line x1="90" y1="30" x2="90" y2="340"/><line x1="250" y1="30" x2="250" y2="340"/><line x1="410" y1="30" x2="410" y2="340"/>
+            </g>
+            <!-- grid bubbles -->
+            <g stroke-width="1"><circle cx="90" cy="22" r="11"/><circle cx="250" cy="22" r="11"/><circle cx="410" cy="22" r="11"/></g>
+            <g font-family="IBM Plex Mono, monospace" font-size="11" fill="#17191c" stroke="none" text-anchor="middle"><text x="90" y="26">A</text><text x="250" y="26">B</text><text x="410" y="26">C</text></g>
+            <!-- ground -->
+            <line x1="30" y1="320" x2="490" y2="320" stroke-width="1.6"/>
+            <rect x="30" y="320" width="460" height="12" fill="url(#hatch)" stroke="none"/>
+            <!-- footings -->
+            <rect x="74" y="320" width="32" height="22" stroke-width="1"/><rect x="394" y="320" width="32" height="22" stroke-width="1"/>
+            <!-- columns (I-section double lines) -->
+            <g stroke-width="1.6">
+              <line x1="84" y1="320" x2="84" y2="190"/><line x1="96" y1="320" x2="96" y2="190"/>
+              <line x1="404" y1="320" x2="404" y2="190"/><line x1="416" y1="320" x2="416" y2="190"/>
+            </g>
+            <!-- rafters -->
+            <g stroke-width="1.6">
+              <polyline points="82,192 250,112 418,192"/>
+              <polyline points="88,202 250,124 412,202"/>
+            </g>
+            <!-- apex + haunch plates -->
+            <line x1="250" y1="110" x2="250" y2="128" stroke-width="1.2"/>
+            <line x1="78" y1="190" x2="102" y2="190" stroke-width="1.2"/>
+            <line x1="398" y1="190" x2="422" y2="190" stroke-width="1.2"/>
+            <!-- purlins -->
+            <g fill="#d96b27" stroke="#d96b27">
+              <rect x="118" y="166" width="7" height="7"/><rect x="160" y="146" width="7" height="7"/><rect x="202" y="126" width="7" height="7"/>
+              <rect x="292" y="126" width="7" height="7"/><rect x="334" y="146" width="7" height="7"/><rect x="376" y="166" width="7" height="7"/>
+            </g>
+            <!-- cladding outline -->
+            <polyline points="70,320 70,196 250,100 430,196 430,320" stroke-width=".8" stroke-dasharray="4 3" opacity=".7"/>
+            <!-- dock door -->
+            <rect x="214" y="246" width="72" height="74" stroke-width="1.1"/>
+            <g stroke-width=".5" opacity=".6"><line x1="214" y1="260" x2="286" y2="260"/><line x1="214" y1="274" x2="286" y2="274"/><line x1="214" y1="288" x2="286" y2="288"/><line x1="214" y1="302" x2="286" y2="302"/></g>
+            <!-- personnel door -->
+            <rect x="120" y="270" width="26" height="50" stroke-width="1"/>
+            <!-- dimension: span -->
+            <g stroke-width=".7">
+              <line x1="90" y1="362" x2="410" y2="362"/>
+              <line x1="90" y1="350" x2="90" y2="370"/><line x1="410" y1="350" x2="410" y2="370"/>
+              <line x1="84" y1="368" x2="96" y2="356"/><line x1="404" y1="368" x2="416" y2="356"/>
+            </g>
+            <text x="250" y="356" font-family="IBM Plex Mono, monospace" font-size="11" fill="#17191c" stroke="none" text-anchor="middle">SPAN 32 000</text>
+            <!-- dimension: eaves height -->
+            <g stroke-width=".7">
+              <line x1="466" y1="190" x2="466" y2="320"/>
+              <line x1="440" y1="190" x2="474" y2="190"/><line x1="440" y1="320" x2="474" y2="320"/>
+              <line x1="460" y1="196" x2="472" y2="184"/><line x1="460" y1="326" x2="472" y2="314"/>
+            </g>
+            <text x="482" y="258" font-family="IBM Plex Mono, monospace" font-size="11" fill="#17191c" stroke="none" text-anchor="middle" transform="rotate(-90 482 258)">EAVES 9 500</text>
+            <!-- pitch -->
+            <text x="318" y="128" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#a34c14" stroke="none">6° PITCH</text>
+            <line x1="300" y1="118" x2="330" y2="104" stroke="#d96b27" stroke-width="1"/>
+          </g>
+        </svg>
+      </div>
+      <div class="sheet-foot"><span>GRID A–C</span><span>REV <b>C0</b> · CONCEPT</span><span>X 51.50 · Y −0.12</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec estimator" id="estimator" aria-labelledby="est-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-id"><b>01</b>Scope tool</div>
+      <h2 id="est-title">Commercial scope<br>&amp; timeline estimator</h2>
+      <p class="sec-note">Select a project type and floor area to see an indicative phase breakdown. Built as a lead-qualifying tool for tender enquiries.</p>
+    </div>
+    <div class="est-grid">
+      <div class="est-controls">
+        <p class="est-label"><span>Project type</span><span id="typeCode">T-01</span></p>
+        <div class="types" role="group" aria-label="Project type">
+          <button class="type" type="button" data-type="warehouse" aria-pressed="true"><span class="n">T-01</span><span class="t">Warehouse</span></button>
+          <button class="type" type="button" data-type="office" aria-pressed="false"><span class="n">T-02</span><span class="t">Office Fit-out</span></button>
+          <button class="type" type="button" data-type="industrial" aria-pressed="false"><span class="n">T-03</span><span class="t">Industrial Shell</span></button>
+          <button class="type" type="button" data-type="retail" aria-pressed="false"><span class="n">T-04</span><span class="t">Retail Complex</span></button>
+        </div>
+        <p class="est-label"><span>Gross floor area</span><span>SQ FT</span></p>
+        <div class="area-readout"><output id="areaOut" for="area">40,000</output><span>sq ft</span></div>
+        <input type="range" id="area" min="5000" max="250000" step="1000" value="40000" aria-label="Gross floor area in square feet">
+        <div class="ticks"><span>5k</span><span>50k</span><span>100k</span><span>150k</span><span>200k</span><span>250k</span></div>
+
+        <div class="complexity">
+          <p class="est-label"><span>Specification level</span><span id="specCode">S-02</span></p>
+          <div class="seg" role="group" aria-label="Specification level">
+            <button type="button" data-spec="0.9" aria-pressed="false">Shell</button>
+            <button type="button" data-spec="1" aria-pressed="true">Standard</button>
+            <button type="button" data-spec="1.18" aria-pressed="false">High spec</button>
+          </div>
+        </div>
+        <p class="demo-note"><b>Concept demo.</b> Durations are illustrative planning ranges generated by this demo, not a quotation, programme or commitment.</p>
+      </div>
+
+      <div class="est-out" aria-live="polite">
+        <div class="out-top">
+          <div><span class="out-k">Indicative programme</span><span class="out-v" id="weeksOut">34<small>weeks</small></span><span class="out-sub" id="rangeOut">Range 30–38 weeks, tender to handover</span></div>
+          <div><span class="out-k">Project type</span><span class="out-v" id="typeOut" style="font-size:clamp(22px,2.2vw,30px)">Warehouse</span><span class="out-sub" id="specOut">Standard specification</span></div>
+          <div><span class="out-k">Area</span><span class="out-v" id="areaOut2" style="font-size:clamp(22px,2.2vw,30px)">40,000<small>sq ft</small></span><span class="out-sub" id="sqmOut">≈ 3,716 m²</span></div>
+        </div>
+        <div class="phases" id="phases"></div>
+        <div class="scope">
+          <span class="out-k">Indicative scope</span>
+          <ul id="scopeList"></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="delivery" aria-labelledby="del-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-id"><b>02</b>Delivery matrix</div>
+      <h2 id="del-title">Four stages.<br>One programme.</h2>
+      <p class="sec-note">How a commercial package moves from tender documents to a handed-over building.</p>
+    </div>
+    <div class="matrix">
+      <article class="mcell">
+        <div class="mfig"><span class="coord">X0 · Y0</span>
+          <svg viewBox="0 0 200 200" aria-hidden="true" fill="none" stroke="#e3ded3" stroke-width="1.2">
+            <rect x="40" y="26" width="120" height="150"/>
+            <path d="M56 50h88M56 64h88M56 78h60"/>
+            <rect x="56" y="96" width="88" height="60"/>
+            <path d="M56 116h88M56 136h88M86 96v60M116 96v60" stroke-opacity=".45"/>
+            <circle cx="140" cy="150" r="16" stroke="#d96b27"/>
+            <path d="M133 150l5 5 9-10" stroke="#d96b27"/>
+            <path d="M30 26h-8v150h8M170 26h8v150h-8" stroke-opacity=".5"/>
+          </svg>
+        </div>
+        <div class="mbody"><span class="mnum">01</span><h3>Tender &amp; pre-construction</h3><p>Review drawings, specifications and bills, then return a priced, programmed response with clarifications.</p>
+          <ul><li>Document review <span>A</span></li><li>Programme &amp; logistics plan <span>B</span></li><li>Clarifications schedule <span>C</span></li></ul></div>
+      </article>
+      <article class="mcell">
+        <div class="mfig"><span class="coord">X1 · Y0</span>
+          <svg viewBox="0 0 200 200" aria-hidden="true" fill="none" stroke="#e3ded3" stroke-width="1.2">
+            <path d="M24 160h152"/>
+            <path d="M40 160v-22h30v22M130 160v-22h30v22"/>
+            <path d="M50 138V70M60 138V70M140 138V70M150 138V70"/>
+            <path d="M46 70L100 36l54 34M52 78L100 46l48 32"/>
+            <path d="M100 36v10"/>
+            <path d="M60 104h80M60 70v68" stroke-opacity=".35" stroke-dasharray="4 3"/>
+            <path d="M30 176h140" stroke="#d96b27"/>
+            <path d="M30 171v10M170 171v10" stroke="#d96b27"/>
+          </svg>
+        </div>
+        <div class="mbody"><span class="mnum">02</span><h3>Groundworks &amp; structure</h3><p>Enabling works, foundations, slabs and the primary frame set out and inspected before anything is closed up.</p>
+          <ul><li>Enabling &amp; excavation <span>A</span></li><li>Foundations &amp; slab <span>B</span></li><li>Steel / concrete frame <span>C</span></li></ul></div>
+      </article>
+      <article class="mcell">
+        <div class="mfig"><span class="coord">X0 · Y1</span>
+          <svg viewBox="0 0 200 200" aria-hidden="true" fill="none" stroke="#e3ded3" stroke-width="1.2">
+            <rect x="34" y="40" width="132" height="124"/>
+            <path d="M34 70h132M34 100h132M34 130h132" stroke-opacity=".4"/>
+            <path d="M60 40v124M86 40v124M112 40v124M138 40v124" stroke-opacity=".4"/>
+            <rect x="86" y="100" width="52" height="30" stroke="#d96b27"/>
+            <path d="M112 70v30M112 130v34" stroke="#d96b27" stroke-dasharray="3 3"/>
+            <path d="M150 52h10v10"/>
+          </svg>
+        </div>
+        <div class="mbody"><span class="mnum">03</span><h3>Envelope &amp; services</h3><p>Roof, cladding and glazing make the building weathertight; MEP services are coordinated and installed.</p>
+          <ul><li>Roof &amp; cladding <span>A</span></li><li>Glazing &amp; doors <span>B</span></li><li>MEP first &amp; second fix <span>C</span></li></ul></div>
+      </article>
+      <article class="mcell">
+        <div class="mfig"><span class="coord">X1 · Y1</span>
+          <svg viewBox="0 0 200 200" aria-hidden="true" fill="none" stroke="#e3ded3" stroke-width="1.2">
+            <path d="M30 150l70-34 70 34-70 34z"/>
+            <path d="M30 150v-70l70-34 70 34v70" stroke-opacity=".6"/>
+            <path d="M100 46v70"/>
+            <path d="M30 80l70 36 70-36" stroke-opacity=".6"/>
+            <path d="M78 146l14 12 30-30" stroke="#d96b27" stroke-width="2"/>
+            <circle cx="160" cy="40" r="12" stroke-opacity=".6"/>
+            <path d="M160 34v12M154 40h12" stroke-opacity=".6"/>
+          </svg>
+        </div>
+        <div class="mbody"><span class="mnum">04</span><h3>Fit-out &amp; handover</h3><p>Finishes, commissioning and snagging, closed out with O&amp;M manuals and as-built drawings.</p>
+          <ul><li>Finishes &amp; fit-out <span>A</span></li><li>Testing &amp; commissioning <span>B</span></li><li>Handover pack <span>C</span></li></ul></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec sectors" id="sectors" aria-labelledby="sec-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-id"><b>03</b>Sectors</div>
+      <h2 id="sec-title">Featured<br>commercial sectors</h2>
+      <p class="sec-note">Switch sectors to see the typical scope, drawing type and coordination focus for each.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Commercial sectors">
+      <button class="tab" role="tab" id="tab-0" aria-controls="panel-0" aria-selected="true"><span class="n">S-01</span><span class="t">Logistics &amp; Warehousing</span></button>
+      <button class="tab" role="tab" id="tab-1" aria-controls="panel-1" aria-selected="false" tabindex="-1"><span class="n">S-02</span><span class="t">Industrial &amp; Manufacturing</span></button>
+      <button class="tab" role="tab" id="tab-2" aria-controls="panel-2" aria-selected="false" tabindex="-1"><span class="n">S-03</span><span class="t">Corporate Workplaces</span></button>
+      <button class="tab" role="tab" id="tab-3" aria-controls="panel-3" aria-selected="false" tabindex="-1"><span class="n">S-04</span><span class="t">Retail &amp; Mixed-use</span></button>
+    </div>
+
+    <div class="sector-panel" role="tabpanel" id="panel-0" aria-labelledby="tab-0">
+      <div class="sp-main"><span class="sp-code">S-01 · Site plan</span><h3>Distribution space built around the yard</h3>
+        <p>Large-span portal frames, heavy-duty slabs and dock layouts planned with the operator's vehicle movements, racking and future expansion in mind.</p>
+        <ul class="sp-list"><li><span>01</span>Steel portal frame and insulated roof &amp; wall cladding</li><li><span>02</span>Laser-screed floor slabs to flatness specification</li><li><span>03</span>Loading docks, levellers, yards and HGV circulation</li><li><span>04</span>Office pods and welfare within the warehouse shell</li></ul></div>
+      <div class="sp-fig"><svg viewBox="0 0 320 240" aria-hidden="true" fill="none" stroke="#17191c" stroke-width="1.2">
+        <rect x="20" y="20" width="280" height="200" stroke-dasharray="5 4" stroke-opacity=".5"/>
+        <rect x="50" y="44" width="180" height="110"/>
+        <path d="M50 80h180M50 118h180M95 44v110M140 44v110M185 44v110" stroke-opacity=".3"/>
+        <g stroke="#d96b27"><rect x="62" y="154" width="22" height="12"/><rect x="104" y="154" width="22" height="12"/><rect x="146" y="154" width="22" height="12"/><rect x="188" y="154" width="22" height="12"/></g>
+        <rect x="230" y="60" width="44" height="94"/>
+        <path d="M40 186h250" stroke-dasharray="8 5"/>
+        <path d="M250 200h30m-8-5 8 5-8 5"/>
+        <text x="140" y="104" font-family="IBM Plex Mono, monospace" font-size="11" fill="#17191c" stroke="none" text-anchor="middle">WAREHOUSE</text>
+      </svg></div>
+      <dl class="sp-specs"><div><dt>Typical structure</dt><dd>Steel portal frame</dd></div><div><dt>Key coordination</dt><dd>Yard logistics &amp; slab flatness</dd></div><div><dt>Drawing set</dt><dd>Site plan + elevations</dd></div><div><dt>Estimator type</dt><dd>T-01 Warehouse</dd></div></dl>
+    </div>
+
+    <div class="sector-panel" role="tabpanel" id="panel-1" aria-labelledby="tab-1" hidden>
+      <div class="sp-main"><span class="sp-code">S-02 · Section</span><h3>Shells that carry the process</h3>
+        <p>Industrial buildings designed around plant loads, crane rails, services routes and floor loadings, with the structure coordinated before fabrication starts.</p>
+        <ul class="sp-list"><li><span>01</span>Heavy foundations, pits and machine bases</li><li><span>02</span>Long-span frames with crane beams where required</li><li><span>03</span>Process services, power and ventilation routes</li><li><span>04</span>External works, hardstanding and service yards</li></ul></div>
+      <div class="sp-fig"><svg viewBox="0 0 320 240" aria-hidden="true" fill="none" stroke="#17191c" stroke-width="1.2">
+        <path d="M20 200h280" stroke-width="1.6"/>
+        <path d="M50 200V70h20v130M250 200V70h20v130"/>
+        <path d="M50 70l40-24 40 24 40-24 40 24 40-24 20 24" />
+        <path d="M70 96h180" stroke="#d96b27" stroke-width="2"/>
+        <rect x="140" y="96" width="36" height="22" stroke="#d96b27"/>
+        <path d="M158 118v30" stroke="#d96b27"/>
+        <rect x="110" y="170" width="100" height="30" stroke-dasharray="4 3"/>
+        <path d="M30 214h260" stroke-opacity=".4"/>
+        <text x="160" y="190" font-family="IBM Plex Mono, monospace" font-size="10" fill="#17191c" stroke="none" text-anchor="middle">MACHINE BASE</text>
+      </svg></div>
+      <dl class="sp-specs"><div><dt>Typical structure</dt><dd>Long-span frame, crane beams</dd></div><div><dt>Key coordination</dt><dd>Plant loads &amp; services</dd></div><div><dt>Drawing set</dt><dd>Sections + foundation layout</dd></div><div><dt>Estimator type</dt><dd>T-03 Industrial Shell</dd></div></dl>
+    </div>
+
+    <div class="sector-panel" role="tabpanel" id="panel-2" aria-labelledby="tab-2" hidden>
+      <div class="sp-main"><span class="sp-code">S-03 · Floor plan</span><h3>Fit-outs delivered around the working day</h3>
+        <p>Cat A and Cat B office fit-outs for landlords and occupiers — partitions, ceilings, finishes and services planned so occupied floors can keep operating.</p>
+        <ul class="sp-list"><li><span>01</span>Strip-out and base-build preparation</li><li><span>02</span>Partitions, glazed fronts and acoustic ceilings</li><li><span>03</span>MEP modifications, lighting and data</li><li><span>04</span>Joinery, finishes, furniture coordination</li></ul></div>
+      <div class="sp-fig"><svg viewBox="0 0 320 240" aria-hidden="true" fill="none" stroke="#17191c" stroke-width="1.2">
+        <rect x="30" y="26" width="260" height="188"/>
+        <path d="M120 26v80h-90M120 106v108M120 150h170M200 150v64M240 26v60h50"/>
+        <rect x="140" y="44" width="80" height="36" stroke="#d96b27"/>
+        <path d="M146 170h40M146 184h40" stroke-opacity=".5"/>
+        <circle cx="70" cy="160" r="14" stroke-opacity=".6"/>
+        <path d="M30 26h260" stroke-width="3" stroke-opacity=".25"/>
+        <text x="180" y="66" font-family="IBM Plex Mono, monospace" font-size="10" fill="#a34c14" stroke="none" text-anchor="middle">MEETING</text>
+      </svg></div>
+      <dl class="sp-specs"><div><dt>Typical scope</dt><dd>Cat A / Cat B fit-out</dd></div><div><dt>Key coordination</dt><dd>Occupied buildings &amp; access</dd></div><div><dt>Drawing set</dt><dd>Floor plans + reflected ceilings</dd></div><div><dt>Estimator type</dt><dd>T-02 Office Fit-out</dd></div></dl>
+    </div>
+
+    <div class="sector-panel" role="tabpanel" id="panel-3" aria-labelledby="tab-3" hidden>
+      <div class="sp-main"><span class="sp-code">S-04 · Elevation</span><h3>Retail shells ready for tenants</h3>
+        <p>Retail complexes and mixed-use podiums delivered as shells or fitted units, with shopfronts, public realm and tenant coordination on the critical path.</p>
+        <ul class="sp-list"><li><span>01</span>Structural frame, slabs and cores</li><li><span>02</span>Shopfronts, entrances and canopies</li><li><span>03</span>Unit shells prepared for tenant fit-out</li><li><span>04</span>Public realm, parking and servicing</li></ul></div>
+      <div class="sp-fig"><svg viewBox="0 0 320 240" aria-hidden="true" fill="none" stroke="#17191c" stroke-width="1.2">
+        <path d="M20 206h280" stroke-width="1.6"/>
+        <rect x="40" y="56" width="240" height="150"/>
+        <path d="M40 106h240"/>
+        <path d="M60 70h50M120 70h50M180 70h50"/>
+        <g stroke="#d96b27"><rect x="56" y="126" width="56" height="80"/><rect x="132" y="126" width="56" height="80"/><rect x="208" y="126" width="56" height="80"/></g>
+        <path d="M40 116h240" stroke-dasharray="3 3" stroke-opacity=".6"/>
+        <path d="M30 40h260" stroke-opacity=".4"/>
+      </svg></div>
+      <dl class="sp-specs"><div><dt>Typical structure</dt><dd>Frame, slabs &amp; cores</dd></div><div><dt>Key coordination</dt><dd>Tenants &amp; shopfronts</dd></div><div><dt>Drawing set</dt><dd>Elevations + unit layouts</dd></div><div><dt>Estimator type</dt><dd>T-04 Retail Complex</dd></div></dl>
+    </div>
+  </div>
+</section>
+
+<section class="sec standards" id="standards" aria-labelledby="std-title">
+  <div class="wrap">
+    <div class="std-grid">
+      <div class="std-intro">
+        <div class="sec-id"><b>04</b>Standards</div>
+        <h2 id="std-title">Safety &amp; structural standards</h2>
+        <p>The controls a B2B client expects to see written into the delivery process. Replace these with your company's actual certifications and procedures.</p>
+      </div>
+      <div class="std-items">
+        <div class="std"><span class="code">STD-01</span><div><h3>Health &amp; safety planning</h3><p>Construction-phase plans, risk assessments and method statements agreed before work starts.</p></div></div>
+        <div class="std"><span class="code">STD-02</span><div><h3>Structural hold points</h3><p>Inspection and sign-off of reinforcement, connections and slabs before they are covered.</p></div></div>
+        <div class="std"><span class="code">STD-03</span><div><h3>Temporary works</h3><p>Designed, checked and coordinated temporary works for excavation, propping and lifting.</p></div></div>
+        <div class="std"><span class="code">STD-04</span><div><h3>Quality records</h3><p>Material certificates, test results and inspection records compiled through the build.</p></div></div>
+        <div class="std"><span class="code">STD-05</span><div><h3>Site logistics</h3><p>Segregated routes, lifting plans and delivery scheduling for live commercial sites.</p></div></div>
+        <div class="std"><span class="code">STD-06</span><div><h3>Handover documentation</h3><p>As-built drawings, O&amp;M manuals and commissioning records issued at completion.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="rfp" id="rfp" aria-labelledby="rfp-title">
+  <div class="wrap">
+    <div class="rfp-grid">
+      <div class="rfp-copy">
+        <div class="sec-id"><b>05</b>Tender desk</div>
+        <h2 id="rfp-title">Submit a tender<br>or RFP</h2>
+        <p>Send the project outline and tender documents. The estimating team reviews the package and confirms next steps and a submission date.</p>
+        <ol class="rfp-steps">
+          <li><span>01</span>Share project type, location, area and tender deadline</li>
+          <li><span>02</span>Attach or link drawings, specifications and bills</li>
+          <li><span>03</span>Receive clarification queries and a programmed response</li>
+        </ol>
+      </div>
+      <form class="rfp-form" id="rfpForm" novalidate>
+        <div class="form-grid">
+          <div class="field"><label for="org">Organisation</label><input id="org" name="org" autocomplete="organization" placeholder="Company name"></div>
+          <div class="field"><label for="contact">Contact name</label><input id="contact" name="contact" autocomplete="name" placeholder="Full name"></div>
+          <div class="field"><label for="email">Work email</label><input id="email" name="email" type="email" autocomplete="email" placeholder="name@company.com"></div>
+          <div class="field"><label for="ptype">Project type</label><select id="ptype" name="ptype"><option>Warehouse</option><option>Office Fit-out</option><option>Industrial Shell</option><option>Retail Complex</option><option>Other commercial</option></select></div>
+          <div class="field"><label for="parea">Approx. floor area (sq ft)</label><input id="parea" name="parea" inputmode="numeric" placeholder="e.g. 40,000"></div>
+          <div class="field"><label for="deadline">Tender deadline</label><input id="deadline" name="deadline" type="date"></div>
+          <div class="field full"><span class="mono" style="color:var(--muted-ink);font-size:11.5px;letter-spacing:.12em" id="pkgLabel">Documents available</span>
+            <div class="checks" role="group" aria-labelledby="pkgLabel">
+              <label><input type="checkbox" name="docs" value="drawings">Drawings</label>
+              <label><input type="checkbox" name="docs" value="specs">Specifications</label>
+              <label><input type="checkbox" name="docs" value="boq">Bill of quantities</label>
+              <label><input type="checkbox" name="docs" value="programme">Programme</label>
+            </div>
+          </div>
+          <div class="field full"><label for="brief">Project brief</label><textarea id="brief" name="brief" placeholder="Location, scope, procurement route and any constraints"></textarea></div>
+        </div>
+        <div class="form-foot">
+          <p>Demo form for this concept — nothing is sent. On the live site it would route to your tender inbox.</p>
+          <button class="btn btn-dark" type="submit">Send tender enquiry <span class="arr">→</span></button>
+        </div>
+        <p class="form-msg" id="formMsg" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="foot-big"><div class="wrap"><div class="foot-word">Apex <span>Structural</span></div></div></div>
+  <div class="wrap foot-row">
+    <span>APEX STRUCTURAL — Commercial B2B Construction Concept · Fictional demo brand</span>
+    <span>Concept by <a href="https://ruslan-belov.github.io/redesign-previews/">Ruslan Belov</a></span>
+  </div>
+</footer>
+
+<div class="mobile-bar" aria-label="Quick actions">
+  <a href="#estimator">Estimate scope</a>
+  <a href="#rfp">Submit RFP →</a>
+</div>
+
+<script>
+(function(){
+  var TYPES = {
+    warehouse:{name:"Warehouse",code:"T-01",base:14,per10k:4.2,
+      phases:[["Pre-construction",.14],["Groundworks & slab",.22],["Steel frame",.20],["Envelope & cladding",.20],["Fit-out & services",.14],["Commissioning & handover",.10]],
+      scope:["Portal frame fabrication & erection","Ground-bearing or suspended slab","Insulated roof & wall cladding","Dock levellers & yard works","Sprinklers, lighting & power","Office pod fit-out"]},
+    office:{name:"Office Fit-out",code:"T-02",base:6,per10k:2.6,
+      phases:[["Survey & design coordination",.16],["Strip-out & preparation",.14],["Partitions & ceilings",.24],["MEP modifications",.22],["Finishes & joinery",.16],["Snagging & handover",.08]],
+      scope:["Strip-out of existing fit-out","Partitions & glazed fronts","Acoustic ceilings & lighting","HVAC & small power modifications","Data & AV containment","Joinery, finishes & flooring"]},
+    industrial:{name:"Industrial Shell",code:"T-03",base:16,per10k:4.6,
+      phases:[["Pre-construction",.12],["Foundations & pits",.24],["Primary frame",.22],["Envelope",.18],["Services & bases",.16],["Handover",.08]],
+      scope:["Heavy foundations & machine bases","Long-span frame & crane beams","Roof & wall cladding","Process services routes","Hardstanding & service yard","Testing & handover pack"]},
+    retail:{name:"Retail Complex",code:"T-04",base:18,per10k:5.0,
+      phases:[["Pre-construction",.12],["Substructure",.18],["Frame & slabs",.24],["Envelope & shopfronts",.18],["Units & public realm",.20],["Tenant handover",.08]],
+      scope:["Frame, slabs & cores","Roof & facade","Shopfronts & entrances","Unit shells for tenants","MEP to landlord specification","Public realm & parking"]}
+  };
+  var SPECS = {"0.9":["S-01","Shell specification"],"1":["S-02","Standard specification"],"1.18":["S-03","High-spec specification"]};
+  var state = {type:"warehouse", area:40000, spec:1};
+  var $ = function(id){return document.getElementById(id)};
+  var fmt = function(n){return Math.round(n).toLocaleString("en-US")};
+
+  function render(){
+    var t = TYPES[state.type];
+    var weeks = (t.base + t.per10k * state.area/10000) * state.spec;
+    var total = Math.round(weeks);
+    $("weeksOut").innerHTML = total + "<small>weeks</small>";
+    $("rangeOut").textContent = "Range " + Math.round(total*0.9) + "–" + Math.round(total*1.12) + " weeks, tender to handover";
+    $("typeOut").textContent = t.name;
+    $("typeCode").textContent = t.code;
+    var sp = SPECS[String(state.spec)];
+    $("specOut").textContent = sp[1];
+    $("specCode").textContent = sp[0];
+    $("areaOut").textContent = fmt(state.area);
+    $("areaOut2").innerHTML = fmt(state.area) + "<small>sq ft</small>";
+    $("sqmOut").textContent = "≈ " + fmt(state.area*0.092903) + " m²";
+
+    var cursor = 0, html = "";
+    t.phases.forEach(function(p,i){
+      var w = weeks * p[1];
+      var left = cursor / weeks * 100;
+      var width = Math.max(p[1]*100, 1.5);
+      cursor += w;
+      html += '<div class="phase"><span class="pn">0'+(i+1)+'</span><span class="pt">'+p[0]+'</span><span class="bar" aria-hidden="true"><i style="left:'+left.toFixed(2)+'%;width:'+width.toFixed(2)+'%"></i></span><span class="pw">'+ (w<1.5 ? w.toFixed(1) : Math.round(w)) +' wk</span></div>';
+    });
+    $("phases").innerHTML = html;
+    $("scopeList").innerHTML = t.scope.map(function(s){return "<li>"+s+"</li>"}).join("");
+  }
+
+  document.querySelectorAll(".type").forEach(function(b){
+    b.addEventListener("click", function(){
+      state.type = b.dataset.type;
+      document.querySelectorAll(".type").forEach(function(x){x.setAttribute("aria-pressed", x===b ? "true":"false")});
+      render();
+    });
+  });
+  document.querySelectorAll(".seg button").forEach(function(b){
+    b.addEventListener("click", function(){
+      state.spec = parseFloat(b.dataset.spec);
+      document.querySelectorAll(".seg button").forEach(function(x){x.setAttribute("aria-pressed", x===b ? "true":"false")});
+      render();
+    });
+  });
+  var area = $("area");
+  function setP(){ area.style.setProperty("--p", ((area.value-area.min)/(area.max-area.min)*100)+"%"); }
+  area.addEventListener("input", function(){ state.area = +area.value; setP(); render(); });
+  setP(); render();
+
+  // sector tabs
+  var tabs = Array.prototype.slice.call(document.querySelectorAll(".tab"));
+  function selectTab(i){
+    tabs.forEach(function(t,j){
+      var on = i===j;
+      t.setAttribute("aria-selected", on?"true":"false");
+      t.tabIndex = on?0:-1;
+      $("panel-"+j).hidden = !on;
+    });
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener("click", function(){selectTab(i)});
+    t.addEventListener("keydown", function(e){
+      var n = null;
+      if(e.key==="ArrowRight") n=(i+1)%tabs.length;
+      if(e.key==="ArrowLeft") n=(i-1+tabs.length)%tabs.length;
+      if(n!==null){e.preventDefault();selectTab(n);tabs[n].focus();}
+    });
+  });
+
+  $("rfpForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    $("formMsg").textContent = "Demo only — this concept form does not send enquiries.";
+  });
+})();
+</script>
+</body>
+</html>
