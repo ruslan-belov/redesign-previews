@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dave Job Group — Handyman &amp; Property Maintenance | Sydney North Shore</title>
+<meta name="description" content="Handyman &amp; professional property maintenance on Sydney's Upper &amp; Lower North Shore. 2025 Quality Business Awards winner. No call-out fee. Call 0484 622 288.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#12263f;--navy2:#1b3454;--navy3:#0c1a2c;--amber:#d99a2b;--amber2:#f0b84a;--ochre:#b8791a;--cream:#faf6ee;--cream2:#f2ebdd;--ink:#1d2633;--muted:#5b6675;--line:#e6dcc9;--white:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:Fraunces,Georgia,"Times New Roman",serif;font-weight:600;line-height:1.12;margin:0;letter-spacing:-.01em}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ochre)}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--amber)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 22px;border-radius:999px;font-weight:600;font-size:15.5px;text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:transform .15s ease,box-shadow .15s ease,background .15s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn svg{width:18px;height:18px}
+.btn-amber{background:var(--amber);color:#1a1406;box-shadow:0 10px 24px -12px rgba(217,154,43,.9)}
+.btn-amber:hover{background:var(--amber2)}
+.btn-ghost{border-color:rgba(255,255,255,.35);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.08)}
+.btn-navy{background:var(--navy);color:#fff}
+
+/* top bar */
+.topbar{background:var(--navy3);color:#d9e1ec;font-size:13.5px}
+.topbar .wrap{display:flex;justify-content:space-between;gap:16px;padding:8px 0;flex-wrap:wrap}
+.topbar a{text-decoration:none}
+.topbar .tb-left{display:flex;gap:18px;flex-wrap:wrap}
+.topbar span,.topbar a{display:inline-flex;align-items:center;gap:7px}
+.topbar svg{width:14px;height:14px;color:var(--amber2)}
+
+header.nav{position:sticky;top:0;z-index:50;background:rgba(250,246,238,.92);backdrop-filter:saturate(160%) blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:74px;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand .mark{width:44px;height:44px;border-radius:12px;background:var(--navy);display:grid;place-items:center;color:var(--amber2)}
+.brand .mark svg{width:26px;height:26px}
+.brand strong{display:block;font-family:Fraunces,Georgia,serif;font-size:20px;color:var(--navy);line-height:1.1}
+.brand small{display:block;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+.nav ul a{text-decoration:none;font-weight:500;font-size:15px;color:var(--navy)}
+.nav ul a:hover{color:var(--ochre)}
+.nav .btn{padding:11px 18px;font-size:14.5px}
+.menu-btn{display:none;background:none;border:0;padding:8px;color:var(--navy)}
+
+/* hero */
+.hero{position:relative;background:radial-gradient(1200px 600px at 85% -10%,rgba(217,154,43,.22),transparent 60%),linear-gradient(160deg,var(--navy) 0%,var(--navy3) 100%);color:#fff;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(to bottom,#000,transparent 85%);pointer-events:none}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;padding:84px 0 92px}
+.hero .eyebrow{color:var(--amber2)}
+.hero h1{font-size:clamp(38px,5.2vw,64px);margin:18px 0 20px}
+.hero h1 em{font-style:italic;color:var(--amber2)}
+.hero p.lead{font-size:18px;color:#cfd8e5;max-width:560px;margin:0 0 30px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.trust{display:flex;gap:22px;flex-wrap:wrap;margin-top:34px;padding-top:26px;border-top:1px solid rgba(255,255,255,.12)}
+.trust div{display:flex;align-items:center;gap:10px;font-size:14.5px;color:#e4eaf2}
+.trust svg{width:20px;height:20px;color:var(--amber2);flex:none}
+
+.award-card{background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.03));border:1px solid rgba(240,184,74,.35);border-radius:24px;padding:34px 30px;text-align:center;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.seal{width:190px;height:190px;margin:0 auto 18px}
+.award-card h3{font-size:22px;color:#fff}
+.award-card p{margin:8px 0 0;color:#cfd8e5;font-size:15px}
+.award-card .pill{display:inline-block;margin-top:18px;padding:7px 14px;border-radius:999px;background:rgba(217,154,43,.16);border:1px solid rgba(240,184,74,.4);color:var(--amber2);font-size:13px;font-weight:600;letter-spacing:.04em}
+
+/* sections */
+section{padding:88px 0}
+.sec-head{max-width:680px;margin-bottom:44px}
+.sec-head h2{font-size:clamp(30px,3.6vw,44px);color:var(--navy);margin:12px 0 14px}
+.sec-head p{margin:0;color:var(--muted);font-size:17px}
+
+.services{background:var(--cream)}
+.svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.svc{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px 22px;transition:transform .18s ease,box-shadow .18s ease}
+.svc:hover{transform:translateY(-3px);box-shadow:0 18px 36px -22px rgba(18,38,63,.35)}
+.svc .ico{width:46px;height:46px;border-radius:12px;background:var(--cream2);display:grid;place-items:center;color:var(--ochre);margin-bottom:16px}
+.svc .ico svg{width:24px;height:24px}
+.svc h3{font-size:19px;color:var(--navy);margin-bottom:8px}
+.svc p{margin:0;font-size:14.5px;color:var(--muted)}
+.svc-note{margin-top:26px;display:flex;gap:14px;align-items:flex-start;background:var(--navy);color:#e6ecf4;border-radius:16px;padding:20px 24px}
+.svc-note svg{width:22px;height:22px;color:var(--amber2);flex:none;margin-top:2px}
+.svc-note strong{color:#fff}
+
+/* why */
+.why{background:var(--cream2)}
+.why-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.why-cards{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.why-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}
+.why-card .n{font-family:Fraunces,Georgia,serif;font-size:30px;color:var(--amber);line-height:1}
+.why-card h3{font-size:18px;color:var(--navy);margin:10px 0 6px}
+.why-card p{margin:0;font-size:14.5px;color:var(--muted)}
+
+/* work */
+.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.work{border-radius:18px;overflow:hidden;background:#fff;border:1px solid var(--line)}
+.work .art{height:170px;position:relative;display:grid;place-items:center;background:linear-gradient(135deg,var(--navy2),var(--navy3))}
+.work .art svg{width:64px;height:64px;color:var(--amber2);opacity:.95}
+.work .art .tag{position:absolute;left:14px;top:14px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);color:#fff;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px}
+.work .body{padding:18px 20px 20px}
+.work h3{font-size:18px;color:var(--navy);margin-bottom:6px}
+.work p{margin:0;font-size:14.5px;color:var(--muted)}
+
+/* testimonials */
+.quotes{background:var(--navy);color:#fff}
+.quotes .sec-head h2{color:#fff}
+.quotes .sec-head p{color:#b9c5d6}
+.q-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.q{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:26px 24px;display:flex;flex-direction:column}
+.q .mark{font-family:Fraunces,Georgia,serif;font-size:54px;line-height:.6;color:var(--amber2);margin-bottom:14px}
+.q p{margin:0 0 18px;color:#e3e9f1;font-size:15.5px;flex:1}
+.q footer{font-size:14px;font-weight:600;color:var(--amber2)}
+
+/* areas */
+.areas-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:14px;color:var(--navy);font-weight:500}
+.chip.new{background:var(--amber);border-color:var(--amber);color:#1a1406;font-weight:600}
+.areas-card{background:var(--navy);color:#fff;border-radius:22px;padding:32px}
+.areas-card h3{font-size:24px;margin-bottom:10px}
+.areas-card p{color:#cfd8e5;margin:0 0 18px}
+.areas-card ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.areas-card li{display:flex;gap:10px;align-items:center;color:#e6ecf4}
+.areas-card li svg{width:18px;height:18px;color:var(--amber2);flex:none}
+
+/* contact */
+.contact{background:var(--cream2)}
+.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:44px;align-items:start}
+.contact-info{display:grid;gap:14px}
+.info{display:flex;gap:16px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px;text-decoration:none}
+.info .ico{width:46px;height:46px;border-radius:12px;background:var(--navy);color:var(--amber2);display:grid;place-items:center;flex:none}
+.info .ico svg{width:22px;height:22px}
+.info small{display:block;font-size:12.5px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);font-weight:600}
+.info strong{font-size:18px;color:var(--navy)}
+form.quote{background:#fff;border:1px solid var(--line);border-radius:22px;padding:32px;box-shadow:0 24px 50px -34px rgba(18,38,63,.4)}
+form.quote h3{font-size:26px;color:var(--navy);margin-bottom:6px}
+form.quote .sub{margin:0 0 22px;color:var(--muted);font-size:15px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:block;font-size:13.5px;font-weight:600;color:var(--navy);margin-bottom:6px}
+input,select,textarea{width:100%;font:inherit;font-size:15.5px;padding:12px 14px;border:1.5px solid #ddd2bd;border-radius:12px;background:var(--cream);color:var(--ink);outline:none}
+input:focus,select:focus,textarea:focus{border-color:var(--amber);box-shadow:0 0 0 4px rgba(217,154,43,.18)}
+.field{margin-bottom:14px}
+textarea{min-height:120px;resize:vertical}
+form.quote .btn{width:100%;margin-top:6px;font-size:16px}
+.form-msg{display:none;margin-top:14px;padding:14px 16px;border-radius:12px;background:#eef7ec;border:1px solid #bfe0b8;color:#245c22;font-size:14.5px}
+.form-msg.show{display:block}
+
+footer.site{background:var(--navy3);color:#b9c5d6;padding:40px 0 28px;font-size:14.5px}
+footer.site .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer.site strong{color:#fff;font-family:Fraunces,Georgia,serif;font-size:18px}
+.preview-note{width:100%;border-top:1px solid rgba(255,255,255,.1);margin-top:22px;padding-top:16px;font-size:12.5px;color:#7f8da1;text-align:center}
+.preview-note a{color:#9fb0c6}
+
+.mobile-call{display:none}
+
+@media (max-width:980px){
+  .hero .wrap{grid-template-columns:1fr;gap:40px;padding:64px 0 70px}
+  .award-card{max-width:440px}
+  .svc-grid{grid-template-columns:repeat(2,1fr)}
+  .why-grid,.areas-grid,.contact-grid{grid-template-columns:1fr;gap:36px}
+  .work-grid,.q-grid{grid-template-columns:1fr 1fr}
+  .nav ul,.nav .call-desktop{display:none}
+  .menu-btn{display:block}
+  .nav.open ul{display:flex;position:absolute;left:0;right:0;top:74px;flex-direction:column;background:var(--cream);padding:18px 20px 22px;border-bottom:1px solid var(--line);gap:16px}
+}
+@media (max-width:640px){
+  .wrap{width:calc(100% - 32px)}
+  section{padding:64px 0}
+  .svc-grid,.work-grid,.q-grid,.why-cards,.row{grid-template-columns:1fr}
+  .topbar .tb-left span:nth-child(2){display:none}
+  .hero h1{font-size:38px}
+  .hero p.lead{font-size:16.5px}
+  .hero-cta .btn{width:100%}
+  form.quote{padding:24px 20px}
+  body{padding-bottom:0}
+  .mobile-call{display:none !important;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;gap:10px}
+  .mobile-call .btn{flex:1;box-shadow:0 12px 30px -10px rgba(0,0,0,.45)}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="tb-left">
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Sydney's Upper &amp; Lower North Shore + The Hills District</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>Fully insured — full public liability insurance</span>
+    </div>
+    <a href="mailto:davethejobman@live.com.au"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>davethejobman@live.com.au</a>
+  </div>
+</div>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M14.5 12.5l-3 3"/><path d="M13 11l3 3 2-2-3-3z"/></svg></span>
+      <span><strong>Dave Job Group</strong><small>Handyman &amp; Property Maintenance</small></span>
+    </a>
+    <nav>
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#why">Why Dave</a></li>
+        <li><a href="#work">Recent jobs</a></li>
+        <li><a href="#reviews">Testimonials</a></li>
+        <li><a href="#areas">Areas</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-amber call-desktop" href="tel:0484622288"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>0484 622 288</a>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false" onclick="var n=document.getElementById('nav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Local North Shore handyman · Est. 2009</span>
+      <h1>Honest, careful handyman work — <em>done properly.</em></h1>
+      <p class="lead">Handyman &amp; professional property maintenance across Sydney's Upper &amp; Lower North Shore — North Sydney to Hornsby, Mosman to Lane Cove, and everywhere in between. Homes, units and offices, big projects to small jobs.</p>
+      <div class="hero-cta">
+        <a class="btn btn-amber" href="tel:0484622288"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call Dave · 0484 622 288</a>
+        <a class="btn btn-ghost" href="#quote">Request a free quote</a>
+      </div>
+      <div class="trust">
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg>15 years of experience</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg>No call-out fee</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg>Fully insured</div>
+      </div>
+    </div>
+    <aside class="award-card" aria-label="Awards">
+      <svg class="seal" viewBox="0 0 200 200" role="img" aria-label="Quality Business Awards 2025 Winner">
+        <defs>
+          <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6d27a"/><stop offset=".5" stop-color="#d99a2b"/><stop offset="1" stop-color="#f0c25e"/></linearGradient>
+        </defs>
+        <circle cx="100" cy="100" r="92" fill="url(#gold)"/>
+        <circle cx="100" cy="100" r="82" fill="#1f2456"/>
+        <circle cx="100" cy="100" r="76" fill="none" stroke="url(#gold)" stroke-width="1.5"/>
+        <g fill="url(#gold)">
+          <path d="M100 30l4.2 8.6 9.5 1.4-6.9 6.7 1.6 9.4-8.4-4.4-8.4 4.4 1.6-9.4-6.9-6.7 9.5-1.4z"/>
+          <path d="M66 38l3 6.2 6.8 1-4.9 4.8 1.2 6.8-6.1-3.2-6.1 3.2 1.2-6.8-4.9-4.8 6.8-1z" transform="rotate(-18 66 44)"/>
+          <path d="M134 38l3 6.2 6.8 1-4.9 4.8 1.2 6.8-6.1-3.2-6.1 3.2 1.2-6.8-4.9-4.8 6.8-1z" transform="rotate(18 134 44)"/>
+        </g>
+        <text x="100" y="82" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#fff">QUALITY BUSINESS</text>
+        <text x="100" y="99" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="800" letter-spacing="2" fill="#fff">AWARDS</text>
+        <line x1="40" y1="108" x2="160" y2="108" stroke="url(#gold)" stroke-width="2"/>
+        <text x="100" y="140" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="34" font-weight="800" fill="#fff">2025</text>
+        <text x="100" y="160" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="800" letter-spacing="3" fill="#f0c25e">WINNER</text>
+        <g fill="none" stroke="url(#gold)" stroke-width="2.2" stroke-linecap="round">
+          <path d="M30 150c-12-18-14-44-4-66"/>
+          <path d="M170 150c12-18 14-44 4-66"/>
+        </g>
+        <g fill="url(#gold)">
+          <ellipse cx="24" cy="92" rx="4" ry="9" transform="rotate(-30 24 92)"/><ellipse cx="22" cy="110" rx="4" ry="9" transform="rotate(-20 22 110)"/><ellipse cx="24" cy="128" rx="4" ry="9" transform="rotate(-10 24 128)"/>
+          <ellipse cx="34" cy="86" rx="4" ry="9" transform="rotate(25 34 86)"/><ellipse cx="32" cy="104" rx="4" ry="9" transform="rotate(30 32 104)"/><ellipse cx="33" cy="122" rx="4" ry="9" transform="rotate(35 33 122)"/>
+          <ellipse cx="176" cy="92" rx="4" ry="9" transform="rotate(30 176 92)"/><ellipse cx="178" cy="110" rx="4" ry="9" transform="rotate(20 178 110)"/><ellipse cx="176" cy="128" rx="4" ry="9" transform="rotate(10 176 128)"/>
+          <ellipse cx="166" cy="86" rx="4" ry="9" transform="rotate(-25 166 86)"/><ellipse cx="168" cy="104" rx="4" ry="9" transform="rotate(-30 168 104)"/><ellipse cx="167" cy="122" rx="4" ry="9" transform="rotate(-35 167 122)"/>
+        </g>
+      </svg>
+      <h3>Awarded by North Sydney Council &amp; Mosman Council 2025</h3>
+      <p>Quality Business Awards 2025 Winner — Handyman, Dave Job Group</p>
+      <span class="pill">Residential &amp; commercial</span>
+    </aside>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Services</span>
+      <h2>Handyman &amp; property maintenance services</h2>
+      <p>A comprehensive, customised range of residential and commercial handyman services — all tasks, indoor and outdoor. If your job isn't listed, just call to discuss how Dave can help.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 7l3 3-8 8H6v-3z"/><path d="M16 5l3 3"/></svg></div><h3>Repairs &amp; fix-its</h3><p>Repairs, maintenance and fix-its — just point Dave in the direction and it's go time. DIY assistance if you need an extra set of hands.</p></article>
+      <article class="svc"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l6-6"/><path d="M14 4l6 6-4 4-6-6z"/><path d="M10 8l-2 2"/></svg></div><h3>Painting</h3><p>Indoor and outdoor, big jobs to single walls — ceilings, walls, trim, the lot. Mould removal and re-paint.</p></article>
+      <article class="svc"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18v4H3z"/><path d="M7 11v9M17 11v9"/><path d="M12 4v3"/></svg></div><h3>Carpentry &amp; assembly</h3><p>Basic carpentry, furniture assembly and dis-assembly — kit furniture, flat-pack, IKEA, office furniture and workstations.</p></article>
+      <article class="svc"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V9"/><path d="M12 13c-4 0-6-2-6-6 4 0 6 2 6 6z"/><path d="M12 11c4 0 6-2 6-6-4 0-6 2-6 6z"/><path d="M5 21h14"/></svg></div><h3>Gardens &amp; landscaping</h3><p>Pruning, mulching, weeding, planting. No toxic garden chemicals such as glyphosate — weeds come out by hand.</p></article>
+      <article class="svc"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-6 9 6"/><path d="M4 13h16"/><path d="M7 13v3M12 13v4M17 13v3"/></svg></div><h3>Gutters</h3><p>Clearing, repairing and installing gutters — nothing quite like unblocking a choked-up gutter.</p></article>
+      <article class="svc"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4v16M20 4v16"/><path d="M4 8h16M4 14h16"/><path d="M8 8v6M12 8v6M16 8v6"/></svg></div><h3>Fences, gates &amp; decking</h3><p>Fences and gates — construction, installation or repair, including custom builds. Decking and timber: building, sanding, oiling, staining.</p></article>
+      <article class="svc"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg></div><h3>Bathrooms &amp; kitchens</h3><p>Leaking taps and fixtures. Bathroom and kitchen accessories and fittings, including taps, showerheads and faucets.</p></article>
+      <article class="svc"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M6 10v10h12V10"/><path d="M10 20v-5h4v5"/></svg></div><h3>Moving &amp; home sales</h3><p>Moving house or office — repairs and make-good on premises. Assistance preparing a property for sale.</p></article>
+      <article class="svc"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="13" r="4"/><path d="M8 6h3"/></svg></div><h3>Appliances</h3><p>Tumble dryers — hang and install. Dishwashers, washing machines and more — unpack, install, test drive, good to go.</p></article>
+      <article class="svc"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="1"/><path d="M12 4v16M4 12h16"/></svg></div><h3>Windows &amp; sash repairs</h3><p>Sash window repair, and streak-free window cleaning — indoor and outdoor.</p></article>
+      <article class="svc"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v12H4z"/><path d="M4 10h16M9 6v12"/></svg></div><h3>Shelving &amp; storage</h3><p>Shelving, clotheslines, bookshelves and more, fitted neatly and securely.</p></article>
+      <article class="svc"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20l4-12h10l4 12"/><path d="M6 14h12"/><path d="M9 4l1 2M15 4l-1 2"/></svg></div><h3>Cleaning &amp; clearing</h3><p>Household, garage and shed cleaning and clearing. Car washing and detailing.</p></article>
+    </div>
+    <div class="svc-note">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>
+      <div><strong>Fees:</strong> no call-out fee to come by and look at what you need. Generally Dave charges by the job rather than a flat hourly rate, taking into account the nature of the task, its complexity, duration and tools — no two jobs are alike.</div>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap why-grid">
+    <div class="sec-head" style="margin-bottom:0">
+      <span class="eyebrow">Why Dave</span>
+      <h2>Prompt service, good communication, honest pricing</h2>
+      <p>“My approach is simple — prompt service, good communication, honest pricing and doing a thorough, thoughtful job.” Dave works alone to ensure the highest quality control and an exacting finish, never cutting corners or rushing the job.</p>
+    </div>
+    <div class="why-cards">
+      <div class="why-card"><div class="n">15+</div><h3>Years of experience</h3><p>Est. 2009, serving locals across the North Shore for decades.</p></div>
+      <div class="why-card"><div class="n">$0</div><h3>Call-out fee</h3><p>No charge to come by and have a look at what you need.</p></div>
+      <div class="why-card"><div class="n">2025</div><h3>Award winner</h3><p>Quality Business Awards winner, awarded by North Sydney Council &amp; Mosman Council.</p></div>
+      <div class="why-card"><div class="n">Insured</div><h3>Public liability</h3><p>Fully insured — full public liability insurance provided.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="work" id="work">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Recent jobs</span>
+      <h2>Real jobs from around the North Shore</h2>
+      <p>A few examples from Dave's own gallery of completed work.</p>
+    </div>
+    <div class="work-grid">
+      <article class="work"><div class="art"><span class="tag">Willoughby</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 14a8 8 0 0 1 16 0"/><path d="M12 14l5-6"/><path d="M12 14v7M8 21h8"/></svg></div><div class="body"><h3>Satellite dish removal</h3><p>A defunct “monster” dish inherited with the house, fully dismantled for council pick-up the next day.</p></div></article>
+      <article class="work"><div class="art"><span class="tag">Mosman</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="6" y="3" width="12" height="18" rx="1"/><circle cx="15" cy="12" r="1"/></svg></div><div class="body"><h3>Rotten door frame</h3><p>Rotten timber pulled out, frame replaced, colour-matched caulk, primer and two top coats — fresh again.</p></div></article>
+      <article class="work"><div class="art"><span class="tag">Chatswood</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 8l9-5 9 5-9 5z"/><path d="M3 13l9 5 9-5"/><path d="M3 17l9 5 9-5"/></svg></div><div class="body"><h3>Kitchen floor re-grouting</h3><p>Re-grouting made a huge difference to the look and feel of a previously tired kitchen floor.</p></div></article>
+      <article class="work"><div class="art"><span class="tag">Lane Cove</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 20h18"/><path d="M5 20V9l7-5 7 5v11"/><path d="M9 20v-6h6v6"/></svg></div><div class="body"><h3>Ceiling restoration</h3><p>Damaged, stained, peeling paint — peeled, sealed, repaired and painted.</p></div></article>
+      <article class="work"><div class="art"><span class="tag">Waverton</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 21V10"/><path d="M12 14c-4 0-7-3-7-8 5 0 7 3 7 8z"/><path d="M12 12c4 0 7-3 7-8-5 0-7 3-7 8z"/></svg></div><div class="body"><h3>Terrace garden refresh</h3><p>Overgrown terrace cleared of debris, rigorous prune, creeping fig trimmed and new plantings added.</p></div></article>
+      <article class="work"><div class="art"><span class="tag">North Sydney · Commercial</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 10h16l-2-5H6z"/><path d="M5 10v10h14V10"/><path d="M9 20v-5h6v5"/></svg></div><div class="body"><h3>Outdoor furniture restoration</h3><p>Weathered and mouldy outdoor furniture at commercial premises — cleaned, sanded and freshly stained.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="quotes" id="reviews">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Testimonials</span>
+      <h2>What North Shore clients say</h2>
+      <p>Genuine reviews published on Dave Job Group's website.</p>
+    </div>
+    <div class="q-grid">
+      <figure class="q" style="margin:0"><div class="mark">“</div><p>Dave is professional, honest, knowledgeable and very personable. He did a great job and also gave me tips about how I can further protect my unit from water damage. I will definitely hire Dave again in the future.</p><footer>Laura, Lane Cove</footer></figure>
+      <figure class="q" style="margin:0"><div class="mark">“</div><p>He's extremely professional, knowledgeable, friendly, reasonably priced and consistently exceeds our expectations. He always explains all the details about the work he'll be doing as well as answer any queries we have.</p><footer>Sharon &amp; Henry, Lane Cove</footer></figure>
+      <figure class="q" style="margin:0"><div class="mark">“</div><p>Dave was everything you can hope for in a tradesman — honest, good at his job, well priced and efficient. He even went out of his way to find the right fittings for our job at no extra cost.</p><footer>Stephen, Cammeray</footer></figure>
+      <figure class="q" style="margin:0"><div class="mark">“</div><p>Dave is my go-to for any handyman jobs we need to have done. He's cleared our gutters, refurbished our deck… I always find Dave polite, prompt, he's reasonably priced and he gets the job done quickly.</p><footer>Dawn, Mosman</footer></figure>
+      <figure class="q" style="margin:0"><div class="mark">“</div><p>My front door looks like new and you did a fabulous job on all the other things that were needed. I love the fact that you are so pro active and see what needs to be done and you just do it and do it brilliantly.</p><footer>Jenny, Naremburn</footer></figure>
+      <figure class="q" style="margin:0"><div class="mark">“</div><p>No job is too hard, too big or too small and nothing is too much trouble for Dave… Cheerful, obliging and reliable, we cannot recommend Dave highly enough.</p><footer>R &amp; K, Lane Cove</footer></figure>
+    </div>
+  </div>
+</section>
+
+<section id="areas">
+  <div class="wrap areas-grid">
+    <div>
+      <div class="sec-head" style="margin-bottom:24px">
+        <span class="eyebrow">Areas serviced</span>
+        <h2>Lower &amp; Upper North Shore, plus The Hills</h2>
+        <p>As a local to the area, Dave spends less time on the road and more time working on your job — and doesn't charge any call-out fees. Areas include (not limited to):</p>
+      </div>
+      <div class="chips">
+        <span class="chip">Artarmon</span><span class="chip">Cammeray</span><span class="chip">Castlecrag</span><span class="chip">Chatswood</span><span class="chip">Cremorne</span><span class="chip">Crows Nest</span><span class="chip">Greenwich</span><span class="chip">Hornsby</span><span class="chip">Killara</span><span class="chip">Kirribilli</span><span class="chip">Lane Cove</span><span class="chip">Lavender Bay</span><span class="chip">Lindfield</span><span class="chip">McMahons Point</span><span class="chip">Milsons Point</span><span class="chip">Mosman</span><span class="chip">Naremburn</span><span class="chip">Neutral Bay</span><span class="chip">Northbridge</span><span class="chip">Pymble</span><span class="chip">Turramurra</span><span class="chip">Riverview</span><span class="chip">Roseville</span><span class="chip">Wahroonga</span><span class="chip">Waverton</span><span class="chip">Willoughby</span><span class="chip">Woolstonecraft</span>
+        <span class="chip new">New: Castle Hill</span><span class="chip new">New: Baulkham Hills</span><span class="chip new">The Hills District</span>
+      </div>
+    </div>
+    <div class="areas-card">
+      <h3>Now extended to The Hills District</h3>
+      <p>Handyman services are now available in Castle Hill, Baulkham Hills and surrounds.</p>
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Homes, units and offices</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Owners, investors, tenants and businesses</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Big projects to small jobs</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="quote">
+  <div class="wrap contact-grid">
+    <div>
+      <div class="sec-head" style="margin-bottom:26px">
+        <span class="eyebrow">Get in touch</span>
+        <h2>Request a free quote</h2>
+        <p>Please contact Dave with any enquiries. Call, email, or send the form and describe the job.</p>
+      </div>
+      <div class="contact-info">
+        <a class="info" href="tel:0484622288"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span><span><small>Phone</small><strong>0484 622 288</strong></span></a>
+        <a class="info" href="mailto:davethejobman@live.com.au"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span><small>Email</small><strong>davethejobman@live.com.au</strong></span></a>
+        <div class="info"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span><small>Service area</small><strong>North Shore &amp; The Hills, Sydney</strong></span></div>
+      </div>
+    </div>
+    <form class="quote" id="quoteForm" novalidate>
+      <h3>Tell Dave about the job</h3>
+      <p class="sub">No call-out fee to come by and have a look.</p>
+      <div class="row">
+        <div class="field"><label for="fn">First name *</label><input id="fn" name="first" required autocomplete="given-name"></div>
+        <div class="field"><label for="ln">Last name</label><input id="ln" name="last" autocomplete="family-name"></div>
+      </div>
+      <div class="row">
+        <div class="field"><label for="ph">Contact phone number *</label><input id="ph" name="phone" type="tel" required autocomplete="tel"></div>
+        <div class="field"><label for="em">Email *</label><input id="em" name="email" type="email" required autocomplete="email"></div>
+      </div>
+      <div class="field"><label for="sb">Suburb</label><input id="sb" name="suburb" placeholder="e.g. Lane Cove"></div>
+      <div class="field"><label for="cm">What do you need done? *</label><textarea id="cm" name="comment" required></textarea></div>
+      <button class="btn btn-amber" type="submit">Send enquiry</button>
+      <div class="form-msg" id="formMsg" role="status"></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div><strong>Dave Job Group</strong><br>Handyman &amp; Property Maintenance · Sydney North Shore</div>
+    <div>0484 622 288 · <a href="mailto:davethejobman@live.com.au">davethejobman@live.com.au</a></div>
+    <div class="preview-note">Redesign Preview · Built by Ruslan Belov (<a href="https://ruslan-belov.github.io">ruslan-belov.github.io</a>)</div>
+  </div>
+</footer>
+
+<div class="mobile-call">
+  <a class="btn btn-amber" href="tel:0484622288"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call 0484 622 288</a>
+  <a class="btn btn-navy" href="#quote">Free quote</a>
+</div>
+
+<script>
+document.getElementById('quoteForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  var msg = document.getElementById('formMsg');
+  var f = this;
+  if(!f.first.value.trim() || !f.phone.value.trim() || !f.email.value.trim() || !f.comment.value.trim()){
+    msg.textContent = 'Please fill in your first name, phone number, email and a short description of the job.';
+    msg.style.background = '#fdf1e3'; msg.style.borderColor = '#f0c98a'; msg.style.color = '#7a4b08';
+    msg.classList.add('show'); return;
+  }
+  msg.style.background = ''; msg.style.borderColor = ''; msg.style.color = '';
+  msg.innerHTML = 'Thanks, ' + f.first.value.trim().replace(/[<>&]/g,'') + '! This is a redesign preview, so the form is not connected yet. To reach Dave now, call <a href="tel:0484622288">0484 622 288</a> or email <a href="mailto:davethejobman@live.com.au">davethejobman@live.com.au</a>.';
+  msg.classList.add('show');
+});
+document.querySelectorAll('.nav ul a').forEach(function(a){a.addEventListener('click',function(){document.getElementById('nav').classList.remove('open')})});
+</script>
+</body>
+</html>
