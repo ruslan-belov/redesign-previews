@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>John L Bullen Plumbing &amp; Heating — Yarm, Cleveland</title>
+<meta name="description" content="Family-run plumbing and heating in Yarm: oil and gas central heating, boiler servicing, combi boiler repairs and power flushing. Gas Safe registered.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0f2238;--navy2:#173252;--ink:#101820;--paper:#f5f6f4;--muted:#4c5966;--line:#d6dbe0;--amber:#f2a51a;--amber-d:#c9830a;--disp:'Anton',Impact,sans-serif;--body:'Barlow',system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1240px,100% - 44px);margin-inline:auto}
+.preview-bar{background:#08121f;color:#b9c4d1;font-size:12.5px}
+.preview-bar .wrap{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;padding:7px 0;text-align:center}
+.preview-bar a{color:var(--amber)}
+.preview-bar strong{color:#fff}
+svg.i{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* utility bar */
+.util{background:var(--amber);color:#1a1205;font-weight:600;font-size:15px}
+.util .wrap{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:9px 0;flex-wrap:wrap}
+.util span,.util a{display:inline-flex;align-items:center;gap:8px;text-decoration:none}
+.util .calls{display:flex;gap:22px;flex-wrap:wrap}
+.util b{font-weight:700}
+.nav{background:var(--navy);color:#fff}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:18px 0}
+.brand{text-decoration:none;display:flex;flex-direction:column;line-height:1}
+.brand b{font-family:var(--disp);font-size:30px;letter-spacing:.02em;text-transform:uppercase}
+.brand span{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--amber);margin-top:5px;font-weight:600}
+.nav nav{display:flex;gap:28px}
+.nav nav a{text-decoration:none;font-weight:600;color:#d5dee8}
+.nav nav a:hover{color:#fff}
+.nav .btn{background:var(--amber);color:#1a1205}
+
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(28px,4vw,60px);align-items:center;padding:clamp(44px,6vw,88px) 0}
+.kicker{display:inline-block;background:var(--amber);color:#1a1205;font-weight:700;font-size:13.5px;letter-spacing:.12em;text-transform:uppercase;padding:6px 12px;margin-bottom:22px}
+h1{font-family:var(--disp);font-weight:400;font-size:clamp(54px,8vw,116px);line-height:.92;letter-spacing:.005em;text-transform:uppercase;margin:0 0 24px}
+h1 span{color:var(--amber)}
+.lede{font-size:clamp(17px,1.4vw,20px);color:#d5dee8;max-width:36em;margin:0 0 32px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 24px;text-decoration:none;font-weight:700;font-size:16.5px;border:2px solid transparent;cursor:pointer;font-family:inherit}
+.btn-amber{background:var(--amber);color:#1a1205}
+.btn-amber:hover{background:#ffb938}
+.btn-ghost{border-color:#fff;color:#fff}
+.btn-ghost:hover{background:#fff;color:var(--navy)}
+.hero-card{background:#fff;color:var(--ink);border-top:8px solid var(--amber);padding:0;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.hero-card img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.hero-card .cap{padding:16px 20px;display:flex;justify-content:space-between;gap:10px;align-items:center;font-weight:600}
+.hero-card .cap small{color:var(--muted);font-weight:500}
+
+.areas{background:var(--navy2);color:#fff;border-top:1px solid rgba(255,255,255,.12)}
+.areas .wrap{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:16px 0}
+.areas b{font-family:var(--disp);font-weight:400;letter-spacing:.06em;text-transform:uppercase;font-size:20px;color:var(--amber)}
+.areas ul{list-style:none;margin:0;padding:0;display:flex;gap:10px;flex-wrap:wrap}
+.areas li{border:1px solid rgba(255,255,255,.3);padding:4px 12px;font-weight:600;font-size:15px}
+
+section{padding:clamp(56px,7vw,100px) 0}
+.shead{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+.shead .k{color:var(--amber-d);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13.5px}
+h2{font-family:var(--disp);font-weight:400;font-size:clamp(40px,5.4vw,76px);line-height:.95;text-transform:uppercase;margin:6px 0 0;letter-spacing:.005em}
+.shead p{margin:0;max-width:40ch;color:var(--muted)}
+
+.svc{display:grid;grid-template-columns:repeat(3,1fr);border-top:3px solid var(--ink);border-left:1px solid var(--line)}
+.svc article{padding:28px 26px 30px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff;position:relative}
+.svc .n{font-family:var(--disp);font-size:44px;color:#e3e6e8;line-height:1;position:absolute;right:20px;top:18px}
+.svc h3{font-family:var(--disp);font-weight:400;font-size:27px;text-transform:uppercase;margin:0 0 8px;letter-spacing:.01em;max-width:80%}
+.svc p{margin:0;color:var(--muted)}
+.svc svg{color:var(--navy);width:28px;height:28px;margin-bottom:14px}
+
+/* quick quote */
+.quote{background:var(--navy);color:#fff}
+.quote .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,70px);align-items:start}
+.quote h2{color:#fff}
+.quote .k{color:var(--amber);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13.5px}
+.quote p{color:#d5dee8}
+.qbox{background:#fff;color:var(--ink);padding:clamp(22px,3vw,38px)}
+.qbox h3{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:30px;margin:0 0 6px}
+.qbox .step-l{font-weight:700;display:block;margin:20px 0 10px}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.opts label{cursor:pointer;position:relative}
+.opts input{position:absolute;opacity:0}
+.opts span{display:flex;align-items:center;gap:10px;border:2px solid var(--line);padding:13px 14px;font-weight:600;min-height:54px}
+.opts input:checked+span{border-color:var(--navy);background:#fff6e3;box-shadow:inset 5px 0 0 var(--amber)}
+.opts input:focus-visible+span{outline:3px solid var(--amber);outline-offset:2px}
+.seg{display:flex;gap:10px;flex-wrap:wrap}
+.seg label{cursor:pointer;position:relative}
+.seg input{position:absolute;opacity:0}
+.seg span{display:inline-block;border:2px solid var(--line);padding:9px 16px;font-weight:600}
+.seg input:checked+span{background:var(--navy);border-color:var(--navy);color:#fff}
+.summary{margin-top:24px;border-top:3px solid var(--ink);padding-top:18px;display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap}
+.summary b{display:block;font-size:19px}
+.summary small{color:var(--muted)}
+.summary .btn{background:var(--amber);color:#1a1205}
+
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,70px);align-items:center}
+.about img{width:100%;aspect-ratio:3/2;object-fit:cover;border-bottom:8px solid var(--amber)}
+.about p{color:#33404c}
+.checks{list-style:none;margin:22px 0 0;padding:0}
+.checks li{display:flex;gap:12px;padding:12px 0;border-top:1px solid var(--line);font-weight:600}
+.checks svg{color:var(--amber-d);margin-top:3px}
+
+.hours{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:3px solid var(--ink);background:#fff}
+.hours div{padding:28px;border-right:1px solid var(--line)}
+.hours div:last-child{border-right:0}
+.hours .k{font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:13px;color:var(--amber-d)}
+.hours b{display:block;font-family:var(--disp);font-weight:400;font-size:34px;text-transform:uppercase;margin:6px 0}
+.hours p{margin:0;color:var(--muted)}
+
+footer{background:#08121f;color:#b9c4d1;padding:30px 0 38px;font-size:14.5px}
+footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+footer a{color:var(--amber)}
+.mobile-bar{display:none}
+@media (max-width:960px){
+  .hero .wrap,.quote .wrap,.about{grid-template-columns:1fr}
+  .hero-card{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);align-items:center}
+  .hero-card img{aspect-ratio:1/1}
+  .svc{grid-template-columns:repeat(2,1fr)}
+  .hours{grid-template-columns:1fr}
+  .hours div{border-right:0;border-bottom:1px solid var(--line)}
+  .nav nav{display:none}
+}
+@media (max-width:620px){
+  body{padding-bottom:68px}
+  .wrap{width:calc(100% - 32px)}
+  .util .wrap{justify-content:center;font-size:14px}
+  .util .hours-s{display:none}
+  .svc{grid-template-columns:1fr}
+  .opts{grid-template-columns:1fr}
+  .hero-card{grid-template-columns:120px minmax(0,1fr)}
+  .mobile-bar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:50;border-top:3px solid #08121f}
+  .mobile-bar a{display:flex;align-items:center;justify-content:center;gap:8px;padding:17px 8px;text-decoration:none;font-weight:700;background:var(--amber);color:#1a1205}
+  .mobile-bar a+a{background:var(--navy);color:#fff}
+}
+</style>
+</head>
+<body>
+<div class="preview-bar"><div class="wrap"><span>Live redesign concept for <strong>John L Bullen Plumbing &amp; Heating</strong> · by <a href="https://ruslan-belov.github.io/redesign-previews/">Ruslan Belov</a></span></div></div>
+
+<div class="util">
+  <div class="wrap">
+    <span class="hours-s"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Office hours 9:00am – 5:00pm</span>
+    <div class="calls">
+      <a href="tel:01642781614"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Tel <b>01642 781614</b></a>
+      <a href="tel:07836781614"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg>Mobile <b>07836 781614</b></a>
+    </div>
+  </div>
+</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><b>John L Bullen</b><span>Plumbing &amp; Heating · Yarm</span></a>
+    <nav aria-label="Primary"><a href="#services">Services</a><a href="#quote">Quick quote</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <a class="btn btn-amber" href="mailto:enquiries@johnlbullen.co.uk">Email us</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" style="padding:0">
+    <div class="wrap">
+      <div>
+        <span class="kicker">Family-run · Yarm, Cleveland</span>
+        <h1>Plumbing &amp; heating, <span>done by a father &amp; son team.</span></h1>
+        <p class="lede">John L. Bullen and David Bullen are both Gas Safe registered, time-served heating engineers. The business has been established for over 40 years in the plumbing and heating trade in Yarm.</p>
+        <div class="cta">
+          <a class="btn btn-amber" href="tel:01642781614"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call 01642 781614</a>
+          <a class="btn btn-ghost" href="#quote">Request an estimate</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="img/jlb_van1.jpg" alt="John L Bullen Plumbing and Heating van lettered with the Yarm phone numbers" width="309" height="308">
+        <div class="cap"><span>Gas Safe registered</span><small>John L. &amp; David Bullen</small></div>
+      </div>
+    </div>
+  </section>
+  <div class="areas">
+    <div class="wrap">
+      <b>Service area</b>
+      <ul><li>Yarm</li><li>Cleveland</li><li>Oil &amp; gas systems</li><li>Domestic heating</li></ul>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="shead">
+        <div><span class="k">What we do</span><h2>Our services</h2></div>
+        <p>Plumbing work and oil and gas central heating — installation, servicing, repairs and fault finding.</p>
+      </div>
+      <div class="svc">
+        <article><span class="n">01</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 7a4 4 0 0 0-5 5L3 18l3 3 6-6a4 4 0 0 0 5-5l-2.5 2.5-2-2L14 7z"/></svg><h3>Plumbing work</h3><p>General plumbing for homes, with a friendly approach to new and ongoing customers.</p></article>
+        <article><span class="n">02</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s5 4.5 5 9a5 5 0 0 1-10 0c0-4.5 5-9 5-9z"/></svg><h3>Central heating installation</h3><p>Oil and gas central heating systems, installation and maintenance.</p></article>
+        <article><span class="n">03</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="1"/><path d="M8 8h8M9 14h6"/></svg><h3>Boiler servicing</h3><p>Oil and gas boiler servicing to keep systems running efficiently.</p></article>
+        <article><span class="n">04</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12c3-4 6 4 9 0s6 4 9 0"/><path d="M3 17c3-4 6 4 9 0s6 4 9 0"/></svg><h3>Power flushing</h3><p>Central heating systems power flushed to clear sludge and restore circulation.</p></article>
+        <article><span class="n">05</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg><h3>Combi boiler repairs</h3><p>Combi boiler systems serviced and repaired.</p></article>
+        <article><span class="n">06</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><h3>Trouble shooting</h3><p>Fault finding on modern household heating systems.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="quote" class="quote">
+    <div class="wrap">
+      <div>
+        <span class="k">Quick quote</span>
+        <h2>Tell us what you need</h2>
+        <p>If you need an estimate, we can call at your convenience and give helpful advice and technical input, so the job can be designed and costed to your requirements and budget.</p>
+        <p><b style="color:#fff">Office hours:</b> 9:00am – 5:00pm<br><b style="color:#fff">Weekends:</b> Saturday &amp; Sunday emergency cover for regular customers.</p>
+      </div>
+      <form class="qbox" id="qf">
+        <h3>Estimate request</h3>
+        <small style="color:var(--muted)">Your email app opens with the details ready to send.</small>
+        <span class="step-l">1. What do you need help with?</span>
+        <div class="opts" id="job">
+          <label><input type="radio" name="job" value="Plumbing work" checked><span>Plumbing work</span></label>
+          <label><input type="radio" name="job" value="Central heating installation / maintenance"><span>Heating installation</span></label>
+          <label><input type="radio" name="job" value="Boiler service"><span>Boiler service</span></label>
+          <label><input type="radio" name="job" value="Power flush"><span>Power flush</span></label>
+          <label><input type="radio" name="job" value="Combi boiler repair"><span>Combi boiler repair</span></label>
+          <label><input type="radio" name="job" value="Trouble shooting"><span>Trouble shooting</span></label>
+        </div>
+        <span class="step-l">2. Fuel type</span>
+        <div class="seg">
+          <label><input type="radio" name="fuel" value="Gas" checked><span>Gas</span></label>
+          <label><input type="radio" name="fuel" value="Oil"><span>Oil</span></label>
+          <label><input type="radio" name="fuel" value="Not sure"><span>Not sure</span></label>
+        </div>
+        <span class="step-l">3. Property</span>
+        <div class="seg">
+          <label><input type="radio" name="prop" value="Home" checked><span>Home</span></label>
+          <label><input type="radio" name="prop" value="Landlord / rental"><span>Landlord / rental</span></label>
+          <label><input type="radio" name="prop" value="Business"><span>Business</span></label>
+        </div>
+        <div class="summary">
+          <div><b id="sum">Plumbing work · Gas · Home</b><small>We'll reply to arrange a convenient visit.</small></div>
+          <button class="btn btn-amber" type="submit">Email this request</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about">
+      <img src="img/tap.jpg" alt="Chrome kitchen tap with a single drop of water" width="1200" height="800" loading="lazy">
+      <div>
+        <span class="k" style="color:var(--amber-d);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13.5px">About us</span>
+        <h2 style="margin-bottom:18px">Father &amp; son, Gas Safe registered</h2>
+        <p>John L Bullen is a family-run plumbing and heating business in Yarm, Cleveland. John L. Bullen and David Bullen are both Gas Safe registered members and time-served heating engineers, with in-depth knowledge of most modern household heating systems.</p>
+        <ul class="checks">
+          <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Both engineers Gas Safe registered</li>
+          <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Established over 40 years in the trade</li>
+          <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Described as the longest established plumbing &amp; heating business in Yarm</li>
+          <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Estimates arranged at your convenience</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" style="padding-top:0">
+    <div class="wrap">
+      <div class="shead"><div><span class="k">Contact</span><h2>We're only a phone call away</h2></div></div>
+      <div class="hours">
+        <div><span class="k">Telephone &amp; facsimile</span><b><a href="tel:01642781614" style="text-decoration:none">01642 781614</a></b><p>Office hours 9:00am – 5:00pm</p></div>
+        <div><span class="k">Mobile</span><b><a href="tel:07836781614" style="text-decoration:none">07836 781614</a></b><p>Sat &amp; Sun emergency cover to regular customers</p></div>
+        <div><span class="k">Email</span><b style="font-size:26px;text-transform:none;font-size:clamp(19px,5.2vw,26px)"><a href="mailto:enquiries@johnlbullen.co.uk" style="text-decoration:none">enquiries@johnlbullen.co.uk</a></b><p>Yarm, Cleveland</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><span>John L Bullen Plumbing &amp; Heating · Yarm, Cleveland</span><span>Redesign concept by <a href="https://ruslan-belov.github.io/redesign-previews/">Ruslan Belov</a></span></div></footer>
+
+<div class="mobile-bar">
+  <a href="tel:01642781614"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call 01642 781614</a>
+  <a href="tel:07836781614"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg>Mobile</a>
+</div>
+
+<script>
+(function(){
+  function v(n){var e=document.querySelector('input[name='+n+']:checked');return e?e.value:'';}
+  function upd(){document.getElementById('sum').textContent=v('job')+' · '+v('fuel')+' · '+v('prop');}
+  document.querySelectorAll('#qf input').forEach(function(i){i.addEventListener('change',upd);});
+  document.getElementById('qf').addEventListener('submit',function(e){
+    e.preventDefault();
+    var body='Hello,\n\nI would like an estimate.\n\nJob: '+v('job')+'\nFuel: '+v('fuel')+'\nProperty: '+v('prop')+'\n';
+    location.href='mailto:enquiries@johnlbullen.co.uk?subject='+encodeURIComponent('Estimate request: '+v('job'))+'&body='+encodeURIComponent(body);
+  });
+  upd();
+})();
+</script>
+</body>
+</html>

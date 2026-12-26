@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FKB Electrical Ltd — Electrical Contractors in Crewe, Cheshire</title>
+<meta name="description" content="FKB Electrical Ltd, Crewe: electrical contracting, fire and safety systems, data networks, access control, testing and inspection, solar PV and backup power since 1985.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f2ee;--ink:#111111;--muted:#4d4d4a;--line:#111111;--hair:#c9c7c0;--accent:#e23b12;--disp:'Archivo',Helvetica,Arial,sans-serif;--body:'Inter',system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16.5px;line-height:1.6}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1320px,100% - 48px);margin-inline:auto}
+.preview-bar{background:#111;color:#cfcfcf;font-size:12.5px}
+.preview-bar .wrap{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;padding:7px 0;text-align:center}
+.preview-bar a{color:#ff8a66}
+.preview-bar strong{color:#fff}
+svg.i{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.lbl{font-family:var(--disp);font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+
+.nav{border-bottom:2px solid var(--line)}
+.nav .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:stretch}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;padding:18px 0;font-family:var(--disp);font-weight:800;font-size:22px;letter-spacing:-.02em}
+.logo i{font-style:normal;background:var(--accent);color:#fff;padding:2px 8px}
+.navlinks{display:flex;align-items:center;gap:0;border-left:1px solid var(--line)}
+.navlinks a{padding:0 22px;text-decoration:none;font-weight:500;font-size:15px;height:100%;display:flex;align-items:center;border-right:1px solid var(--line)}
+.navlinks a:hover{background:#e6e4de}
+.navtel{display:flex;align-items:center;gap:10px;padding:0 0 0 22px;text-decoration:none;font-family:var(--disp);font-weight:700;font-size:17px}
+
+.hero{border-bottom:2px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);padding:0}
+.hero-main{padding:clamp(44px,6vw,92px) clamp(24px,4vw,56px) clamp(40px,5vw,72px) 0;border-right:1px solid var(--line)}
+.hero-main .lbl{display:flex;gap:12px;align-items:center;margin-bottom:26px}
+.hero-main .lbl::before{content:"";width:12px;height:12px;background:var(--accent)}
+h1{font-family:var(--disp);font-weight:800;font-size:clamp(44px,6.8vw,100px);line-height:.94;letter-spacing:-.045em;margin:0 0 28px;text-transform:uppercase}
+h1 span{color:var(--accent)}
+.lede{font-size:clamp(17px,1.35vw,20px);max-width:40em;margin:0 0 36px;color:#2a2a28}
+.cta{display:flex;gap:0;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 26px;text-decoration:none;font-family:var(--disp);font-weight:700;font-size:16px;border:2px solid var(--ink)}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-dark:hover{background:var(--accent);border-color:var(--accent)}
+.btn-out{margin-left:-2px}
+.btn-out:hover{background:#e6e4de}
+.hero-side{display:flex;flex-direction:column}
+.hero-side img{width:100%;aspect-ratio:1/1;object-fit:cover;filter:grayscale(1) contrast(1.05);border-bottom:1px solid var(--line)}
+.side-list{margin:0;padding:0;list-style:none;flex:1}
+.side-list li{display:flex;justify-content:space-between;gap:12px;padding:14px clamp(16px,2vw,28px);border-bottom:1px solid var(--hair);font-size:15px}
+.side-list li:last-child{border-bottom:0}
+.side-list b{font-family:var(--disp);font-weight:700}
+
+section{border-bottom:2px solid var(--line)}
+.sec-top{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);border-bottom:1px solid var(--line)}
+.sec-top .lbl{padding:22px 20px 22px 0;border-right:1px solid var(--line)}
+.sec-top h2{font-family:var(--disp);font-weight:800;font-size:clamp(32px,4.2vw,60px);letter-spacing:-.035em;line-height:1;margin:0;padding:18px 0 18px clamp(20px,3vw,40px);text-transform:uppercase}
+
+/* tabular service rows */
+.rows{list-style:none;margin:0;padding:0}
+.row{display:grid;grid-template-columns:90px minmax(0,4fr) minmax(0,6fr) 60px;border-bottom:1px solid var(--hair);align-items:stretch}
+.row:last-child{border-bottom:0}
+.row .no{font-family:var(--disp);font-weight:700;padding:26px 0;border-right:1px solid var(--hair);color:var(--accent)}
+.row h3{font-family:var(--disp);font-weight:700;font-size:clamp(20px,2vw,28px);letter-spacing:-.02em;margin:0;padding:22px 24px;border-right:1px solid var(--hair);display:flex;align-items:center}
+.row p{margin:0;padding:24px;color:var(--muted);display:flex;align-items:center}
+.row .go{display:flex;align-items:center;justify-content:center;border-left:1px solid var(--hair)}
+
+.spec{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+.spec-left{border-right:1px solid var(--line);padding:clamp(32px,4vw,60px) clamp(20px,3vw,48px) clamp(32px,4vw,60px) 0}
+.spec-left h2{font-family:var(--disp);font-weight:800;font-size:clamp(30px,3.6vw,52px);line-height:1;letter-spacing:-.035em;text-transform:uppercase;margin:14px 0 18px}
+.spec-left p{color:var(--muted);max-width:40ch}
+.spec-right{padding:clamp(32px,4vw,60px) 0 clamp(32px,4vw,60px) clamp(20px,3vw,48px)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.chips button{font-family:var(--disp);font-weight:600;font-size:15px;padding:11px 16px;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.chips button:hover{border-color:var(--accent)}
+.out{border-top:2px solid var(--ink);padding-top:22px}
+.out h3{font-family:var(--disp);font-weight:700;font-size:clamp(24px,2.6vw,34px);margin:0 0 10px;letter-spacing:-.02em}
+.out p{margin:0 0 16px;color:#2a2a28;max-width:60ch}
+.out ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}
+.out li{padding:9px 0;border-bottom:1px solid var(--hair);display:flex;gap:10px;align-items:flex-start}
+.out li svg{margin-top:4px;color:var(--accent)}
+.out a{display:inline-flex;margin-top:22px}
+
+.standards{display:grid;grid-template-columns:repeat(4,1fr)}
+.standards div{padding:30px 24px 30px 0;border-right:1px solid var(--hair);margin-right:24px}
+.standards div:last-child{border-right:0;margin-right:0}
+.standards b{display:block;font-family:var(--disp);font-weight:800;font-size:clamp(24px,2.6vw,36px);letter-spacing:-.03em;margin-bottom:6px}
+.standards span{color:var(--muted);font-size:15px}
+.standards-wrap{padding:10px 0}
+
+.contact{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr)}
+.contact>div{padding:clamp(32px,4vw,64px) 0}
+.contact>div:first-child{border-right:1px solid var(--line);padding-right:clamp(20px,3vw,48px)}
+.contact>div:last-child{padding-left:clamp(20px,3vw,48px)}
+.contact h2{font-family:var(--disp);font-weight:800;font-size:clamp(32px,4vw,58px);letter-spacing:-.035em;line-height:1;text-transform:uppercase;margin:12px 0 24px}
+.clist{margin:0;padding:0;list-style:none;border-top:2px solid var(--ink)}
+.clist li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--hair)}
+.clist span{color:var(--muted)}
+.clist a,.clist b{font-weight:600;text-decoration:none}
+.clist a:hover{color:var(--accent)}
+address{font-style:normal;font-family:var(--disp);font-weight:700;font-size:clamp(22px,2.4vw,32px);line-height:1.2;letter-spacing:-.02em;margin-bottom:20px}
+footer{padding:26px 0 34px;font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.mobile-bar{display:none}
+
+@media (max-width:980px){
+  .hero .wrap,.spec,.contact,.sec-top{grid-template-columns:1fr}
+  .hero-main{border-right:0;padding-right:0;border-bottom:1px solid var(--line)}
+  .hero-side{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .hero-side img{aspect-ratio:4/3;border-bottom:0;border-right:1px solid var(--line)}
+  .sec-top .lbl{border-right:0;border-bottom:1px solid var(--hair);padding:16px 0}
+  .sec-top h2{padding-left:0}
+  .row{grid-template-columns:56px minmax(0,1fr)}
+  .row h3{border-right:0;padding:18px 16px}
+  .row p{grid-column:2;padding:0 16px 20px}
+  .row .go{display:none}
+  .spec-left{border-right:0;border-bottom:1px solid var(--line);padding-right:0}
+  .spec-right{padding-left:0}
+  .standards{grid-template-columns:repeat(2,1fr)}
+  .contact>div:first-child{border-right:0;border-bottom:1px solid var(--line);padding-right:0}
+  .contact>div:last-child{padding-left:0}
+  .navlinks{display:none}
+  .nav .wrap{grid-template-columns:1fr auto}
+}
+@media (max-width:640px){
+  body{padding-bottom:64px}
+  .wrap{width:calc(100% - 32px)}
+  .hero-side{grid-template-columns:1fr}
+  .hero-side img{border-right:0;border-bottom:1px solid var(--line)}
+  .btn-out{margin-left:0;margin-top:-2px}
+  .cta{flex-direction:column;align-items:stretch}
+  .btn{justify-content:center}
+  .out ul{grid-template-columns:1fr}
+  .standards div{margin-right:14px;padding-right:14px}
+  .clist li{grid-template-columns:1fr;gap:2px}
+  .mobile-bar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:50;border-top:2px solid #000}
+  .mobile-bar a{display:flex;align-items:center;justify-content:center;gap:8px;padding:18px 8px;text-decoration:none;font-family:var(--disp);font-weight:700;background:#111;color:#fff}
+  .mobile-bar a+a{background:var(--accent);color:#fff}
+}
+</style>
+</head>
+<body>
+<div class="preview-bar"><div class="wrap"><span>Live redesign concept for <strong>FKB Electrical Ltd</strong> · by <a href="https://ruslan-belov.github.io/redesign-previews/">Ruslan Belov</a></span></div></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top"><i>FKB</i> Electrical Ltd</a>
+    <nav class="navlinks" aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#systems">Systems</a>
+      <a href="#standards">Standards</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="navtel" href="tel:01270501244"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>01270 501244</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-main">
+        <div class="lbl">Electrical contractors · Crewe, Cheshire</div>
+        <h1>Power, fire, data &amp; <span>security</span> systems.</h1>
+        <p class="lede">FKB Electrical Ltd has worked in the electrical contracting industry since 1985, providing electrical contracting services to industrial, commercial and domestic clients from Crewe Gates, Cheshire.</p>
+        <div class="cta">
+          <a class="btn btn-dark" href="tel:01270501244">Call 01270 501244</a>
+          <a class="btn btn-out" href="mailto:fkb@fkb.co.uk">Email fkb@fkb.co.uk</a>
+        </div>
+      </div>
+      <aside class="hero-side">
+        <img src="img/electrician.jpg" alt="Electrician in safety helmet and glasses working at an electrical installation" width="1200" height="801">
+        <ul class="side-list">
+          <li><span>Approval</span><b>NICEIC</b></li>
+          <li><span>Office hours</span><b>Mon–Fri 08:00–17:00</b></li>
+          <li><span>Emergency callouts</span><b><a href="tel:07866610071" style="text-decoration:none">07866 610071</a></b></li>
+          <li><span>Sectors</span><b>Industrial · Commercial · Domestic</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-top"><div class="lbl">01 / Services</div><h2>Service index</h2></div>
+      <ul class="rows">
+        <li class="row"><span class="no">01</span><h3>Electrical</h3><p>Design, installation, testing and maintenance: single and three-phase power, indoor lighting, street and car park lighting, emergency lighting, lightning and surge protection, energy-saving controls.</p><span class="go"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></li>
+        <li class="row"><span class="no">02</span><h3>Fire &amp; safety</h3><p>Fire and intruder alarm systems, emergency lighting systems, and CCTV and security installations.</p><span class="go"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></li>
+        <li class="row"><span class="no">03</span><h3>Data networks</h3><p>Structured cabling (Cat5e, Cat6), optical fibre links, cabinets and racks, PoE, testing, certification and labelling, fault finding.</p><span class="go"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></li>
+        <li class="row"><span class="no">04</span><h3>Access control</h3><p>Code keypads, swipe cards, proximity fobs, biometric readers and audio/video intercoms, with fire alarm integration and roll-call reporting.</p><span class="go"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></li>
+        <li class="row"><span class="no">05</span><h3>Testing &amp; inspection</h3><p>Periodic inspections to BS 7671, with a report and schedule of circuits on completion, plus all aspects of testing and inspection.</p><span class="go"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></li>
+        <li class="row"><span class="no">06</span><h3>Solar energy</h3><p>Solar photovoltaic (PV) systems for buildings with a suitable roof or wall orientation.</p><span class="go"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></li>
+        <li class="row"><span class="no">07</span><h3>Backup power</h3><p>Stand-by power, UPS and generator systems.</p><span class="go"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></li>
+        <li class="row"><span class="no">08</span><h3>Maintenance</h3><p>Ongoing maintenance of electrical installations for industrial, commercial and domestic clients.</p><span class="go"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="systems">
+    <div class="wrap spec">
+      <div class="spec-left">
+        <div class="lbl">02 / System finder</div>
+        <h2>Which system do you need?</h2>
+        <p>Select a system to see what FKB covers and the standards it works to. Then call or email the right contact.</p>
+      </div>
+      <div class="spec-right">
+        <div class="chips" role="group" aria-label="Choose a system">
+          <button type="button" data-k="data" aria-pressed="true">Data networks</button>
+          <button type="button" data-k="access" aria-pressed="false">Access control</button>
+          <button type="button" data-k="test" aria-pressed="false">Periodic inspection</button>
+          <button type="button" data-k="power" aria-pressed="false">Power &amp; lighting</button>
+        </div>
+        <div class="out" aria-live="polite">
+          <h3 id="ot"></h3>
+          <p id="op"></p>
+          <ul id="ol"></ul>
+          <a class="btn btn-dark" id="oa" href="mailto:mikeh@fkb.co.uk">Email electrical / technical</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="standards">
+    <div class="wrap">
+      <div class="sec-top"><div class="lbl">03 / Standards</div><h2>Worked to standard</h2></div>
+      <div class="standards standards-wrap">
+        <div><b>NICEIC</b><span>Approval described by FKB as crucial to how it operates.</span></div>
+        <div><b>BS 7671</b><span>Requirements for electrical installations.</span></div>
+        <div><b>BS 5839</b><span>Fire detection and fire alarm systems for buildings.</span></div>
+        <div><b>BS 5266</b><span>Design and provision of emergency lighting.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap contact">
+      <div>
+        <div class="lbl">04 / Contact</div>
+        <h2>Get in touch</h2>
+        <address>Unit 10 Quakers Coppice<br>Crewe Gates, Cheshire<br>CW1 6EW</address>
+        <p style="color:var(--muted);margin:0">Office hours 08:00–17:00, Monday to Friday.</p>
+      </div>
+      <div>
+        <ul class="clist">
+          <li><span>Office</span><a href="tel:01270501244">01270 501244</a></li>
+          <li><span>M Harding (mobile)</span><a href="tel:07973327190">07973 327190</a></li>
+          <li><span>Emergency callouts</span><a href="tel:07866610071">07866 610071</a></li>
+          <li><span>General enquiries</span><a href="mailto:fkb@fkb.co.uk">fkb@fkb.co.uk</a></li>
+          <li><span>Electrical / technical</span><a href="mailto:mikeh@fkb.co.uk">mikeh@fkb.co.uk</a></li>
+          <li><span>Fire &amp; safety</span><a href="mailto:mikem@fkb.co.uk">mikem@fkb.co.uk</a></li>
+          <li><span>Fax</span><b>01270 251399</b></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><span>FKB Electrical Ltd · Crewe, Cheshire</span><span>Redesign concept by <a href="https://ruslan-belov.github.io/redesign-previews/">Ruslan Belov</a></span></div></footer>
+
+<div class="mobile-bar">
+  <a href="tel:01270501244"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call office</a>
+  <a href="tel:07866610071"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 21h20L12 3z"/><path d="M12 10v5M12 18h.01"/></svg>Emergency</a>
+</div>
+
+<script>
+var DATA={
+ data:{t:'Data networks',p:'Design, installation and testing of structured cabling, optical fibre and wireless solutions, with minimum disruption. Work can be undertaken out of hours to minimise downtime.',l:['Cat5e and Cat6 data & voice networks','Optical fibre links and Fibre to the Desk','Cabinets, racks and cable management','Testing & certification to BS EN 50174 and TIA/EIA-568-B'],m:'mailto:mikeh@fkb.co.uk',a:'Email electrical / technical'},
+ access:{t:'Access control',p:'Flexible control over who can enter a building or area and when, from small properties to apartment blocks, hotels and multi-site businesses.',l:['Code entry keypads and swipe card readers','Proximity key fobs and fingerprint scanners','Audio / video intercom systems','Fire alarm integration and roll-call reports'],m:'mailto:fkb@fkb.co.uk',a:'Email general enquiries'},
+ test:{t:'Periodic inspection',p:'An inspection of an existing electrical installation against BS 7671 to identify areas where national safety standards are not met.',l:['Checks for overloaded circuits','Identifies shock or fire risks','Reveals non-compliant or DIY work','Report and schedule of circuits provided'],m:'mailto:mikeh@fkb.co.uk',a:'Email electrical / technical'},
+ power:{t:'Power & lighting',p:'Electrical services from design through installation, testing and maintenance for industrial, commercial and domestic projects.',l:['Single and three-phase power','Indoor, street and car park lighting','Emergency lighting systems','Lightning and surge protection'],m:'mailto:mikeh@fkb.co.uk',a:'Email electrical / technical'}
+};
+var tick='<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>';
+function render(k){var d=DATA[k];document.getElementById('ot').textContent=d.t;document.getElementById('op').textContent=d.p;document.getElementById('ol').innerHTML=d.l.map(function(x){return '<li>'+tick+'<span>'+x+'</span></li>';}).join('');var a=document.getElementById('oa');a.href=d.m;a.textContent=d.a;}
+document.querySelectorAll('.chips button').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('.chips button').forEach(function(o){o.setAttribute('aria-pressed',o===b);});render(b.dataset.k);});});
+render('data');
+</script>
+</body>
+</html>

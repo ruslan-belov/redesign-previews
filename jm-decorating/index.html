@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JM Decorating — Painters &amp; Decorators in Christchurch, Bournemouth &amp; Poole</title>
+<meta name="description" content="JM Decorating: domestic and commercial painting, decorating, oil-based masonry coatings and property maintenance across Christchurch, Bournemouth and Poole.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f4f0e8;--ink:#1d1b18;--muted:#5d574e;--line:#cfc7b8;--accent:#8a3b22;--accent2:#b5532f;--serif:'Fraunces',Georgia,serif;--sans:'DM Sans',system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1280px,100% - 48px);margin-inline:auto}
+.preview-bar{background:#1d1b18;color:#d8d1c4;font-size:12.5px;letter-spacing:.02em}
+.preview-bar .wrap{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;padding:8px 0;text-align:center}
+.preview-bar a{color:#f1c9b6;text-decoration:underline;text-underline-offset:2px}
+.preview-bar strong{color:#fff;font-weight:600}
+.nav{border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px 0}
+.brand{font-family:var(--serif);font-size:24px;letter-spacing:-.01em;text-decoration:none;font-weight:500}
+.brand span{font-style:italic;color:var(--accent)}
+.nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;font-size:15px}
+.nav ul a{text-decoration:none;color:var(--muted)}
+.nav ul a:hover{color:var(--ink)}
+.nav-tel{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;font-size:15px;border-bottom:1px solid var(--ink);padding-bottom:2px}
+svg.i{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* Hero: editorial 60/40 split */
+.hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);border-bottom:1px solid var(--line)}
+.hero-copy{padding:clamp(48px,7vw,104px) clamp(24px,5vw,72px) clamp(40px,5vw,80px) max(24px,calc((100vw - 1280px)/2 + 24px));display:flex;flex-direction:column;justify-content:center}
+.eyebrow{display:flex;align-items:center;gap:14px;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:0 0 28px}
+.eyebrow::before{content:"";width:44px;height:1px;background:var(--ink)}
+h1{font-family:var(--serif);font-weight:300;font-size:clamp(46px,6.6vw,96px);line-height:.98;letter-spacing:-.03em;margin:0 0 28px}
+h1 em{font-style:italic;color:var(--accent);font-weight:300}
+.lede{font-size:clamp(17px,1.4vw,20px);color:#3d3933;max-width:34em;margin:0 0 36px}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;text-decoration:none;font-weight:600;font-size:16px;border:1px solid var(--ink);transition:background .2s,color .2s}
+.btn-solid{background:var(--ink);color:#f7f3eb}
+.btn-solid:hover{background:var(--accent);border-color:var(--accent)}
+.btn-line:hover{background:var(--ink);color:#f7f3eb}
+.hero-visual{position:relative;border-left:1px solid var(--line);min-height:560px;background:#ddd5c6}
+.hero-visual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-visual figcaption{position:absolute;left:0;bottom:0;background:var(--paper);padding:14px 20px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;border-top:1px solid var(--line);border-right:1px solid var(--line)}
+.meta-strip{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}
+.meta-strip div{padding:22px 24px;border-right:1px solid var(--line)}
+.meta-strip div:first-child{padding-left:max(24px,calc((100vw - 1280px)/2 + 24px))}
+.meta-strip div:last-child{border-right:0}
+.meta-strip dt{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.meta-strip dd{margin:0;font-family:var(--serif);font-size:21px;line-height:1.25}
+
+section{padding:clamp(64px,8vw,120px) 0}
+.sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:32px;align-items:end;margin-bottom:48px;padding-bottom:24px;border-bottom:1px solid var(--ink)}
+.sec-no{font-family:var(--serif);font-style:italic;color:var(--accent);font-size:20px}
+h2{font-family:var(--serif);font-weight:300;font-size:clamp(34px,4.4vw,60px);line-height:1.02;letter-spacing:-.025em;margin:6px 0 0}
+.sec-head p{margin:0;color:var(--muted);max-width:40em}
+
+/* numbered service index */
+.index{list-style:none;margin:0;padding:0}
+.index li{border-bottom:1px solid var(--line)}
+.index button{width:100%;background:none;border:0;padding:26px 0;display:grid;grid-template-columns:80px minmax(0,1.1fr) minmax(0,1.6fr) 40px;gap:24px;align-items:baseline;text-align:left;font:inherit;color:inherit;cursor:pointer}
+.index .n{font-family:var(--serif);font-style:italic;color:var(--accent);font-size:22px}
+.index .t{font-family:var(--serif);font-size:clamp(24px,2.6vw,36px);font-weight:400;line-height:1.1;letter-spacing:-.015em}
+.index .s{color:var(--muted);font-size:16px}
+.index .plus{justify-self:end;width:34px;height:34px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;transition:transform .25s,background .25s}
+.index button[aria-expanded="true"] .plus{transform:rotate(45deg);background:var(--ink);color:#fff;border-color:var(--ink)}
+.index .detail{display:grid;grid-template-columns:80px minmax(0,1fr);gap:24px;padding:0 0 30px}
+.index .detail[hidden]{display:none}
+.index .detail ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 28px;grid-column:2}
+.index .detail li{border:0;padding:6px 0;border-top:1px solid var(--line);font-size:16px}
+
+.split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,88px);align-items:center}
+.split figure{margin:0}
+.split img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.kicker{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+h3{font-family:var(--serif);font-weight:400;font-size:clamp(28px,3.2vw,44px);line-height:1.08;letter-spacing:-.02em;margin:10px 0 20px}
+.facts{margin:28px 0 0;padding:0;list-style:none;border-top:1px solid var(--line)}
+.facts li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:20px;padding:14px 0;border-bottom:1px solid var(--line)}
+.facts b{font-weight:600}
+.facts span{color:var(--muted)}
+
+.dark{background:#1d1b18;color:#efe9de}
+.dark .sec-head{border-color:#5a534a}
+.dark .sec-head p{color:#bdb4a6}
+.areas{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid #4a443c}
+.areas div{padding:28px 28px 28px 0;border-bottom:1px solid #4a443c}
+.areas h4{font-family:var(--serif);font-weight:400;font-size:30px;margin:0 0 6px}
+.areas p{margin:0;color:#bdb4a6;font-size:15.5px}
+
+.faq{max-width:900px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:22px 0;display:flex;justify-content:space-between;gap:20px;font-family:var(--serif);font-size:clamp(20px,2vw,26px)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--sans);font-weight:400;color:var(--accent);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{margin:0 0 22px;color:var(--muted);max-width:60ch}
+
+.contact{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(32px,6vw,80px)}
+.contact-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+.contact-list li{display:flex;justify-content:space-between;gap:20px;padding:18px 0;border-bottom:1px solid var(--line);align-items:center}
+.contact-list span{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.contact-list a{font-family:var(--serif);font-size:clamp(22px,2.4vw,32px);text-decoration:none}
+.contact-list a:hover{color:var(--accent)}
+.quote-card{border:1px solid var(--ink);padding:32px;background:#ebe5d9}
+.quote-card h3{margin-top:0}
+.quote-card label{display:block;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:16px 0 6px}
+.quote-card select,.quote-card input,.quote-card textarea{width:100%;font:inherit;padding:12px 14px;border:1px solid #a89f8f;background:#f8f5ee;color:var(--ink);border-radius:0}
+.quote-card textarea{min-height:90px;resize:vertical}
+.quote-card .btn{margin-top:20px;width:100%;justify-content:center;cursor:pointer;font-family:inherit}
+footer{border-top:1px solid var(--line);padding:28px 0 36px;font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.mobile-bar{display:none}
+@media (max-width:960px){
+  .hero{grid-template-columns:1fr}
+  .hero-copy{padding:48px 24px 40px}
+  .hero-visual{border-left:0;border-top:1px solid var(--line);min-height:0;aspect-ratio:4/3}
+  .meta-strip{grid-template-columns:repeat(2,1fr)}
+  .meta-strip div:first-child{padding-left:24px}
+  .meta-strip div:nth-child(2){border-right:0}
+  .meta-strip div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .sec-head,.split,.contact{grid-template-columns:1fr}
+  .split img{aspect-ratio:4/3}
+  .index button{grid-template-columns:44px minmax(0,1fr) 40px;gap:14px}
+  .index .s{display:none}
+  .index .detail{grid-template-columns:1fr}
+  .index .detail ul{grid-column:1;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .areas{grid-template-columns:1fr}
+  .nav ul{display:none}
+}
+@media (max-width:640px){
+  body{padding-bottom:64px}
+  .wrap{width:calc(100% - 36px)}
+  .index .detail ul{grid-template-columns:1fr}
+  .facts li{grid-template-columns:1fr;gap:2px}
+  .contact-list li{flex-direction:column;align-items:flex-start;gap:4px}
+  .mobile-bar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:50;border-top:1px solid var(--ink)}
+  .mobile-bar a{display:flex;align-items:center;justify-content:center;gap:8px;padding:18px 10px;text-decoration:none;font-weight:600;background:var(--ink);color:#f7f3eb}
+  .mobile-bar a+a{background:var(--accent);color:#fff}
+}
+</style>
+</head>
+<body>
+<div class="preview-bar"><div class="wrap"><span>Live redesign concept for <strong>JM Decorating</strong> · by <a href="https://ruslan-belov.github.io/redesign-previews/">Ruslan Belov</a></span></div></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">JM <span>Decorating</span></a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#masonry">Masonry coatings</a></li>
+      <li><a href="#areas">Areas</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <a class="nav-tel" href="tel:07939620650"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>07939 620650</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" style="padding:0" aria-labelledby="h1">
+    <div class="hero-copy">
+      <p class="eyebrow">Christchurch · Dorset</p>
+      <h1 id="h1">Painting &amp; decorating, <em>finished properly.</em></h1>
+      <p class="lede">JM Decorating is an established painting and decorating company based in Christchurch, working on domestic and commercial contracts across Bournemouth, Poole and the surrounding Dorset area.</p>
+      <div class="cta-row">
+        <a class="btn btn-solid" href="tel:07939620650">Call 07939 620650</a>
+        <a class="btn btn-line" href="#contact">Request a free quote</a>
+      </div>
+    </div>
+    <figure class="hero-visual" style="margin:0">
+      <img src="img/painter-window.jpg" alt="Decorator carefully painting the frame of a window" width="1400" height="933">
+      <figcaption>Interior &amp; exterior decoration</figcaption>
+    </figure>
+  </section>
+
+  <dl class="meta-strip">
+    <div><dt>Based in</dt><dd>Christchurch, Dorset</dd></div>
+    <div><dt>Quotations</dt><dd>Free of charge</dd></div>
+    <div><dt>Work</dt><dd>Domestic &amp; commercial</dd></div>
+    <div><dt>Registration</dt><dd>Fully CIS registered</dd></div>
+  </dl>
+
+  <section id="services" class="wrap">
+    <div class="sec-head">
+      <div><span class="sec-no">01 — Index</span><h2>Services</h2></div>
+      <p>From a single room to exterior new builds worked at height. Open each line to see what is covered.</p>
+    </div>
+    <ul class="index" id="svc">
+      <li>
+        <button type="button" aria-expanded="true" aria-controls="d1"><span class="n">01</span><span class="t">Internal decoration</span><span class="s">Walls, ceilings, woodwork, paper hanging and plastering.</span><span class="plus" aria-hidden="true"><svg class="i" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button>
+        <div class="detail" id="d1"><ul><li>Doors &amp; windows</li><li>Architraves</li><li>Walls &amp; ceilings</li><li>Paper hanging</li><li>Skimming &amp; plastering</li><li>Woodstaining &amp; varnishing</li></ul></div>
+      </li>
+      <li>
+        <button type="button" aria-expanded="false" aria-controls="d2"><span class="n">02</span><span class="t">External decoration</span><span class="s">Render, soffits and fascias, doors, windows, railings.</span><span class="plus" aria-hidden="true"><svg class="i" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button>
+        <div class="detail" id="d2" hidden><ul><li>All types of render painted</li><li>Soffit &amp; fascia boards</li><li>Exterior doors &amp; windows</li><li>Metal framed windows</li><li>Hi-build coatings</li><li>Exterior woodstain &amp; fencing</li><li>Iron works &amp; railings</li></ul></div>
+      </li>
+      <li>
+        <button type="button" aria-expanded="false" aria-controls="d3"><span class="n">03</span><span class="t">Commercial contracts</span><span class="s">New builds, communal stairwells, snagging for builders.</span><span class="plus" aria-hidden="true"><svg class="i" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button>
+        <div class="detail" id="d3" hidden><ul><li>Exterior painting of new builds</li><li>Working at height on scaffold &amp; cherry pickers</li><li>Internal decoration of houses &amp; flats</li><li>Communal stairwells</li><li>Snagging after decoration</li><li>Sub-contract work for building firms</li></ul></div>
+      </li>
+      <li>
+        <button type="button" aria-expanded="false" aria-controls="d4"><span class="n">04</span><span class="t">Wood treatments</span><span class="s">Staining and preserving for decking, fencing and timber.</span><span class="plus" aria-hidden="true"><svg class="i" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button>
+        <div class="detail" id="d4" hidden><ul><li>Decking</li><li>Wood panelling</li><li>Fencing</li><li>Wooden buildings &amp; summerhouses</li><li>Solid wood exterior doors</li></ul></div>
+      </li>
+      <li>
+        <button type="button" aria-expanded="false" aria-controls="d5"><span class="n">05</span><span class="t">Property maintenance</span><span class="s">Repairs and upkeep for domestic and commercial customers.</span><span class="plus" aria-hidden="true"><svg class="i" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button>
+        <div class="detail" id="d5" hidden><ul><li>Carpentry</li><li>Plastering &amp; skimming</li><li>Plumbing repairs</li><li>General building &amp; repairs</li><li>Rendering</li><li>Guttering repair &amp; replacement</li><li>Roofing services</li><li>Bathroom refurbishments</li></ul></div>
+      </li>
+      <li>
+        <button type="button" aria-expanded="false" aria-controls="d6"><span class="n">06</span><span class="t">Scaffolding</span><span class="s">Arranged as part of quotations through JPM Scaffolding.</span><span class="plus" aria-hidden="true"><svg class="i" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button>
+        <div class="detail" id="d6" hidden><ul><li>Scaffolding included in quotations where needed</li><li>Through JPM Scaffolding, based in Southbourne</li><li>Covering Poole, Bournemouth, Christchurch &amp; Dorset</li></ul></div>
+      </li>
+    </ul>
+  </section>
+
+  <section id="masonry" style="padding-top:0">
+    <div class="wrap split">
+      <figure><img src="img/roller.jpg" alt="Paint roller loaded with blue paint" width="1200" height="801" loading="lazy"></figure>
+      <div>
+        <span class="kicker">Specialism</span>
+        <h3>Oil-based masonry coatings for exterior walls</h3>
+        <p>Alongside standard decoration, JM Decorating supplies an ultra-tough oil-based coating for exterior walls, available in a range of colours. It is offered as a longer-lasting alternative to conventional water-based masonry paints.</p>
+        <ul class="facts">
+          <li><b>Microporous</b><span>Helps with damp issues and has strong stain-blocking ability.</span></li>
+          <li><b>Rain proof in 20 minutes</b><span>Can be applied in very cold conditions, so exterior work can run all year round.</span></li>
+          <li><b>Many surfaces</b><span>Masonry, pebble dash, wood, brickwork and even metal and lead flashing.</span></li>
+          <li><b>15-year manufacturer warranty</b><span>Supplied by one of the leading paint manufacturers.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="areas" class="dark">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><span class="sec-no">02 — Coverage</span><h2>Where we work</h2></div>
+        <p>Based in Christchurch and covering Bournemouth, Poole and the surrounding Dorset areas, for homeowners, landlords and building firms.</p>
+      </div>
+      <div class="areas">
+        <div><h4>Christchurch</h4><p>Home base for JM Decorating.</p></div>
+        <div><h4>Bournemouth</h4><p>Domestic and commercial decorating.</p></div>
+        <div><h4>Poole &amp; Dorset</h4><p>Poole and surrounding Dorset areas.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="wrap">
+    <div class="sec-head">
+      <div><span class="sec-no">03 — Questions</span><h2>Before you book</h2></div>
+      <p>Answers taken from what JM Decorating states on its current website.</p>
+    </div>
+    <div class="faq">
+      <details open><summary>Are quotations free?</summary><p>Yes. All quotations are supplied free of charge, with a long validity period.</p></details>
+      <details><summary>Which paints do you use?</summary><p>JM Decorating uses top-quality products from manufacturers such as Dulux and Leyland, with backup and support from the manufacturers.</p></details>
+      <details><summary>Do you take on commercial work?</summary><p>Yes. JM Decorating undertakes commercial painting and decorating contracts locally and sub-contracts to other commercial painting companies and building firms. It is a fully CIS registered business.</p></details>
+      <details><summary>Can you arrange scaffolding?</summary><p>Scaffolding can be offered as part of a quotation through JPM Scaffolding in Southbourne, which covers Poole, Bournemouth, Christchurch and the surrounding area.</p></details>
+    </div>
+  </section>
+
+  <section id="contact" class="wrap" style="padding-top:0">
+    <div class="contact">
+      <div>
+        <span class="kicker">Contact</span>
+        <h2 style="margin-bottom:28px">Talk through your project</h2>
+        <ul class="contact-list">
+          <li><span>Phone</span><a href="tel:07939620650">07939 620650</a></li>
+          <li><span>Email</span><a href="mailto:info@decoratingdorset.co.uk">info@decoratingdorset.co.uk</a></li>
+          <li><span>Area</span><a href="#areas">Bournemouth, Poole &amp; Dorset</a></li>
+        </ul>
+      </div>
+      <form class="quote-card" id="qf">
+        <h3>Request a free quote</h3>
+        <p style="margin:0;color:var(--muted)">Choose the type of work and your email app will open with the details ready to send to JM Decorating.</p>
+        <label for="qt">Type of work</label>
+        <select id="qt"><option>Internal decoration</option><option>External decoration</option><option>Oil-based masonry coating</option><option>Wood treatment</option><option>Property maintenance</option><option>Commercial contract</option></select>
+        <label for="qp">Property</label>
+        <select id="qp"><option>House</option><option>Flat</option><option>Commercial premises</option><option>New build</option></select>
+        <label for="ql">Town</label>
+        <input id="ql" type="text" placeholder="e.g. Christchurch">
+        <label for="qm">Details</label>
+        <textarea id="qm" placeholder="Rooms, surfaces or anything else useful"></textarea>
+        <button class="btn btn-solid" type="submit">Prepare email enquiry</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><span>JM Decorating · Christchurch, Dorset · 07939 620650</span><span>Redesign concept by <a href="https://ruslan-belov.github.io/redesign-previews/">Ruslan Belov</a></span></div></footer>
+
+<div class="mobile-bar">
+  <a href="tel:07939620650"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call</a>
+  <a href="mailto:info@decoratingdorset.co.uk"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14"/><path d="m3 6 9 7 9-7"/></svg>Email</a>
+</div>
+
+<script>
+document.querySelectorAll('#svc button').forEach(function(b){
+  b.addEventListener('click',function(){
+    var open=b.getAttribute('aria-expanded')==='true';
+    document.querySelectorAll('#svc button').forEach(function(o){o.setAttribute('aria-expanded','false');document.getElementById(o.getAttribute('aria-controls')).hidden=true;});
+    if(!open){b.setAttribute('aria-expanded','true');document.getElementById(b.getAttribute('aria-controls')).hidden=false;}
+  });
+});
+document.getElementById('qf').addEventListener('submit',function(e){
+  e.preventDefault();
+  var g=function(id){return document.getElementById(id).value.trim();};
+  var body='Hello JM Decorating,\n\nI would like a free quote.\n\nType of work: '+g('qt')+'\nProperty: '+g('qp')+'\nTown: '+(g('ql')||'-')+'\nDetails: '+(g('qm')||'-')+'\n';
+  window.location.href='mailto:info@decoratingdorset.co.uk?subject='+encodeURIComponent('Quote request: '+g('qt'))+'&body='+encodeURIComponent(body);
+});
+</script>
+</body>
+</html>
