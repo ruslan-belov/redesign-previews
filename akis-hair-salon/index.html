@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aki's Hair Salon — Japanese Hair Styling, Cuts &amp; Color in San Ramon, CA</title>
+<meta name="description" content="Aki's Hair Salon in San Ramon, CA: Japanese hair styling, haircuts, color, highlights, balayage, straightening and perms. Studio 123, Sola Salon, 21001 San Ramon Valley Blvd. Call (925) 886-9331.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ivory:#faf6f0;--ivory2:#f2ebe1;--ink:#23201d;--ink2:#3a3430;--rose:#b5544f;--rose2:#d98b84;--blush:#f6e3de;--muted:#756c64;--line:#e3d8ca}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Zen Kaku Gothic New",system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--ivory);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}
+svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:"Shippori Mincho",Georgia,serif;font-weight:600;line-height:1.15;margin:0}
+.wrap{width:min(1140px,100% - 40px);margin-inline:auto}
+
+.preview-bar{background:#2b2724;color:#d8cfc5;font-size:12.5px}
+.preview-bar .wrap{display:flex;justify-content:center;padding:7px 0;text-align:center}
+.preview-bar strong{color:#f1c9c2;font-weight:700}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 26px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;border:1.5px solid transparent;transition:transform .15s,background .15s,color .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-rose{background:var(--rose);color:#fff;box-shadow:0 16px 30px -18px rgba(181,84,79,.9)}
+.btn-rose:hover{background:#a04642}
+.btn-ink{background:var(--ink);color:#fff}
+.btn-line{border-color:var(--ink);color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:#fff}
+
+header.nav{position:sticky;top:0;z-index:40;background:rgba(250,246,240,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px;gap:18px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand .mark{width:46px;height:46px;border-radius:50%;background:var(--rose);color:#fff;display:grid;place-items:center;font-family:"Shippori Mincho",serif;font-size:22px;position:relative}
+.brand .mark::after{content:"";position:absolute;inset:-4px;border:1px solid var(--rose2);border-radius:50%}
+.brand strong{display:block;font-family:"Shippori Mincho",serif;font-size:22px;line-height:1.1}
+.brand small{display:block;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--rose);margin-top:3px;font-weight:700}
+.nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+.nav ul a{text-decoration:none;font-weight:500;font-size:14.5px}
+.nav ul a:hover{color:var(--rose)}
+.nav .btn{padding:10px 18px;font-size:14px}
+.menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:8px;cursor:pointer;color:var(--ink)}
+
+.hero{position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-160px;top:-180px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(217,139,132,.28),rgba(217,139,132,0) 68%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;padding:84px 0 90px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--rose)}
+.eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--rose)}
+.hero h1{font-size:clamp(42px,5.8vw,74px);margin:18px 0 20px;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--rose)}
+.hero p.lead{font-size:18px;color:#554d46;max-width:560px;margin:0 0 30px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.hero-meta{display:flex;gap:22px;flex-wrap:wrap;margin-top:32px;font-size:14.5px;color:#554d46;font-weight:500}
+.hero-meta span{display:inline-flex;align-items:center;gap:8px}
+.hero-meta svg{width:17px;height:17px;color:var(--rose)}
+
+.visual{position:relative;aspect-ratio:1/1.02;max-width:460px;margin-left:auto;width:100%}
+.visual .arch{position:absolute;inset:0 8% 0 8%;border-radius:230px 230px 28px 28px;background:linear-gradient(170deg,#f3d9d2,#e9c3bb 55%,#d9a49c);overflow:hidden}
+.visual .arch svg{position:absolute;inset:0;width:100%;height:100%}
+.visual .badge{position:absolute;left:0;bottom:34px;background:#fff;border-radius:18px;padding:14px 18px;box-shadow:0 24px 40px -24px rgba(35,32,29,.45);display:flex;gap:12px;align-items:center}
+.visual .badge .dot{width:40px;height:40px;border-radius:50%;background:var(--blush);color:var(--rose);display:grid;place-items:center}
+.visual .badge .dot svg{width:20px;height:20px}
+.visual .badge strong{display:block;font-family:"Shippori Mincho",serif;font-size:17px;line-height:1.2}
+.visual .badge small{color:var(--muted);font-size:12.5px}
+.visual .tag{position:absolute;right:0;top:40px;background:var(--ink);color:#fff;border-radius:999px;padding:8px 16px;font-size:13px;font-weight:700;letter-spacing:.06em}
+
+section{padding:88px 0}
+.sec-head{max-width:700px;margin-bottom:42px}
+.sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+.sec-head h2{font-size:clamp(32px,4.2vw,50px);margin:12px 0 12px}
+.sec-head p{margin:0;color:var(--muted);font-size:17px}
+
+.services{background:var(--ivory2)}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.svc{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px 26px;display:flex;flex-direction:column;transition:transform .18s,box-shadow .18s}
+.svc:hover{transform:translateY(-3px);box-shadow:0 26px 40px -30px rgba(35,32,29,.4)}
+.svc .ic{width:48px;height:48px;border-radius:14px;background:var(--blush);color:var(--rose);display:grid;place-items:center;margin-bottom:18px}
+.svc .ic svg{width:24px;height:24px}
+.svc h3{font-size:24px;margin-bottom:6px}
+.svc .pr{font-family:"Shippori Mincho",serif;font-size:30px;color:var(--rose);margin-bottom:10px}
+.svc p{margin:0;color:var(--muted);font-size:14.5px}
+.svc-foot{margin-top:26px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:14.5px}
+
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.pillar{padding:30px 28px;border-radius:22px;border:1px solid var(--line);background:#fff;position:relative;overflow:hidden}
+.pillar .num{font-family:"Shippori Mincho",serif;font-size:54px;color:var(--blush);line-height:1;position:absolute;right:20px;top:14px}
+.pillar h3{font-size:24px;margin-bottom:10px;position:relative}
+.pillar p{margin:0;color:var(--muted);font-size:15px;position:relative}
+
+.perm{background:var(--ink);color:#f6efe7}
+.perm-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.perm .eyebrow{color:var(--rose2)}
+.perm .eyebrow::before{background:var(--rose2)}
+.perm h2{font-size:clamp(32px,4.2vw,50px);margin:12px 0 14px}
+.perm p{color:#cfc4b9;margin:0 0 22px;font-size:16.5px}
+.perm-cards{display:grid;gap:14px}
+.pc{background:#2e2a27;border:1px solid #433c37;border-radius:18px;padding:22px 24px}
+.pc h3{font-size:22px;color:#fff;margin-bottom:6px}
+.pc p{margin:0;font-size:14.5px}
+.perm .why{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.perm .why span{border:1px solid #4a423c;border-radius:999px;padding:7px 14px;font-size:13.5px;color:#eadfd4}
+
+.visit-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:26px}
+.vcard{border-radius:24px;border:1px solid var(--line);background:#fff;padding:34px 32px}
+.vcard h3{font-size:28px;margin-bottom:18px}
+.row{display:flex;gap:14px;padding:14px 0;border-top:1px solid var(--line);align-items:flex-start}
+.row .ic{width:42px;height:42px;border-radius:12px;background:var(--blush);color:var(--rose);display:grid;place-items:center;flex:none}
+.row .ic svg{width:20px;height:20px}
+.row small{display:block;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.row a,.row strong{font-size:16.5px;font-weight:700;text-decoration:none}
+.row span.sub{display:block;color:var(--muted);font-size:14px;font-weight:400}
+.vcard .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.book{background:linear-gradient(160deg,#f6e3de,#f2ebe1);border-color:#ecd2cb;display:flex;flex-direction:column;justify-content:center}
+.book h3{font-size:32px}
+.book p{color:#5d534c;margin:0 0 8px}
+
+footer.site{background:#2b2724;color:#cfc4b9;padding:34px 0 30px;font-size:14px}
+footer.site .wrap{display:flex;justify-content:space-between;gap:16px 30px;flex-wrap:wrap}
+footer.site strong{color:#fff;font-family:"Shippori Mincho",serif;font-size:19px}
+footer.site a{color:#f1c9c2}
+.preview-note{width:100%;border-top:1px solid #433c37;margin-top:8px;padding-top:16px;text-align:center;font-size:12.5px}
+
+@media (max-width:960px){
+  .hero .wrap,.perm-grid,.visit-grid{grid-template-columns:1fr}
+  .svc-grid,.pillars{grid-template-columns:1fr 1fr}
+  .visual{margin:0 auto;max-width:400px}
+  .hero .wrap{padding:56px 0 64px}
+  .nav ul{display:none;position:absolute;top:78px;left:0;right:0;background:var(--ivory);flex-direction:column;gap:0;padding:6px 20px 14px;border-bottom:1px solid var(--line)}
+  .nav ul.open{display:flex}
+  .nav ul li a{display:block;padding:12px 0;border-bottom:1px solid var(--line)}
+  .nav .btn.desk{display:none}
+  .menu-btn{display:inline-flex}
+}
+@media (max-width:600px){
+  .wrap{width:calc(100% - 32px)}
+  section{padding:62px 0}
+  .svc-grid,.pillars{grid-template-columns:1fr}
+  .actions .btn{width:100%}
+  .vcard{padding:26px 22px}
+  .brand strong{font-size:20px}
+}
+</style>
+</head>
+<body>
+<div class="preview-bar"><div class="wrap"><span>Redesign preview for <strong>Aki's Hair Salon</strong> · Built by Ruslan Belov</span></div></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="mark">A</span><span><strong>Aki's Hair Salon</strong><small>San Ramon, CA</small></span></a>
+    <ul id="menu">
+      <li><a href="#services">Services &amp; Prices</a></li>
+      <li><a href="#about">Why Aki's</a></li>
+      <li><a href="#perms">Perms</a></li>
+      <li><a href="#visit">Visit</a></li>
+    </ul>
+    <a class="btn btn-rose desk" href="https://www.vagaro.com/akishairsalon" target="_blank" rel="noopener">Book on Vagaro</a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false" onclick="var m=document.getElementById('menu');var o=m.classList.toggle('open');this.setAttribute('aria-expanded',o)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Japanese hair styling · San Ramon</div>
+      <h1>Exceptional hair care, <em>crafted with Japanese precision.</em></h1>
+      <p class="lead">At Aki's Hair Salon, we are dedicated to an exceptional hair experience that embodies the artistry and precision of Japanese hair styling. Located in the heart of San Ramon, CA, our salon offers a serene and welcoming atmosphere where your hair transformation begins.</p>
+      <div class="actions">
+        <a class="btn btn-rose" href="https://www.vagaro.com/akishairsalon" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Self Booking on Vagaro</a>
+        <a class="btn btn-line" href="tel:9258869331"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call (925) 886-9331</a>
+      </div>
+      <div class="hero-meta">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Monday – Sunday · 10am – 6pm</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Appointments &amp; walk-ins</span>
+      </div>
+    </div>
+    <div class="visual" aria-hidden="true">
+      <div class="arch">
+        <svg viewBox="0 0 400 410" fill="none">
+          <circle cx="300" cy="90" r="46" fill="#fff" opacity=".35"/>
+          <path d="M120 410c0-90 10-170 60-220 14-40 60-56 96-36 34 18 44 62 30 100-8 60-4 106-2 156z" fill="#3a2a27"/>
+          <path d="M176 196c-6 70 4 140 0 214" stroke="#5a423d" stroke-width="6" stroke-linecap="round" opacity=".8"/>
+          <path d="M262 170c20 40 22 120 18 240" stroke="#5a423d" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+          <path d="M150 250c30 10 60-4 80-30" stroke="#f6e3de" stroke-width="3" stroke-linecap="round" opacity=".35"/>
+          <g fill="#fff" opacity=".85">
+            <path d="M92 120c6-10 18-10 22 0 10-4 18 6 12 14-8 6-26 6-34 0-6-6 0-12 0-14z"/>
+            <circle cx="104" cy="112" r="7"/><circle cx="118" cy="110" r="8"/>
+          </g>
+          <g fill="#b5544f" opacity=".8">
+            <circle cx="320" cy="250" r="6"/><circle cx="334" cy="262" r="5"/><circle cx="312" cy="266" r="5"/><circle cx="326" cy="276" r="4"/>
+          </g>
+          <path d="M70 300c30-20 40-50 36-80" stroke="#fff" stroke-width="2" opacity=".5"/>
+          <path d="M84 262c-12-4-18-14-16-26 12 2 20 12 16 26z" fill="#fff" opacity=".55"/>
+          <path d="M92 236c10-8 22-8 30 0-8 10-22 10-30 0z" fill="#fff" opacity=".55"/>
+        </svg>
+      </div>
+      <div class="tag">Haircuts from $55</div>
+      <div class="badge"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span><strong>Sola Salon · Studio 123</strong><small>21001 San Ramon Valley Blvd</small></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Services &amp; prices</div>
+      <h2>Cuts, color, straightening &amp; perms</h2>
+      <p>Professional haircuts and color services for women and men, tailored to your hair type and style.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg></div><h3>Haircuts</h3><div class="pr">$55 / $65</div><p>Women's and men's haircuts that cater to all hair types and preferences, complementing your individuality.</p></article>
+      <article class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M5.6 18.4l2.8-2.8M15.6 8.4l2.8-2.8"/></svg></div><h3>Highlights / Balayage / Ombré</h3><div class="pr">$250 &amp; up</div><p>Sun-kissed balayage, a striking ombré effect, or subtle face-framing highlights for depth and dimension.</p></article>
+      <article class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></div><h3>Hair Straightening</h3><div class="pr">$330</div><p>Smooths and tames frizz, leaving hair sleek, shiny and manageable. Suitable for all hair types.</p></article>
+      <article class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg></div><h3>Coloring</h3><div class="pr">$180 &amp; up</div><p>Ammonia-free products for rich, long-lasting color — from full-color transformations to color corrections.</p></article>
+      <article class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 15-6.7L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15 6.7L3 16"/><path d="M3 21v-5h5"/></svg></div><h3>Color Touch-Up</h3><div class="pr">$80 / $120</div><p>Refresh and enhance your color between full color sessions — cover grays, maintain vibrant hues, or blend roots.</p></article>
+      <article class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18c4 0 4-12 8-12s4 12 8 12"/><path d="M4 12c4 0 4-6 8-6"/></svg></div><h3>Man / Women Perm</h3><div class="pr">$230 / $330</div><p>Bouncy curls, soft waves, or a voluminous textured finish, customized to your hair type and style.</p></article>
+    </div>
+    <div class="svc-foot"><span>Prices as listed on our services page.</span><a class="btn btn-ink" href="https://www.vagaro.com/akishairsalon" target="_blank" rel="noopener">Schedule an Appointment</a></div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head center">
+      <div class="eyebrow">We're a full service establishment</div>
+      <h2>Your experience is our guarantee</h2>
+    </div>
+    <div class="pillars">
+      <div class="pillar"><span class="num">01</span><h3>Expert Stylists</h3><p>Our team consists of experienced professionals who are passionate about hair and dedicated to their craft. We stay updated with the latest trends and techniques from Japan and around the world.</p></div>
+      <div class="pillar"><span class="num">02</span><h3>Premium Products</h3><p>Aki's Hair Salon uses only high-quality, professional hair care products that are gentle on your hair and the environment.</p></div>
+      <div class="pillar"><span class="num">03</span><h3>Relaxing Environment</h3><p>Enjoy a tranquil and stylish setting that allows you to unwind while we transform your look.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="perm" id="perms">
+  <div class="wrap perm-grid">
+    <div>
+      <div class="eyebrow">Professional hair perms</div>
+      <h2>Transform your look with a perm</h2>
+      <p>Whether you're seeking bouncy curls, soft waves, or a voluminous textured finish, our perm services are customized to your hair type and style.</p>
+      <div class="why"><span>Tailored consultations</span><span>High-quality products</span><span>Expert Japanese stylists</span></div>
+      <div class="actions" style="margin-top:26px"><a class="btn btn-rose" href="tel:9258869331">Book Your Perm</a></div>
+    </div>
+    <div class="perm-cards">
+      <div class="pc"><h3>For Women</h3><p>Indulge in luxurious curls or gentle beachy waves. Choose from classic perms for defined curls or modern options for softer, more relaxed waves.</p></div>
+      <div class="pc"><h3>For Men</h3><p>Embrace a textured, tousled appearance or subtle waves for added volume, enhancing your natural hair texture or adding dimension to straight locks.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Visit &amp; book</div>
+      <h2>Call today to book your appointment</h2>
+    </div>
+    <div class="visit-grid">
+      <div class="vcard">
+        <h3>Location &amp; contact</h3>
+        <div class="row"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span><small>Address</small><strong>21001 San Ramon Valley Blvd, Studio 123</strong><span class="sub">Sola Salon · San Ramon, CA 94583</span></span></div>
+        <div class="row"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span><small>Hours</small><strong>Monday – Sunday · 10am – 6pm</strong><span class="sub">Appointments &amp; walk-ins</span></span></div>
+        <div class="row"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><span><small>Call · WhatsApp or iMessage</small><a href="tel:9258869331">(925) 886-9331</a></span></div>
+        <div class="row"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span><small>Email</small><a href="mailto:kawamataaki1009@gmail.com">Send us an email</a></span></div>
+      </div>
+      <div class="vcard book">
+        <h3>Book online, by phone, or walk in</h3>
+        <p>Self booking is available on Vagaro, or call, WhatsApp or iMessage us at 925.886.9331.</p>
+        <div class="btns">
+          <a class="btn btn-rose" href="https://www.vagaro.com/akishairsalon" target="_blank" rel="noopener">Book on Vagaro</a>
+          <a class="btn btn-line" href="tel:9258869331">Call Now to Book</a>
+          <a class="btn btn-line" href="https://m.yelp.com/biz/aki-s-hair-salon-san-ramon" target="_blank" rel="noopener">Yelp Reviews</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div><strong>Aki's Hair Salon</strong><br>21001 San Ramon Valley Blvd, Studio 123 · San Ramon, CA 94583</div>
+    <div>(925) 886-9331 · <a href="mailto:kawamataaki1009@gmail.com">Email us</a></div>
+    <div class="preview-note">Redesign preview for Aki's Hair Salon · Built by Ruslan Belov (<a href="https://github.com/ruslan-belov">github.com/ruslan-belov</a>)</div>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('#menu a').forEach(function(a){a.addEventListener('click',function(){document.getElementById('menu').classList.remove('open')})});
+</script>
+</body>
+</html>
