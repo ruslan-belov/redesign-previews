@@ -247,20 +247,20 @@ footer .links{display:flex;gap:8px;flex-wrap:wrap}
 </style>
 </head>
 <body>
-<div class="attrib"><div class="wrap"><span><strong>Interactive SaaS &amp; AI Automation Case Study by Ruslan Belov</strong> · RelayOps is a fictional demo product</span><span class="links"><a class="pill li" href="https://www.linkedin.com/in/ruslan-belov-376970420" target="_blank" rel="noopener noreferrer"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.5c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z"/></svg>LinkedIn</a><a class="pill" href="https://github.com/ruslan-belov" target="_blank" rel="noopener noreferrer">GitHub</a></span></div></div>
+<div class="attrib"><div class="wrap"><span><strong>Interactive SaaS &amp; AI Automation Case Study by Ruslan Belov</strong> · RelayOps is a fictional demo product · scripted examples, no live AI or integrations</span><span class="links"><a class="pill li" href="https://www.linkedin.com/in/ruslan-belov-376970420" target="_blank" rel="noopener noreferrer"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.5c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z"/></svg>LinkedIn</a><a class="pill" href="https://github.com/ruslan-belov" target="_blank" rel="noopener noreferrer">GitHub</a></span></div></div>
 
 <header class="nav"><div class="wrap">
  <a class="logo" href="#top"><svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#111827"/><path d="M8 11h9a5 5 0 0 1 0 10h-2" fill="none" stroke="#34D399" stroke-width="2.5"/><circle cx="23" cy="11" r="3" fill="#60A5FA"/><circle cx="9" cy="21" r="3" fill="#fff"/></svg>RelayOps<small>case study</small></a>
  <nav aria-label="Sections"><a href="#simulator">Workflow simulator</a><a href="#roi">ROI calculator</a><a href="#build">How it's built</a></nav>
- <a class="btn btn-primary btn-sm" href="#simulator">Run a live trace</a>
+ <a class="btn btn-primary btn-sm" href="#simulator">Run a simulated trace</a>
 </div></header>
 
 <main id="top">
 <section class="hero"><div class="wrap hero-grid">
  <div>
   <span class="badge"><i aria-hidden="true"></i>Interactive SaaS &amp; AI Automation Case Study by Ruslan Belov</span>
-  <h1>Every inbound email, <span>classified, enriched and routed</span> in seconds.</h1>
-  <p class="lede">RelayOps is a concept AI inbox and lead-routing engine. Pick a real-world inbound scenario, switch pipeline steps on or off, and watch a live execution trace classify the message, enrich the contact, draft a reply and escalate what matters.</p>
+  <h1>Every inbound email, <span>classified, enriched and routed.</span></h1>
+  <p class="lede">RelayOps is a concept AI inbox and lead-routing engine. Pick a real-world inbound scenario, switch pipeline steps on or off, and watch a simulated execution trace classify the message, enrich the contact, draft a reply and escalate what matters.</p>
   <div class="hero-cta"><a class="btn btn-primary" href="#simulator">Open the simulator</a><a class="btn btn-secondary" href="#roi">Calculate hours saved</a></div>
  </div>
  <aside class="hero-side" aria-label="Case study summary">
@@ -273,7 +273,7 @@ footer .links{display:flex;gap:8px;flex-wrap:wrap}
 </div></section>
 
 <section class="block" id="simulator"><div class="wrap">
- <div class="sec-head"><div><span class="eyebrow">01 · Workflow simulator</span><h2>Run a live trace through the routing pipeline</h2></div><p>Intent classification always runs. Toggle the other three steps to see how the trace, outputs and latency change.</p></div>
+ <div class="sec-head"><div><span class="eyebrow">01 · Workflow simulator</span><h2>Run a simulated trace through the routing pipeline</h2></div><p>This local demo uses scripted scenarios, example confidence scores and simulated timing; it does not contact AI, CRM, Slack or Telegram. Toggle the other three steps to explore the workflow.</p></div>
  <div class="sim">
   <div class="sim-controls">
    <div>
@@ -294,24 +294,24 @@ footer .links{display:flex;gap:8px;flex-wrap:wrap}
     </div>
    </div>
    <div class="run-row">
-    <button class="btn btn-primary" id="run" type="button"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5v14l11-7z"/></svg>Run live trace</button>
+    <button class="btn btn-primary" id="run" type="button"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5v14l11-7z"/></svg>Run simulated trace</button>
     <button class="btn btn-secondary" id="reset" type="button">Reset</button>
    </div>
   </div>
 
   <div class="sim-output" aria-live="polite">
-   <div class="term-bar"><span>trace · relayops/pipeline</span><span class="status" id="status"><i aria-hidden="true"></i><span id="status-text">idle</span></span></div>
+   <div class="term-bar"><span>simulated trace · relayops/pipeline</span><span class="status" id="status"><i aria-hidden="true"></i><span id="status-text">idle</span></span></div>
    <div class="inbound">
     <span class="k">from</span><span class="v" id="in-from"></span>
     <span class="k">subject</span><span class="v subj" id="in-subject"></span>
     <span class="k">message</span><span class="v" id="in-body"></span>
    </div>
-   <ol class="log" id="log"><li class="placeholder">Press “Run live trace” to execute the pipeline.</li></ol>
+   <ol class="log" id="log"><li class="placeholder">Press “Run simulated trace” to execute the pipeline.</li></ol>
    <div class="outputs">
     <div class="out"><h3><span>Extracted fields</span><b id="json-state">—</b></h3><pre id="json">Waiting for a trace…</pre></div>
     <div class="out"><h3><span>Draft reply</span><b id="draft-state">—</b></h3><div class="draft" id="draft">Waiting for a trace…</div></div>
    </div>
-   <div class="summary"><span>steps run <b id="sum-steps">0</b></span><span>total latency <b id="sum-latency">0 ms</b></span><span>routed to <b id="sum-route">—</b></span></div>
+   <div class="summary"><span>steps run <b id="sum-steps">0</b></span><span>simulated latency <b id="sum-latency">0 ms</b></span><span>routed to <b id="sum-route">—</b></span></div>
   </div>
  </div>
 </div></section>
@@ -340,8 +340,8 @@ footer .links{display:flex;gap:8px;flex-wrap:wrap}
   <div class="roi-results">
    <div class="metric"><div class="k">Manual hours / week</div><div class="v" id="m-manual">26.7<small>h</small></div><div class="d" id="m-manual-d">200 leads × 8 min</div></div>
    <div class="metric accent"><div class="k">Hours saved / week</div><div class="v" id="m-week">18.7<small>h</small></div><div class="d">70% of manual handling time</div></div>
-   <div class="metric accent"><div class="k">Hours saved / month</div><div class="v" id="m-month">80.9<small>h</small></div><div class="d">Based on 22 working days</div></div>
-   <div class="metric"><div class="k">Cost saved / month</div><div class="v" id="m-cost">$2,831</div><div class="d" id="m-cost-d">At $35 per hour</div></div>
+   <div class="metric accent"><div class="k">Hours saved / month</div><div class="v" id="m-month">82.1<small>h</small></div><div class="d">Based on 22 working days</div></div>
+   <div class="metric"><div class="k">Cost saved / month</div><div class="v" id="m-cost">$2,875</div><div class="d" id="m-cost-d">At $35 per hour</div></div>
    <div class="metric wide"><div style="width:100%"><div class="k">Weekly handling time</div>
     <div class="bars">
      <div class="bar"><span>Manual today</span><span class="track"><span class="fill" id="bar-manual" style="width:100%"></span></span><span class="val" id="bar-manual-v">26.7 h</span></div>
@@ -352,7 +352,7 @@ footer .links{display:flex;gap:8px;flex-wrap:wrap}
 </div></section>
 
 <section class="block" id="build"><div class="wrap">
- <div class="sec-head"><div><span class="eyebrow">03 · How it's built</span><h2>What this case study demonstrates</h2></div></div>
+ <div class="sec-head"><div><span class="eyebrow">03 · How it's built</span><h2>What this prototype illustrates</h2></div></div>
  <div class="notes">
   <div class="note"><span class="n">01 / Intake</span><h3>Capture every inbound message</h3><p>Website forms, shared inboxes and support addresses feed one queue, so nothing waits in a personal inbox.</p><ul><li>Webhooks</li><li>Gmail / IMAP</li><li>Forms</li></ul></div>
   <div class="note"><span class="n">02 / Decide</span><h3>Classify, enrich, draft</h3><p>An AI step labels intent and priority, CRM data adds context, and a draft reply is prepared for a human to approve.</p><ul><li>LLM classification</li><li>CRM lookup</li><li>Human approval</li></ul></div>
@@ -361,8 +361,8 @@ footer .links{display:flex;gap:8px;flex-wrap:wrap}
 </div></section>
 
 <section class="cta" id="contact"><div class="wrap">
- <div><span class="eyebrow">Work with me</span><h2>Need an AI workflow or SaaS interface like this?</h2><p>I build landing pages, SaaS front-ends, AI workflows and bots, with a working preview before you pay. Get in touch via LinkedIn or GitHub.</p></div>
- <div class="cta-actions">
+ <div><span class="eyebrow">Work with me</span><h2>Need an AI workflow or SaaS interface like this?</h2><p>I build landing pages, SaaS front-ends, AI workflows and bots. Start with a small paid task or request a fixed-scope quote; new builds use an agreed deposit or funded escrow.</p></div>
+ <div class="cta-actions"><a class="btn btn-primary" href="mailto:r.bilovol94@gmail.com?subject=AI%20workflow%20project%20inquiry">Request a fixed-scope quote</a>
   <a class="btn li" href="https://www.linkedin.com/in/ruslan-belov-376970420" target="_blank" rel="noopener noreferrer"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.5c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z"/></svg>Message on LinkedIn</a>
   <a class="btn btn-secondary" href="https://github.com/ruslan-belov" target="_blank" rel="noopener noreferrer">GitHub · ruslan-belov</a>
   <a class="btn btn-secondary" href="../">View portfolio</a>
@@ -399,9 +399,9 @@ function setStatus(cls,txt){$("status").className="status "+cls;$("status-text")
 function clearTimers(){timers.forEach(clearTimeout);timers=[]}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function addLog(t,step,msg,cls){var li=document.createElement("li");if(cls)li.className=cls;li.innerHTML='<span class="t">+'+t+' ms</span><span class="s">'+esc(step)+'</span><span class="m">'+msg+'</span>';log.appendChild(li)}
-function highlight(obj){return esc(JSON.stringify(obj,null,2)).replace(/"([^"]+)":/g,'<span class="key">"$1"</span>:').replace(/: "([^"]*)"/g,': <span class="str">"$1"</span>').replace(/: ([0-9.]+)/g,': <span class="num">$1</span>')}
+function highlight(obj){var raw=JSON.stringify(obj,null,2),rx=/"(?:\\.|[^"\\])*"|-?\b\d+(?:\.\d+)?\b/g,out="",last=0,m;while((m=rx.exec(raw))){out+=esc(raw.slice(last,m.index));var tok=m[0],cls=tok[0]==='"'?(/^\s*:/.test(raw.slice(rx.lastIndex))?"key":"str"):"num";out+='<span class="'+cls+'">'+esc(tok)+'</span>';last=rx.lastIndex}return out+esc(raw.slice(last))}
 
-function reset(keepStatus){clearTimers();runId++;log.innerHTML='<li class="placeholder">Press “Run live trace” to execute the pipeline.</li>';$("json").textContent="Waiting for a trace…";$("draft").textContent="Waiting for a trace…";$("json-state").textContent="—";$("draft-state").textContent="—";$("sum-steps").textContent="0";$("sum-latency").textContent="0 ms";$("sum-route").textContent="—";runBtn.disabled=false;if(!keepStatus)setStatus("","idle")}
+function reset(keepStatus){clearTimers();runId++;log.innerHTML='<li class="placeholder">Press “Run simulated trace” to execute the pipeline.</li>';$("json").textContent="Waiting for a trace…";$("draft").textContent="Waiting for a trace…";$("json-state").textContent="—";$("draft-state").textContent="—";$("sum-steps").textContent="0";$("sum-latency").textContent="0 ms";$("sum-route").textContent="—";runBtn.disabled=false;if(!keepStatus)setStatus("","idle")}
 
 function run(){
  reset(true);
@@ -413,16 +413,16 @@ function run(){
  var events=[], t=0, ran=1;
  t+=12; events.push([t,"webhook",esc("inbound message received · "+s.from.replace(/.*<|>.*/g,"")),""]);
  var c1=jitter(380); t+=c1;
- events.push([t,"classify",'intent=<span class="json">'+s.intent+'</span> priority=<span class="json">'+s.priority+'</span> confidence=<span class="json">'+s.confidence.toFixed(2)+'</span>',"ok"]);
+ events.push([t,"classify",'intent=<span class="json">'+s.intent+'</span> priority=<span class="json">'+s.priority+'</span> example confidence=<span class="json">'+s.confidence.toFixed(2)+'</span>',"ok"]);
  var fields={intent:s.intent,priority:s.priority,confidence:s.confidence};
- if(st.crm){ran++;var c2=jitter(210);t+=c2;events.push([t,"crm",'matched <span class="json">'+esc(s.crm.company)+'</span> · lifecycle=<span class="json">'+s.crm.lifecycle+'</span> · owner=<span class="json">'+s.crm.owner+'</span>',"ok"]);fields.crm=s.crm;}
+ if(st.crm){ran++;var c2=jitter(210);t+=c2;events.push([t,"crm",'matched <span class="json">'+esc(s.crm.company)+'</span> · lifecycle=<span class="json">'+s.crm.lifecycle+'</span> · owner=<span class="json">'+s.crm.owner+'</span>',"ok"]);}
  else{events.push([t,"crm","skipped · step disabled",'skip']);}
  if(st.draft){ran++;var c3=jitter(640);t+=c3;events.push([t,"draft",'reply drafted ('+s.draft.split(/\s+/).length+' words) · awaiting human approval',"ok"]);}
  else{events.push([t,"draft","skipped · step disabled","skip"]);}
  var route;
  if(st.alert){ran++;var c4=jitter(120);t+=c4;
-  if(s.priority==="low"){route="Archive · weekly digest";events.push([t,"escalate","priority low · no alert sent, added to weekly digest","ok"]);}
-  else{route=s.route;events.push([t,"escalate",'alert posted to <span class="json">'+esc(s.route)+'</span>',s.priority==="critical"?"warn":"ok"]);}
+  if(s.priority==="low"){route="Archive · weekly digest";events.push([t,"escalate","priority low · would be filed in weekly digest","ok"]);}
+  else{route=s.route;events.push([t,"escalate",'simulated alert to <span class="json">'+esc(s.route)+'</span>',s.priority==="critical"?"warn":"ok"]);}
  } else {events.push([t,"escalate","skipped · step disabled","skip"]);route="Manual review queue";}
  t+=18; events.push([t,"done","pipeline complete · "+ran+" step"+(ran>1?"s":"")+" executed","ok"]);
 
@@ -431,6 +431,7 @@ function run(){
   timers.push(setTimeout(function(){
    if(id!==runId)return;
    addLog(e[0],e[1],e[2],e[3]);
+   if(e[1]==="crm"&&st.crm){fields.crm=s.crm;}
    if(e[1]==="classify"||e[1]==="crm"){$("json").innerHTML=highlight(fields);$("json-state").textContent="partial";}
    if(e[1]==="draft"){if(st.draft){$("draft").textContent=s.draft;$("draft-state").textContent="ready for review";}else{$("draft").textContent="Draft step disabled. Reply left for manual writing.";$("draft-state").textContent="skipped";}}
    if(i===events.length-1){
@@ -438,7 +439,7 @@ function run(){
     $("json").innerHTML=highlight(fields);$("json-state").textContent="complete";
     if(!st.draft){$("draft").textContent="Draft step disabled. Reply left for manual writing.";$("draft-state").textContent="skipped";}
     $("sum-steps").textContent=String(ran);$("sum-latency").textContent=t+" ms";$("sum-route").textContent=route;
-    setStatus("done","completed in "+t+" ms");runBtn.disabled=false;
+    setStatus("done","simulated completion · "+t+" ms");runBtn.disabled=false;
    }
   }, gap*(i+1)));
  });
