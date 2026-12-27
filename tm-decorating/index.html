@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TM Decorating Ltd — Painters &amp; Decorators in Harpenden &amp; St Albans</title>
+<meta name="description" content="TM Decorating Ltd: Dulux Trade Select approved and TrustMark registered painters and decorators based in St Albans, covering Harpenden, Hertfordshire, Middlesex, London and Essex.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f7f5f0;--ink:#1b2330;--muted:#56606e;--line:#d6d2c8;--accent:#2d4a3e;--clay:#b5654a;--serif:'Italiana',Georgia,serif;--sans:'Manrope',system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1320px,100% - 56px);margin-inline:auto}
+svg.i{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.preview-bar{background:var(--ink);color:#c5cbd4;font-size:12.5px}
+.preview-bar .wrap{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;padding:8px 0;text-align:center}
+.preview-bar strong{color:#fff;font-weight:600}
+.preview-bar a{color:#e8b9a6}
+
+.nav{border-bottom:1px solid var(--line)}
+.nav .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px;padding:22px 0}
+.brand{font-family:var(--serif);font-size:30px;text-decoration:none;letter-spacing:.01em;line-height:1}
+.brand small{display:block;font-family:var(--sans);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+.nav ul{display:flex;gap:30px;list-style:none;margin:0;padding:0;font-size:14.5px;font-weight:500}
+.nav ul a{text-decoration:none;color:var(--muted)}
+.nav ul a:hover{color:var(--ink)}
+.nav-right{display:flex;justify-content:flex-end;gap:22px;align-items:center;font-size:15px;font-weight:600}
+.nav-right a{text-decoration:none}
+.nav-right .tel{border-bottom:1px solid var(--ink);padding-bottom:2px}
+
+/* Editorial split hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);border-bottom:1px solid var(--line);min-height:680px}
+.hero-copy{padding:clamp(48px,6vw,96px) clamp(28px,4.5vw,72px) clamp(40px,5vw,72px) max(28px,calc((100vw - 1320px)/2 + 28px));display:flex;flex-direction:column;justify-content:center;border-right:1px solid var(--line)}
+.eyebrow{font-size:12.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--accent);font-weight:600;margin:0 0 30px;display:flex;align-items:center;gap:14px}
+.eyebrow::before{content:"";width:36px;height:1px;background:var(--accent)}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(56px,7.4vw,112px);line-height:.94;letter-spacing:-.01em;margin:0 0 30px}
+h1 em{font-style:normal;color:var(--clay)}
+.lead{font-size:clamp(17px,1.3vw,19.5px);color:var(--muted);max-width:520px;margin:0 0 36px}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 26px;font-weight:600;text-decoration:none;font-size:15.5px;border:1px solid var(--ink);cursor:pointer;font-family:inherit;line-height:1.2}
+.btn-ink{background:var(--ink);color:#fff}
+.btn-ink:hover{background:var(--accent);border-color:var(--accent)}
+.btn-text{border:0;padding-left:6px;padding-right:6px;border-bottom:1px solid var(--ink)}
+.hero-meta{display:flex;gap:36px;flex-wrap:wrap;margin-top:56px;padding-top:22px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+.hero-meta b{display:block;color:var(--ink);font-weight:600;font-size:15px}
+
+.hero-visual{position:relative;display:grid;grid-template-rows:1fr auto;background:#ece8df}
+.hero-visual .main{position:relative;overflow:hidden;min-height:420px}
+.hero-visual .main img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-visual .strip{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+.hero-visual .strip figure{margin:0;border-right:1px solid var(--line);position:relative}
+.hero-visual .strip figure:last-child{border-right:0}
+.hero-visual .strip img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-visual .strip figcaption{position:absolute;left:10px;bottom:8px;background:var(--paper);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;padding:3px 8px;font-weight:600}
+.hero-visual .tag{position:absolute;top:22px;left:22px;background:var(--paper);padding:8px 14px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:600}
+
+/* Service index with filter */
+.services{padding:clamp(60px,7vw,110px) 0;border-bottom:1px solid var(--line)}
+.sec-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;align-items:end;margin-bottom:36px}
+.kicker{font-size:12.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--accent);font-weight:600;margin:0 0 16px}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(42px,5.2vw,76px);line-height:1;margin:0}
+.sec-top p{margin:0;color:var(--muted);max-width:500px}
+.filters{display:flex;gap:0;border-top:1px solid var(--ink);border-bottom:1px solid var(--line);flex-wrap:wrap}
+.filters button{background:none;border:0;border-bottom:3px solid transparent;padding:16px 22px 13px;font:inherit;font-size:15px;font-weight:600;color:var(--muted);cursor:pointer;margin-bottom:-1px}
+.filters button[aria-pressed="true"]{color:var(--ink);border-bottom-color:var(--clay)}
+.filters button:hover{color:var(--ink)}
+.filters .count{font-weight:500;color:var(--muted);font-size:13px;margin-left:4px}
+.index{list-style:none;margin:0;padding:0}
+.row{display:grid;grid-template-columns:80px minmax(0,1.1fr) minmax(0,1.4fr) 220px;gap:24px;align-items:center;padding:26px 0;border-bottom:1px solid var(--line)}
+.row .n{font-family:var(--serif);font-size:34px;color:var(--clay);line-height:1}
+.row h3{font-family:var(--serif);font-weight:400;font-size:clamp(26px,2.4vw,36px);margin:0;line-height:1.1}
+.row p{margin:0;color:var(--muted);font-size:15.5px}
+.row img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;filter:saturate(.92);align-self:center}
+.row[hidden]{display:none}
+.row .ph{width:100%;aspect-ratio:16/9;border:1px solid var(--line);display:flex;align-items:flex-end;padding:12px;font-family:var(--serif);font-size:22px;color:var(--accent);background:repeating-linear-gradient(135deg,#efebe2 0 10px,#e9e4d9 10px 20px)}
+
+/* Feature band */
+.feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-bottom:1px solid var(--line)}
+.feature figure{margin:0;position:relative;min-height:460px}
+.feature figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.feature .copy{padding:clamp(48px,6vw,96px) max(28px,calc((100vw - 1320px)/2 + 28px)) clamp(48px,6vw,96px) clamp(28px,4.5vw,72px);display:flex;flex-direction:column;justify-content:center}
+.feature h2{margin-bottom:24px}
+.feature p{color:var(--muted);margin:0 0 16px;max-width:520px}
+.creds{list-style:none;margin:18px 0 0;padding:0;border-top:1px solid var(--line)}
+.creds li{display:flex;justify-content:between;gap:16px;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.creds li span:first-child{font-weight:600}
+.creds li span:last-child{color:var(--muted);text-align:right}
+
+/* Gallery */
+.gallery{padding:clamp(60px,7vw,110px) 0;border-bottom:1px solid var(--line)}
+.gal-grid{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:120px;gap:16px;margin-top:40px}
+.gal-grid figure{margin:0;position:relative;overflow:hidden}
+.gal-grid img{width:100%;height:100%;object-fit:cover}
+.gal-grid figcaption{position:absolute;left:12px;bottom:12px;background:var(--paper);padding:4px 10px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:600}
+.g1{grid-column:span 5;grid-row:span 4}
+.g2{grid-column:span 4;grid-row:span 2}
+.g3{grid-column:span 3;grid-row:span 2}
+.g4{grid-column:span 3;grid-row:span 2}
+.g5{grid-column:span 4;grid-row:span 2}
+
+/* Contact */
+.contact{background:var(--accent);color:#f3efe6}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(30px,5vw,80px);padding-top:clamp(60px,7vw,100px);padding-bottom:clamp(60px,7vw,100px)}
+.contact .kicker{color:#d9c7a8}
+.contact h2{margin-bottom:22px}
+.contact p{color:#d5ddd7;max-width:520px;margin:0 0 30px}
+.contact .btn-ink{background:#f3efe6;color:var(--ink);border-color:#f3efe6}
+.contact .btn-text{border-bottom-color:#f3efe6;color:#f3efe6}
+.contact dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:14px 24px;align-content:start;border-top:1px solid rgba(243,239,230,.3);padding-top:22px}
+.contact dt{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#d9c7a8;padding-top:5px}
+.contact dd{margin:0;font-size:19px}
+.contact dd a{text-decoration:none;border-bottom:1px solid rgba(243,239,230,.5)}
+
+footer{padding:26px 0;font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+@media (max-width:1000px){
+  .hero{grid-template-columns:1fr;min-height:0}
+  .hero-copy{border-right:0;padding-left:28px;padding-right:28px}
+  .hero-visual .main{min-height:0;aspect-ratio:16/10}
+  .sec-top,.feature,.contact .wrap{grid-template-columns:1fr}
+  .feature figure{min-height:0;aspect-ratio:16/10}
+  .feature .copy{padding-left:28px;padding-right:28px}
+  .row{grid-template-columns:56px minmax(0,1fr) 180px}
+  .row p{grid-column:2 / 3}
+  .row img,.row .ph{grid-column:3;grid-row:1 / span 2}
+  .nav ul{display:none}
+  .nav .wrap{grid-template-columns:1fr auto}
+  .gal-grid{grid-auto-rows:100px}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap{width:min(1320px,100% - 32px)}
+  .hero-copy,.feature .copy{padding-left:16px;padding-right:16px}
+  .nav-right .mail{display:none}
+  .row{grid-template-columns:44px minmax(0,1fr);gap:8px 14px}
+  .row img,.row .ph{display:none}
+  .row p{grid-column:2}
+  .filters button{padding:14px 12px 11px;font-size:14px}
+  .gal-grid{grid-template-columns:1fr 1fr;grid-auto-rows:auto}
+  .gal-grid figure{grid-column:span 1 !important;grid-row:auto !important}
+  .gal-grid img{aspect-ratio:4/3;height:auto}
+  .g1{grid-column:span 2 !important}
+  .hero-visual .strip figcaption{font-size:10px;left:6px;padding:2px 5px}
+  .cta-row .btn-ink{width:100%}
+}
+</style>
+</head>
+<body>
+<div class="preview-bar"><div class="wrap"><span>Live redesign concept for <strong>TM Decorating Ltd</strong> · by <a href="https://ruslan-belov.github.io/redesign-previews/">Ruslan Belov</a></span></div></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">TM Decorating<small>Painters &amp; decorators · Est. in Hertfordshire</small></a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <a class="mail" href="mailto:info@tm-decorating.co.uk">info@tm-decorating.co.uk</a>
+      <a class="tel" href="tel:01727767660">01727 767660</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow">Harpenden · St Albans · Hertfordshire</p>
+    <h1>Painting &amp; decorating, finished with <em>care</em>.</h1>
+    <p class="lead">TM Decorating Ltd is a Dulux Trade Select approved and TrustMark registered painting and decorating company, working on homes and business premises across Hertfordshire, Middlesex, London and Essex.</p>
+    <div class="cta-row">
+      <a class="btn btn-ink" href="tel:07917522531">Call Tobi · 07917 522531</a>
+      <a class="btn btn-text" href="#services">Browse services</a>
+    </div>
+    <div class="hero-meta">
+      <div><b>Dulux Trade Select</b>approved decorators</div>
+      <div><b>TrustMark</b>government endorsed scheme</div>
+      <div><b>Fully insured</b>full liability insurance</div>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="main">
+      <img src="img/exterior-black.jpg" alt="House exterior with dark painted cladding" width="750" height="550">
+      <span class="tag">Exterior painting</span>
+    </div>
+    <div class="strip">
+      <figure><img src="img/hallway.jpg" alt="Decorated hallway with staircase" width="700" height="550"><figcaption>Interiors</figcaption></figure>
+      <figure><img src="img/staircase.jpg" alt="Stained timber staircase" width="700" height="550"><figcaption>Woodcare</figcaption></figure>
+      <figure><img src="img/newbuild-lounge.jpg" alt="Lounge in a new build" width="751" height="550"><figcaption>New builds</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-top">
+      <div><p class="kicker">Services index</p><h2>Every job is unique.</h2></div>
+      <p>From traditional wallpaper hanging to protective coatings for commercial premises. Filter the list by the kind of work you have in mind.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Filter services">
+      <button type="button" data-f="all" aria-pressed="true">All services <span class="count">10</span></button>
+      <button type="button" data-f="interior" aria-pressed="false">Interior <span class="count">4</span></button>
+      <button type="button" data-f="exterior" aria-pressed="false">Exterior <span class="count">3</span></button>
+      <button type="button" data-f="commercial" aria-pressed="false">Commercial &amp; specialist <span class="count">5</span></button>
+    </div>
+    <ol class="index">
+      <li class="row" data-cat="interior"><span class="n">01</span><h3>Internal painting &amp; decorating</h3><p>Interior redecoration for homes, with attention to preparation and a clean, lasting finish.</p><img src="img/living-room.jpg" alt="Decorated living room" width="700" height="550" loading="lazy"></li>
+      <li class="row" data-cat="exterior"><span class="n">02</span><h3>External painting &amp; decorating</h3><p>Exterior walls, render and outside decoration for homes across Hertfordshire.</p><img src="img/exterior-white.jpg" alt="White painted house exterior" width="750" height="550" loading="lazy"></li>
+      <li class="row" data-cat="interior"><span class="n">03</span><h3>Wallpaper specialist hanging</h3><p>Specialist wallpaper hanging as part of the residential decorating service.</p><div class="ph">Wallpaper</div></li>
+      <li class="row" data-cat="interior commercial"><span class="n">04</span><h3>New builds</h3><p>Finishing touches to new builds and timely completion of major refurbishments and renovations.</p><img src="img/newbuild-dining.jpg" alt="New build dining room" width="750" height="550" loading="lazy"></li>
+      <li class="row" data-cat="interior exterior"><span class="n">05</span><h3>Insurance work</h3><p>Decorating carried out as insurance work for domestic and commercial customers.</p><div class="ph">Insurance work</div></li>
+      <li class="row" data-cat="interior exterior"><span class="n">06</span><h3>Expert woodcare</h3><p>Woodwork finishes inside and out, from staircases and doors to exterior timber.</p><img src="img/stair-detail.jpg" alt="Timber staircase detail" width="700" height="550" loading="lazy"></li>
+      <li class="row" data-cat="commercial exterior"><span class="n">07</span><h3>Spray painting</h3><p>Spray painting for a smooth, even finish on suitable surfaces.</p><div class="ph">Spray painting</div></li>
+      <li class="row" data-cat="commercial"><span class="n">08</span><h3>Hygienic paints</h3><p>Hygienic paint finishes for commercial settings such as hospitals and kitchens.</p><div class="ph">Hygienic paints</div></li>
+      <li class="row" data-cat="commercial interior"><span class="n">09</span><h3>Woodwork &amp; metalwork finishes</h3><p>Intricate woodwork and metalwork finishes for residential and commercial projects.</p><div class="ph">Wood &amp; metal</div></li>
+      <li class="row" data-cat="commercial"><span class="n">10</span><h3>Protective coatings</h3><p>Water, fire and damp proof coatings for commercial offices and retail premises.</p><div class="ph">Coatings</div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="feature" id="about">
+  <figure><img src="img/exterior-sign.jpg" alt="TM Decorating sign outside a decorated property" width="750" height="550" loading="lazy"></figure>
+  <div class="copy">
+    <p class="kicker">About TM Decorating</p>
+    <h2>Local decorators, trusted by recommendation.</h2>
+    <p>TM Decorating Ltd was established over ten years ago and has become a go-to painter and decorator in Hertfordshire, including St Albans, Borehamwood and Radlett, thanks to recommendations and referrals.</p>
+    <p>The team works around your schedule to cause minimum disruption, and as Dulux approved colour experts can give colour advice if you need a little assistance.</p>
+    <ul class="creds">
+      <li><span>Dulux Trade Select</span><span>Approved decorators</span></li>
+      <li><span>TrustMark</span><span>Government endorsed scheme</span></li>
+      <li><span>Insurance</span><span>Full liability insurance</span></li>
+      <li><span>Clients</span><span>Residential &amp; commercial</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="gallery" id="gallery">
+  <div class="wrap">
+    <div class="sec-top">
+      <div><p class="kicker">Gallery</p><h2>Recent work.</h2></div>
+      <p>A selection of interior, exterior and new build projects from the TM Decorating gallery.</p>
+    </div>
+    <div class="gal-grid">
+      <figure class="g1"><img src="img/staircase.jpg" alt="Staircase decoration" width="700" height="550" loading="lazy"><figcaption>Staircase</figcaption></figure>
+      <figure class="g2"><img src="img/newbuild-lounge.jpg" alt="New build lounge" width="751" height="550" loading="lazy"><figcaption>Shenley / Radlett new build</figcaption></figure>
+      <figure class="g3"><img src="img/exterior-black.jpg" alt="Exterior cladding" width="750" height="550" loading="lazy"><figcaption>Exterior</figcaption></figure>
+      <figure class="g4"><img src="img/hallway.jpg" alt="Hallway" width="700" height="550" loading="lazy"><figcaption>Hallway</figcaption></figure>
+      <figure class="g5"><img src="img/living-room.jpg" alt="Living room" width="700" height="550" loading="lazy"><figcaption>Living room</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <p class="kicker">Contact</p>
+      <h2>Talk to Tobi about your project.</h2>
+      <p>Based in St Albans, covering Harpenden and the surrounding areas in Hertfordshire, Middlesex, London and Essex.</p>
+      <div class="cta-row">
+        <a class="btn btn-ink" href="tel:07917522531">Mobile 07917 522531</a>
+        <a class="btn btn-text" href="mailto:info@tm-decorating.co.uk">Email TM Decorating</a>
+      </div>
+    </div>
+    <dl>
+      <dt>Tel</dt><dd><a href="tel:01727767660">01727 767660</a></dd>
+      <dt>Mobile</dt><dd><a href="tel:07917522531">07917 522531</a></dd>
+      <dt>Email</dt><dd><a href="mailto:info@tm-decorating.co.uk">info@tm-decorating.co.uk</a></dd>
+      <dt>Based</dt><dd>St Albans, Hertfordshire</dd>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>TM Decorating Ltd · Painters &amp; decorators · Harpenden &amp; St Albans</span><span>Redesign concept by <a href="https://ruslan-belov.github.io/redesign-previews/">Ruslan Belov</a></span></div></footer>
+
+<script>
+(function(){
+  var btns=[].slice.call(document.querySelectorAll('.filters button'));
+  var rows=[].slice.call(document.querySelectorAll('.row'));
+  btns.forEach(function(b){
+    b.addEventListener('click',function(){
+      var f=b.getAttribute('data-f');
+      btns.forEach(function(x){x.setAttribute('aria-pressed', x===b?'true':'false')});
+      rows.forEach(function(r){
+        var cats=r.getAttribute('data-cat').split(' ');
+        r.hidden = !(f==='all' || cats.indexOf(f)>-1);
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>

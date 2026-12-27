@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wardah Electrics Ltd — Electrical Repairs, Motor Rewinds &amp; Contracting in Dundee</title>
+<meta name="description" content="Wardah Electrics Ltd, Dundee: electric motor rewinding and repair, workshop repairs, control panels, PAT testing and electrical contracting for Dundee, Perth and Kinross. Established 1973.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbfbf9;--ink:#0d0d0d;--muted:#4a4a48;--line:#0d0d0d;--hair:#d4d4cf;--accent:#1f3fd1;--soft:#f0f0ec;--display:'Space Grotesk',system-ui,sans-serif;--sans:'IBM Plex Sans',system-ui,sans-serif;--mono:'IBM Plex Mono',ui-monospace,monospace}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1360px,100% - 48px);margin-inline:auto}
+svg.i{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.mono{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.preview-bar{background:var(--ink);color:#bdbdb8;font-size:12.5px}
+.preview-bar .wrap{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;padding:8px 0;text-align:center}
+.preview-bar strong{color:#fff;font-weight:600}
+.preview-bar a{color:#9fb0ff}
+
+/* top meta strip */
+.meta{border-bottom:1px solid var(--line)}
+.meta .wrap{display:grid;grid-template-columns:repeat(4,1fr);padding:0}
+.meta div{padding:10px 16px;border-left:1px solid var(--hair);color:var(--muted)}
+.meta div:first-child{border-left:0;padding-left:0}
+.meta b{color:var(--ink);font-weight:500}
+
+.nav{border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:var(--display);font-weight:700;font-size:22px;letter-spacing:-.02em}
+.brand .sq{width:26px;height:26px;background:var(--accent);display:inline-block}
+.nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-size:15px;font-weight:500}
+.nav ul a{text-decoration:none}
+.nav ul a:hover{color:var(--accent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 22px;font-weight:600;text-decoration:none;border:1px solid var(--ink);font-size:15.5px;cursor:pointer;font-family:inherit;line-height:1.2;background:transparent;color:var(--ink)}
+.btn-blue{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn-blue:hover{background:#1730a8}
+.btn:hover{border-color:var(--accent)}
+.btn-blue:hover{border-color:#1730a8}
+
+/* Hero: swiss grid */
+.hero{border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:repeat(12,1fr)}
+.hero-copy{grid-column:span 8;padding:clamp(44px,6vw,88px) clamp(24px,3vw,48px) clamp(40px,5vw,72px) 0;border-right:1px solid var(--line)}
+.hero-copy .mono{color:var(--accent);display:block;margin-bottom:26px}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(44px,6.4vw,92px);line-height:.98;letter-spacing:-.04em;margin:0 0 28px}
+h1 span{color:var(--accent)}
+.lead{font-size:clamp(17px,1.3vw,20px);color:var(--muted);max-width:620px;margin:0 0 34px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap}
+.hero-side{grid-column:span 4;display:flex;flex-direction:column}
+.hero-side figure{margin:0;border-bottom:1px solid var(--line);flex:1;min-height:260px;position:relative}
+.hero-side figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05)}
+.side-stats{display:grid;grid-template-columns:1fr 1fr}
+.side-stats div{padding:20px 0 20px 22px;border-left:1px solid var(--hair)}
+.side-stats div:first-child{border-left:0}
+.side-stats b{display:block;font-family:var(--display);font-size:34px;letter-spacing:-.03em;line-height:1}
+.side-stats span{display:block;color:var(--muted);font-size:13.5px;margin-top:6px}
+
+/* Directory */
+.dir{border-bottom:1px solid var(--line)}
+.dir-head{display:grid;grid-template-columns:repeat(12,1fr);border-bottom:1px solid var(--line)}
+.dir-head .l{grid-column:span 5;padding:clamp(36px,4vw,60px) 32px clamp(28px,3vw,44px) 0}
+.dir-head .r{grid-column:span 7;padding:clamp(36px,4vw,60px) 0 clamp(28px,3vw,44px) 32px;border-left:1px solid var(--line);display:flex;flex-direction:column;justify-content:flex-end;gap:18px}
+.kicker{color:var(--accent);display:block;margin-bottom:14px}
+h2{font-family:var(--display);font-weight:700;font-size:clamp(32px,4vw,56px);line-height:1;letter-spacing:-.035em;margin:0}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tabs button{font:inherit;font-family:var(--mono);font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--ink);background:transparent;padding:9px 14px;cursor:pointer;color:var(--ink)}
+.tabs button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.tabs button:hover{border-color:var(--accent)}
+.search{display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--ink);max-width:420px;padding:6px 0}
+.search input{border:0;background:transparent;font:inherit;font-size:16px;width:100%;outline:none;color:var(--ink)}
+.search input::placeholder{color:#7a7a76}
+
+.table-head,.item summary{display:grid;grid-template-columns:70px minmax(0,1.2fr) minmax(0,1fr) 40px;gap:20px;align-items:center}
+.table-head{padding:12px 0;border-bottom:1px solid var(--line);color:var(--muted)}
+.item{border-bottom:1px solid var(--hair)}
+.item summary{list-style:none;cursor:pointer;padding:20px 0}
+.item summary::-webkit-details-marker{display:none}
+.item summary:hover .nm{color:var(--accent)}
+.item .no{font-family:var(--mono);font-size:13px;color:var(--muted)}
+.item .nm{font-family:var(--display);font-weight:600;font-size:clamp(19px,1.8vw,25px);letter-spacing:-.02em}
+.item .cat{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.item .plus{justify-self:end;width:28px;height:28px;border:1px solid var(--ink);display:grid;place-items:center;font-size:18px;line-height:1;transition:transform .15s}
+.item[open] .plus{transform:rotate(45deg);background:var(--accent);border-color:var(--accent);color:#fff}
+.item .detail{display:grid;grid-template-columns:70px minmax(0,1.2fr) minmax(0,1fr);gap:20px;padding:0 0 26px}
+.item .detail .body{grid-column:2 / 3;color:var(--muted)}
+.item .detail .body p{margin:0 0 10px}
+.item .detail ul{margin:0;padding-left:18px}
+.item .detail .side{grid-column:3 / 5;border-left:1px solid var(--hair);padding-left:20px;font-size:15px}
+.item .detail .side a{color:var(--accent);font-weight:600}
+.item[hidden]{display:none}
+.empty{padding:26px 0;color:var(--muted);display:none}
+.empty.show{display:block}
+
+/* Workshop band */
+.band{border-bottom:1px solid var(--line);background:var(--soft)}
+.band .wrap{display:grid;grid-template-columns:repeat(12,1fr)}
+.band figure{grid-column:span 5;margin:0;border-right:1px solid var(--line);position:relative;min-height:380px}
+.band figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.band .txt{grid-column:span 7;padding:clamp(36px,4vw,64px) 0 clamp(36px,4vw,64px) clamp(24px,3vw,48px)}
+.band h2{margin-bottom:22px}
+.stock{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);margin-top:10px}
+.stock div{padding:16px 16px 16px 0;border-bottom:1px solid var(--hair)}
+.stock div:nth-child(even){padding-left:16px;border-left:1px solid var(--hair)}
+.stock b{display:block;font-weight:600}
+.stock span{color:var(--muted);font-size:14.5px}
+
+/* Contact */
+.contact .wrap{display:grid;grid-template-columns:repeat(12,1fr)}
+.c-left{grid-column:span 7;padding:clamp(44px,5vw,80px) clamp(24px,3vw,48px) clamp(44px,5vw,80px) 0;border-right:1px solid var(--line)}
+.c-left h2{font-size:clamp(36px,4.6vw,68px);margin-bottom:24px}
+.c-right{grid-column:span 5;padding:clamp(44px,5vw,80px) 0 clamp(44px,5vw,80px) clamp(24px,3vw,48px)}
+.c-right dl{margin:0;display:grid;grid-template-columns:120px 1fr;border-top:1px solid var(--line)}
+.c-right dt{padding:14px 0;border-bottom:1px solid var(--hair);color:var(--muted);font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding-top:18px}
+.c-right dd{margin:0;padding:14px 0;border-bottom:1px solid var(--hair);font-weight:500}
+.c-right dd a{text-decoration:none;color:var(--accent)}
+
+footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer a{color:var(--accent)}
+
+@media (max-width:980px){
+  .hero-copy,.hero-side{grid-column:span 12}
+  .hero-copy{border-right:0;border-bottom:1px solid var(--line);padding-right:0}
+  .hero-side figure{min-height:0;aspect-ratio:16/9}
+  .hero-side figure img{position:absolute}
+  .dir-head .l,.dir-head .r{grid-column:span 12}
+  .dir-head .r{border-left:0;padding-left:0;padding-top:0}
+  .band figure,.band .txt{grid-column:span 12}
+  .band figure{border-right:0;border-bottom:1px solid var(--line);min-height:0;aspect-ratio:16/9}
+  .band .txt{padding-left:0}
+  .c-left,.c-right{grid-column:span 12}
+  .c-left{border-right:0;border-bottom:1px solid var(--line);padding-right:0}
+  .c-right{padding-left:0}
+  .nav ul{display:none}
+  .meta .wrap{grid-template-columns:1fr 1fr}
+  .meta div:nth-child(3){border-left:0;padding-left:0}
+}
+@media (max-width:640px){
+  .wrap{width:min(1360px,100% - 32px)}
+  .table-head{display:none}
+  .item summary{grid-template-columns:40px minmax(0,1fr) 32px;gap:12px}
+  .item .cat{grid-column:2;grid-row:2;margin-top:-4px}
+  .item .plus{grid-column:3;grid-row:1 / span 2}
+  .item .detail{grid-template-columns:1fr;gap:12px}
+  .item .detail .body,.item .detail .side{grid-column:1}
+  .item .detail .side{border-left:0;padding-left:0}
+  .meta .wrap{grid-template-columns:1fr}
+  .meta div{border-left:0;padding-left:0;border-top:1px solid var(--hair)}
+  .meta div:first-child{border-top:0}
+  .cta-row .btn{width:100%}
+  .stock{grid-template-columns:1fr}
+  .stock div:nth-child(even){padding-left:0;border-left:0}
+  .c-right dl{grid-template-columns:90px 1fr}
+}
+</style>
+</head>
+<body>
+<div class="preview-bar"><div class="wrap"><span>Live redesign concept for <strong>Wardah Electrics Ltd</strong> · by <a href="https://ruslan-belov.github.io/redesign-previews/">Ruslan Belov</a></span></div></div>
+
+<div class="meta mono">
+  <div class="wrap" style="display:contents"></div>
+  <div class="wrap" style="width:min(1360px,100% - 48px)">
+    <div>Est. <b>1973</b></div>
+    <div>Dundee · <b>Perth &amp; Kinross</b></div>
+    <div>Mon–Fri <b>8am–4pm</b></div>
+    <div><b>Safe Contractor</b> approved</div>
+  </div>
+</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="sq"></span>Wardah Electrics Ltd</a>
+    <ul>
+      <li><a href="#directory">Service directory</a></li>
+      <li><a href="#workshop">Workshop</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn btn-blue" href="tel:01382815844"><svg class="i" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>01382 815 844</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <span class="mono">Electrical repairs · Motor rewinds · Contracting · Dundee</span>
+      <h1>Motors rewound. Faults found. <span>Power restored.</span></h1>
+      <p class="lead">Wardah Electrics Ltd is a family-run electrical business in Dundee with a full electrical workshop, including electric motor rewinding and repair for commerce and industry, plus installation, contracting and PAT testing.</p>
+      <div class="cta-row">
+        <a class="btn btn-blue" href="tel:01382815844">Call 01382 815 844</a>
+        <a class="btn" href="#directory">Find a service</a>
+      </div>
+    </div>
+    <div class="hero-side">
+      <figure><img src="img/motor-rewind.jpg" alt="Electric motor stator being rewound" width="1200" height="900"></figure>
+      <div class="side-stats">
+        <div><b>1973</b><span>established in Dundee</span></div>
+        <div><b>0.12–15kW</b><span>motors held in stock</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="dir" id="directory">
+  <div class="wrap">
+    <div class="dir-head">
+      <div class="l"><span class="mono kicker">Service directory</span><h2>What do you need help with?</h2></div>
+      <div class="r">
+        <div class="tabs" role="group" aria-label="Filter services by category">
+          <button type="button" data-f="all" aria-pressed="true">All</button>
+          <button type="button" data-f="workshop" aria-pressed="false">Workshop &amp; repairs</button>
+          <button type="button" data-f="sales" aria-pressed="false">Motor &amp; control sales</button>
+          <button type="button" data-f="contracting" aria-pressed="false">Contracting &amp; testing</button>
+        </div>
+        <label class="search"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Search e.g. pump, welder, PAT, panel" aria-label="Search services"></label>
+      </div>
+    </div>
+    <div class="table-head mono"><span>No.</span><span>Service</span><span>Category</span><span></span></div>
+
+    <details class="item" data-cat="workshop" data-k="motor rewind rewinding ac dc transformer alternator pump fan power tools welding sets">
+      <summary><span class="no">01</span><span class="nm">Electric motor rewinding &amp; repair</span><span class="cat">Workshop &amp; repairs</span><span class="plus">+</span></summary>
+      <div class="detail"><div class="body"><p>Rewinding and repairing of AC and DC electric motors, transformers, alternators, pumps, fans, power tools and welding sets.</p><p>If a repair is found to be uneconomical, new equivalents can normally be sourced on a short delivery basis.</p></div><div class="side">Workshop service for commerce and industry.<br><a href="tel:01382815844">Call 01382 815 844 →</a></div></div>
+    </details>
+    <details class="item" data-cat="workshop" data-k="breakdown onsite plant machinery drives variable speed inverter">
+      <summary><span class="no">02</span><span class="nm">Breakdowns &amp; drive repair</span><span class="cat">Workshop &amp; repairs</span><span class="plus">+</span></summary>
+      <div class="detail"><div class="body"><ul><li>Onsite breakdown service for customers' plant and machinery</li><li>Repair or replacement of AC and DC variable speed drives</li><li>Repair and testing of portable power tools</li></ul></div><div class="side">Workshop team.<br><a href="mailto:info@wardahelectrics.com">Email the workshop →</a></div></div>
+    </details>
+    <details class="item" data-cat="workshop" data-k="welder welding mig tig stick generator generating sets pumps fans">
+      <summary><span class="no">03</span><span class="nm">Welders, generators, pumps &amp; fans</span><span class="cat">Workshop &amp; repairs</span><span class="plus">+</span></summary>
+      <div class="detail"><div class="body"><ul><li>Repair of welding sets including MIG, TIG and AC or DC stick welders</li><li>Repair of most types of generating sets, from small portable site generators to large standby generators</li><li>Repair of pumps, fans, hand tools and transformers</li></ul></div><div class="side"><a href="tel:01382815844">Call 01382 815 844 →</a></div></div>
+    </details>
+    <details class="item" data-cat="sales" data-k="motor sales tec brook weg sew eurodrive leroy somer motovario teco balder leeson bull siemens abb stock">
+      <summary><span class="no">04</span><span class="nm">Electric motor sales</span><span class="cat">Motor &amp; control sales</span><span class="plus">+</span></summary>
+      <div class="detail"><div class="body"><p>Sales agents for TEC Motors, with preferential discounts for Brook, WEG, SEW Eurodrive, Leroy Somer, Motovario, Teco, Balder, Leeson, Bull, Siemens and ABB.</p><p>Stock ranging from 0.12kW to 15kW motors.</p></div><div class="side"><a href="mailto:info@wardahelectrics.com">Ask about stock →</a></div></div>
+    </details>
+    <details class="item" data-cat="sales" data-k="allen bradley dol starters carbon brushes slip rings brush gear variable speed drives dc motor drives control components">
+      <summary><span class="no">05</span><span class="nm">Control gear &amp; spares</span><span class="cat">Motor &amp; control sales</span><span class="plus">+</span></summary>
+      <div class="detail"><div class="body"><ul><li>Allen Bradley D.O.L. starters and control gear</li><li>Carbon brushes, slip rings and brush gear</li><li>AC variable speed inverter drives and DC motor drives</li></ul></div><div class="side"><a href="tel:01382815844">Call 01382 815 844 →</a></div></div>
+    </details>
+    <details class="item" data-cat="workshop sales" data-k="control panel design systems special purpose machines troubleshooting redesign">
+      <summary><span class="no">06</span><span class="nm">Control panels &amp; troubleshooting</span><span class="cat">Workshop · Sales</span><span class="plus">+</span></summary>
+      <div class="detail"><div class="body"><ul><li>Design of control systems for special purpose machines or processes</li><li>Design and manufacture of control panels</li><li>Troubleshooting on existing control systems, including re-design if required</li></ul></div><div class="side"><a href="mailto:info@wardahelectrics.com">Discuss a control project →</a></div></div>
+    </details>
+    <details class="item" data-cat="contracting" data-k="installation lighting power factory office farm domestic plant machinery disconnection">
+      <summary><span class="no">07</span><span class="nm">Electrical installation &amp; contracting</span><span class="cat">Contracting &amp; testing</span><span class="plus">+</span></summary>
+      <div class="detail"><div class="body"><ul><li>Installation of lighting and power for factory, office, farm and domestic premises</li><li>Disconnection, removal and reinstatement of electrical plant and machinery</li><li>Outdoor electrical wiring and fuse box rewiring</li><li>Hire of labour on a short-term basis to assist clients' own personnel</li></ul></div><div class="side">Commercial, industrial, agricultural and domestic customers.<br><a href="tel:01382815844">Call 01382 815 844 →</a></div></div>
+    </details>
+    <details class="item" data-cat="contracting" data-k="pat testing portable appliance test commercial contract">
+      <summary><span class="no">08</span><span class="nm">PAT testing</span><span class="cat">Contracting &amp; testing</span><span class="plus">+</span></summary>
+      <div class="detail"><div class="body"><p>Portable appliance testing on a contract or individual basis, for domestic and commercial projects. Installation testing to current electrical regulations.</p></div><div class="side"><a href="mailto:info@wardahelectrics.com">Arrange PAT testing →</a></div></div>
+    </details>
+    <p class="empty" id="empty">No services match that search. Call 01382 815 844 and the team can advise.</p>
+  </div>
+</section>
+
+<section class="band" id="workshop">
+  <div class="wrap">
+    <figure><img src="img/stator.jpg" alt="Copper windings inside an electric motor" width="640" height="498" loading="lazy"></figure>
+    <div class="txt">
+      <span class="mono kicker">Workshop &amp; supplies</span>
+      <h2>A full electrical workshop on Strathmartine Road.</h2>
+      <div class="stock">
+        <div><b>Motor rewinds</b><span>AC and DC motors for commerce and industry</span></div>
+        <div><b>Motor stock</b><span>0.12kW to 15kW</span></div>
+        <div><b>TEC Motors agents</b><span>Plus Brook, WEG, Siemens, ABB and others</span></div>
+        <div><b>Control panels</b><span>Design, manufacture and troubleshooting</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="c-left">
+      <span class="mono kicker">Contact</span>
+      <h2>Tell us what's stopped working.</h2>
+      <p class="lead">Serving customers in Dundee, Perth and Kinross for all aspects of electrical repairs and electrical contracting.</p>
+      <div class="cta-row">
+        <a class="btn btn-blue" href="tel:01382815844">01382 815 844</a>
+        <a class="btn" href="mailto:info@wardahelectrics.com">info@wardahelectrics.com</a>
+      </div>
+    </div>
+    <div class="c-right">
+      <dl>
+        <dt>Phone</dt><dd><a href="tel:01382815844">01382 815 844</a></dd>
+        <dt>Email</dt><dd><a href="mailto:info@wardahelectrics.com">info@wardahelectrics.com</a></dd>
+        <dt>Address</dt><dd>207 Strathmartine Road, Dundee DD3 8PH</dd>
+        <dt>Mon–Fri</dt><dd>8am to 4pm</dd>
+        <dt>Sat–Sun</dt><dd>Closed</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>Wardah Electrics Ltd · 207 Strathmartine Road, Dundee DD3 8PH</span><span>Redesign concept by <a href="https://ruslan-belov.github.io/redesign-previews/">Ruslan Belov</a></span></div></footer>
+
+<script>
+(function(){
+  var items=[].slice.call(document.querySelectorAll('.item'));
+  var btns=[].slice.call(document.querySelectorAll('.tabs button'));
+  var q=document.getElementById('q'), empty=document.getElementById('empty');
+  var f='all';
+  function apply(){
+    var term=q.value.trim().toLowerCase(), shown=0;
+    items.forEach(function(it){
+      var cats=it.getAttribute('data-cat').split(' ');
+      var text=(it.textContent+' '+it.getAttribute('data-k')).toLowerCase();
+      var ok=(f==='all'||cats.indexOf(f)>-1) && (!term || text.indexOf(term)>-1);
+      it.hidden=!ok; if(ok) shown++;
+    });
+    empty.classList.toggle('show', shown===0);
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){f=b.getAttribute('data-f');btns.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});apply();});});
+  q.addEventListener('input',apply);
+})();
+</script>
+</body>
+</html>
