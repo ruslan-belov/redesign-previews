@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230F172A'/%3E%3Cpath d='M16 5c4 6 7 9 7 13a7 7 0 0 1-14 0c0-4 3-7 7-13z' fill='%23F59E0B'/%3E%3C/svg%3E">
+<title>Supreme Plumbing &amp; Heating Ltd — 24/7 London Plumbers | Independent redesign concept</title>
+<meta name="description" content="Independent redesign concept for Supreme Plumbing and Heating Ltd, 24/7 plumbers and boiler engineers serving all areas of London.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F7F8FA;--surface:#FFFFFF;--ink:#0F172A;--slate:#334155;--muted:#475569;--line:#D6DBE3;--line-strong:#0F172A;--amber:#F59E0B;--amber-deep:#B45309;--cobalt:#1D4ED8;--ok:#15803D;--sans:"Space Grotesk",Inter,system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0}
+ul,ol{padding:0;list-style:none}
+.wrap{width:min(1240px,calc(100% - 64px));margin-inline:auto}
+.mono{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:500}
+.hazard{height:8px;background:repeating-linear-gradient(135deg,var(--amber) 0 14px,var(--ink) 14px 28px)}
+
+/* concept bar */
+.concept{background:var(--ink);color:#E2E8F0;font:12px/1.5 var(--mono)}
+.concept .wrap{display:flex;justify-content:space-between;align-items:center;gap:10px 20px;padding:8px 0;flex-wrap:wrap}
+.concept .links{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.concept a{text-decoration:none;border:1px solid #475569;padding:4px 10px;color:#F8FAFC}
+.concept a:hover{border-color:#F8FAFC}
+.concept a.li{background:#0A66C2;border-color:#0A66C2;display:inline-flex;align-items:center;gap:6px;font-weight:600}
+.concept a.li:hover{background:#084f96}
+
+/* header */
+.top{background:var(--surface);border-bottom:1px solid var(--line-strong)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:76px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none}
+.brand .mark{width:42px;height:42px;background:var(--ink);display:grid;place-items:center;flex:none}
+.brand strong{display:block;font-size:18px;letter-spacing:-.01em;line-height:1.1}
+.brand small{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:3px}
+.top nav{display:flex;gap:26px}
+.top nav a{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--slate)}
+.top nav a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 20px;font:600 15px/1 var(--sans);text-decoration:none;border:1px solid var(--ink);cursor:pointer;transition:background .15s,color .15s}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-dark:hover{background:#1E293B}
+.btn-amber{background:var(--amber);color:var(--ink);border-color:var(--ink)}
+.btn-amber:hover{background:#FBBF24}
+.btn-ghost{background:transparent;color:var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:#fff}
+.btn .mono{font-size:11px}
+
+/* hero */
+.hero{padding:40px 0 56px;border-bottom:1px solid var(--line-strong);background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:40px 40px;background-position:-1px -1px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:48px;align-items:start}
+.hero-copy{background:var(--bg);padding:8px 0}
+.doc-id{display:flex;justify-content:space-between;gap:12px;border-top:2px solid var(--ink);border-bottom:1px solid var(--line);padding:10px 0;color:var(--slate);flex-wrap:wrap}
+.doc-id span:first-child{color:var(--ink)}
+h1{font-size:clamp(42px,5.2vw,72px);line-height:.98;letter-spacing:-.035em;font-weight:700;margin:28px 0 20px}
+h1 em{font-style:normal;color:var(--amber-deep)}
+.lede{font-size:18px;line-height:1.55;color:var(--slate);max-width:520px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.specs{margin-top:36px;border:1px solid var(--line-strong);background:var(--surface)}
+.specs div{display:grid;grid-template-columns:150px 1fr;border-top:1px solid var(--line)}
+.specs div:first-child{border-top:0}
+.specs dt{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:12px 14px;border-right:1px solid var(--line);background:#F1F3F6}
+.specs dd{padding:11px 14px;font-weight:500;font-size:15px;min-width:0;overflow-wrap:anywhere}
+.specs dd a{text-decoration:none;border-bottom:1px solid var(--ink)}
+
+/* dispatch panel */
+.dispatch{background:var(--surface);border:1px solid var(--line-strong);box-shadow:8px 8px 0 var(--ink)}
+.d-head{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--ink);color:#F8FAFC;padding:14px 20px}
+.d-head h2{font-size:17px;font-weight:600;letter-spacing:-.01em}
+.d-head .tag{display:inline-flex;align-items:center;gap:8px;color:var(--amber)}
+.d-head .tag i{width:8px;height:8px;background:var(--amber);display:inline-block}
+.d-body{padding:22px 20px 20px}
+fieldset{border:0;padding:0;margin:0 0 20px;min-width:0}
+legend{padding:0;margin-bottom:10px;display:flex;gap:10px;align-items:baseline;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--slate)}
+legend b{color:var(--ink);background:var(--amber);padding:1px 6px;font-weight:600}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.opts.three{grid-template-columns:repeat(3,1fr)}
+.opt{position:relative}
+.opt input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.opt label{display:flex;align-items:center;gap:12px;min-height:58px;padding:10px 12px;border:1px solid var(--line);background:var(--surface);cursor:pointer;transition:border-color .12s,background .12s}
+.opt label .code{font-family:var(--mono);font-size:11px;color:var(--muted);border:1px solid var(--line);padding:3px 5px;flex:none}
+.opt label strong{display:block;font-size:15px;font-weight:600;line-height:1.2}
+.opt label small{display:block;font-size:12.5px;color:var(--muted);line-height:1.3;margin-top:2px}
+.opt label:hover{border-color:var(--ink)}
+.opt input:checked+label{border-color:var(--ink);background:#FFF7E6;box-shadow:inset 0 0 0 1px var(--ink)}
+.opt input:checked+label .code{background:var(--ink);color:#fff;border-color:var(--ink)}
+.opt input:focus-visible+label{outline:3px solid var(--cobalt);outline-offset:2px}
+.opts.three label{flex-direction:column;align-items:flex-start;gap:6px;min-height:0}
+
+.result{border:1px solid var(--line-strong);margin-top:4px}
+.r-head{display:flex;justify-content:space-between;gap:10px;padding:9px 14px;border-bottom:1px solid var(--line);background:#F1F3F6;color:var(--slate);flex-wrap:wrap}
+.r-head b{color:var(--ink);font-weight:600}
+.r-grid{display:grid;grid-template-columns:1fr 1fr}
+.r-cell{padding:14px;border-top:1px solid var(--line)}
+.r-cell:nth-child(-n+2){border-top:0}
+.r-cell:nth-child(odd){border-right:1px solid var(--line)}
+.r-cell.full{grid-column:1/-1;border-right:0}
+.r-cell .k{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.r-cell .v{font-size:15px;line-height:1.45;font-weight:500}
+.r-cell .v.big{font-size:17px;font-weight:600}
+.prio{display:inline-flex;align-items:center;gap:8px}
+.prio i{width:10px;height:10px;display:inline-block;background:var(--amber);border:1px solid var(--ink)}
+.prio.p2 i{background:#fff}
+.prio.p3 i{background:var(--cobalt)}
+.r-actions{display:grid;grid-template-columns:1.3fr 1fr;gap:10px;padding:14px;border-top:1px solid var(--line-strong);background:#F1F3F6}
+.r-actions .btn{width:100%}
+.r-note{padding:0 14px 12px;background:#F1F3F6;font-size:12px;color:var(--muted);font-family:var(--mono);line-height:1.5}
+
+/* sections */
+section.block{padding:72px 0;border-bottom:1px solid var(--line-strong)}
+.sec-head{display:grid;grid-template-columns:220px 1fr;gap:32px;align-items:end;margin-bottom:32px}
+.sec-head .mono{color:var(--slate);display:block;border-top:2px solid var(--ink);padding-top:10px}
+h2.big{font-size:clamp(32px,3.8vw,50px);line-height:1.02;letter-spacing:-.03em;font-weight:700}
+.manual{border:1px solid var(--line-strong);background:var(--surface)}
+.row{display:grid;grid-template-columns:110px 1.1fr 1.6fr 200px;border-top:1px solid var(--line)}
+.row:first-child{border-top:0}
+.row>div{padding:24px 22px}
+.row .ref{font-family:var(--mono);font-size:13px;color:var(--slate);border-right:1px solid var(--line);background:#F1F3F6}
+.row h3{font-size:22px;letter-spacing:-.02em;line-height:1.15}
+.row p{color:var(--slate);font-size:15.5px}
+.row .side{border-left:1px solid var(--line);display:flex;flex-direction:column;justify-content:center;gap:6px}
+.row .side span{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.row .side b{font-size:15px;font-weight:600}
+
+.standards{background:var(--ink);color:#F1F5F9}
+.standards .sec-head .mono{color:#CBD5E1;border-top-color:var(--amber)}
+.std-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px}
+.std-grid>p{font-size:19px;line-height:1.55;color:#CBD5E1}
+.checks{border-top:1px solid #334155}
+.checks li{display:grid;grid-template-columns:56px 1fr;gap:14px;padding:16px 0;border-bottom:1px solid #334155;font-size:16.5px}
+.checks li span{font-family:var(--mono);font-size:12px;color:var(--amber);padding-top:4px}
+
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line-strong);background:var(--surface)}
+.c-main{padding:36px;border-right:1px solid var(--line-strong)}
+.c-main .phone{display:block;font-size:clamp(36px,4.6vw,60px);font-weight:700;letter-spacing:-.03em;text-decoration:none;line-height:1;margin:14px 0 22px}
+.c-main .phone:hover{color:var(--amber-deep)}
+.c-side{display:grid;grid-template-rows:repeat(3,1fr)}
+.c-side div{padding:22px 28px;border-top:1px solid var(--line);display:flex;flex-direction:column;justify-content:center;gap:6px}
+.c-side div:first-child{border-top:0}
+.c-side .k{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.c-side .v{font-size:18px;font-weight:600}
+.c-side a{text-decoration:none;border-bottom:1px solid var(--ink);align-self:flex-start}
+
+footer{padding:28px 0 36px;background:var(--bg)}
+.foot{display:flex;justify-content:space-between;gap:16px 24px;flex-wrap:wrap;align-items:center;font-size:14px;color:var(--slate)}
+.foot .links{display:flex;gap:8px;flex-wrap:wrap}
+.foot a.pill{display:inline-flex;align-items:center;gap:6px;text-decoration:none;border:1px solid var(--line-strong);padding:7px 12px;font-weight:600;color:var(--ink);background:var(--surface)}
+.foot a.pill.li{background:#0A66C2;border-color:#0A66C2;color:#fff}
+.foot a.pill:hover{background:var(--ink);color:#fff}
+.foot a.pill.li:hover{background:#084f96}
+.mobile-call{display:none}
+
+@media(max-width:1024px){
+ .hero .wrap{grid-template-columns:minmax(0,1fr);gap:36px}
+ .row{grid-template-columns:90px 1fr 1.3fr}
+ .row .side{grid-column:2/-1;border-left:0;border-top:1px solid var(--line);flex-direction:row;gap:12px;align-items:baseline;padding-top:12px;padding-bottom:14px}
+ .row>div:nth-child(3){padding-bottom:8px}
+}
+@media(max-width:760px){
+ .wrap{width:calc(100% - 32px)}
+ .top nav{display:none}
+ .top .wrap{min-height:68px}
+ .brand strong{font-size:16px}
+ .top .btn{padding:0 12px;min-height:44px;white-space:nowrap;font-size:14px;gap:6px}
+ .hero{padding:24px 0 44px;background-size:32px 32px}
+ h1{margin-top:22px}
+ .specs div{grid-template-columns:112px 1fr}
+ .dispatch{box-shadow:5px 5px 0 var(--ink)}
+ .opts,.opts.three{grid-template-columns:1fr}
+ .opts.three label{flex-direction:row;align-items:center;gap:12px;min-height:52px}
+ .r-grid{grid-template-columns:1fr}
+ .r-cell{border-right:0!important;border-top:1px solid var(--line)}
+ .r-cell:first-child{border-top:0}
+ .r-actions{grid-template-columns:1fr}
+ section.block{padding:52px 0}
+ .sec-head{grid-template-columns:1fr;gap:14px;margin-bottom:24px}
+ .row{grid-template-columns:1fr}
+ .row .ref{border-right:0;border-bottom:1px solid var(--line);padding:10px 18px}
+ .row>div{padding:18px}
+ .row .side{grid-column:auto;padding:12px 18px}
+ .std-grid,.contact-grid{grid-template-columns:1fr;gap:28px}
+ .c-main{border-right:0;border-bottom:1px solid var(--line-strong);padding:26px 20px}
+ .c-side div{padding:18px 20px}
+ body{padding-bottom:72px}
+ .mobile-call{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--amber);color:var(--ink);border-top:2px solid var(--ink);min-height:60px;align-items:center;justify-content:center;gap:10px;font-weight:700;text-decoration:none;font-size:17px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="concept"><div class="wrap"><span>Independent redesign concept by Ruslan Belov · not the official business website</span><span class="links"><a href="../">Portfolio</a><a class="li" href="https://www.linkedin.com/in/ruslan-belov-376970420" target="_blank" rel="noopener noreferrer"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.5c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z"/></svg>LinkedIn</a></span></div></div>
+<div class="hazard" aria-hidden="true"></div>
+
+<header class="top"><div class="wrap">
+ <a class="brand" href="#top"><span class="mark" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="1.8"><path d="M4 7h9v6H8v7"/><path d="M13 5h4v4h-4z"/><path d="M17 10h3"/><circle cx="8" cy="21" r="1" fill="#F59E0B"/></svg></span><span><strong>Supreme Plumbing &amp; Heating Ltd</strong><small>London · Plumbing · Heating · Gas</small></span></a>
+ <nav aria-label="Sections"><a href="#dispatch">Dispatch check</a><a href="#services">Services</a><a href="#standards">Standards</a><a href="#contact">Contact</a></nav>
+ <a class="btn btn-dark" href="tel:07506303951"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>07506 303951</a>
+</div></header>
+
+<main id="top">
+<section class="hero" id="dispatch"><div class="wrap">
+ <div class="hero-copy">
+  <div class="doc-id mono"><span>Service sheet · 24/7 call-out</span><span>All areas of London</span></div>
+  <h1>Plumbing, heating &amp; boiler repairs.<br><em>Day or night.</em></h1>
+  <p class="lede">Supreme Plumbing &amp; Heating Ltd provides plumbing, central heating and gas works across all areas of London, carried out by skilled registered engineers working to national standards.</p>
+  <div class="hero-cta">
+   <a class="btn btn-amber" href="tel:07506303951">Call 24/7: 07506 303951</a>
+   <a class="btn btn-ghost" href="mailto:supremeplumbandheat@gmail.com">Email enquiry</a>
+  </div>
+  <dl class="specs">
+   <div><dt>Hours</dt><dd>Open 24 hours · Monday – Sunday</dd></div>
+   <div><dt>Coverage</dt><dd>Serving all areas of London</dd></div>
+   <div><dt>Pricing</dt><dd>Transparent local pricing · fixed price repairs from £80</dd></div>
+   <div><dt>Experience</dt><dd>10+ years repairing &amp; installing boilers in London</dd></div>
+   <div><dt>Email</dt><dd><a href="mailto:supremeplumbandheat@gmail.com">supremeplumbandheat&#64;gmail.com</a></dd></div>
+  </dl>
+ </div>
+
+ <div class="dispatch" aria-labelledby="dispatch-title">
+  <div class="d-head"><h2 id="dispatch-title">Emergency triage &amp; dispatch check</h2><span class="tag mono"><i aria-hidden="true"></i>Open 24/7</span></div>
+  <div class="d-body">
+   <fieldset>
+    <legend><b>01</b> What is the problem?</legend>
+    <div class="opts" id="issue-opts">
+     <div class="opt"><input type="radio" name="issue" id="i-leak" value="leak" checked><label for="i-leak"><span class="code">P-01</span><span><strong>Burst or leaking pipe</strong><small>Water escaping, dripping or spraying</small></span></label></div>
+     <div class="opt"><input type="radio" name="issue" id="i-boiler" value="boiler"><label for="i-boiler"><span class="code">B-02</span><span><strong>Boiler breakdown</strong><small>No hot water, fault code or leak</small></span></label></div>
+     <div class="opt"><input type="radio" name="issue" id="i-heating" value="heating"><label for="i-heating"><span class="code">H-03</span><span><strong>Central heating fault</strong><small>Radiators cold or system not running</small></span></label></div>
+     <div class="opt"><input type="radio" name="issue" id="i-gas" value="gas"><label for="i-gas"><span class="code">G-04</span><span><strong>Plumbing or gas works</strong><small>Repair, installation or planned job</small></span></label></div>
+    </div>
+   </fieldset>
+   <fieldset>
+    <legend><b>02</b> How urgent is it?</legend>
+    <div class="opts three" id="urgency-opts">
+     <div class="opt"><input type="radio" name="urgency" id="u-now" value="now" checked><label for="u-now"><span class="code">U-1</span><span><strong>Emergency now</strong></span></label></div>
+     <div class="opt"><input type="radio" name="urgency" id="u-today" value="today"><label for="u-today"><span class="code">U-2</span><span><strong>Today</strong></span></label></div>
+     <div class="opt"><input type="radio" name="urgency" id="u-planned" value="planned"><label for="u-planned"><span class="code">U-3</span><span><strong>Scheduled</strong></span></label></div>
+    </div>
+   </fieldset>
+
+   <div class="result" aria-live="polite">
+    <div class="r-head mono"><span>Dispatch note · <b id="r-ref">P-01 / U-1</b></span><span id="r-issue">Burst or leaking pipe</span></div>
+    <div class="r-grid">
+     <div class="r-cell"><span class="k">Priority</span><span class="v big prio" id="r-prio"><i aria-hidden="true"></i><span>Emergency call-out</span></span></div>
+     <div class="r-cell"><span class="k">When to call</span><span class="v" id="r-window">Call now. The line is open 24 hours, Monday – Sunday.</span></div>
+     <div class="r-cell full"><span class="k" id="r-tip-k">Do this first</span><p class="v" id="r-tip">Turn off the internal stopcock, usually under the kitchen sink, to stop the water supply.</p></div>
+     <div class="r-cell full"><span class="k">Pricing</span><span class="v" id="r-price">Transparent local pricing. Fixed price repairs from £80.</span></div>
+    </div>
+    <div class="r-actions">
+     <a class="btn btn-amber" id="r-call" href="tel:07506303951">Call 07506 303951</a>
+     <a class="btn btn-ghost" href="mailto:supremeplumbandheat@gmail.com">Email instead</a>
+    </div>
+    <p class="r-note">General first-step guidance only. Availability and price are confirmed by the engineer on the call.</p>
+   </div>
+  </div>
+ </div>
+</div></section>
+
+<section class="block" id="services"><div class="wrap">
+ <div class="sec-head"><span class="mono">Section 03 · Services</span><h2 class="big">Complete plumbing, boiler &amp; gas solutions</h2></div>
+ <div class="manual">
+  <div class="row"><div class="ref">B-02</div><div><h3>Boiler repairs &amp; installations</h3></div><div><p>Over 10 years of experience repairing and installing boilers across London. All major brands and manufacturers, including Vaillant.</p></div><div class="side"><span>Brands</span><b>All major brands incl. Vaillant</b></div></div>
+  <div class="row"><div class="ref">H-03</div><div><h3>Central heating systems</h3></div><div><p>Diagnostics, repairs and full installations to keep your London home warm and running efficiently year-round.</p></div><div class="side"><span>Scope</span><b>Diagnostics · Repairs · Installations</b></div></div>
+  <div class="row"><div class="ref">G-04</div><div><h3>Plumbing &amp; gas works</h3></div><div><p>Registered engineers delivering high-standard plumbing and gas works in full accordance with national standards and relevant building regulations.</p></div><div class="side"><span>Standard</span><b>National standards &amp; building regulations</b></div></div>
+ </div>
+</div></section>
+
+<section class="block standards" id="standards"><div class="wrap">
+ <div class="sec-head"><span class="mono">Section 04 · Workmanship</span><h2 class="big">Careful workmanship around your property</h2></div>
+ <div class="std-grid">
+  <p>All plumbing and gas works are completed to a very high standard using the latest and most efficient range of tools. At every job, great consideration is taken of clients' properties. Whether it is an urgent 24-hour breakdown or a planned boiler installation, the London engineers are ready to help seven days a week.</p>
+  <ul class="checks">
+   <li><span>01</span>Registered professionals &amp; building regulation compliant</li>
+   <li><span>02</span>Modern, efficient tools on every job</li>
+   <li><span>03</span>Transparent local pricing, fixed price repairs from £80</li>
+   <li><span>04</span>Open 24 hours, Monday – Sunday</li>
+  </ul>
+ </div>
+</div></section>
+
+<section class="block" id="contact"><div class="wrap">
+ <div class="sec-head"><span class="mono">Section 05 · Contact</span><h2 class="big">Need a London plumber now?</h2></div>
+ <div class="contact-grid">
+  <div class="c-main"><span class="mono" style="color:var(--muted)">Call 24/7</span><a class="phone" href="tel:07506303951">07506 303951</a><div class="hero-cta" style="margin-top:0"><a class="btn btn-amber" href="tel:07506303951">Call now</a><a class="btn btn-ghost" href="mailto:supremeplumbandheat@gmail.com">Email enquiry</a></div></div>
+  <div class="c-side">
+   <div><span class="k">Hours</span><span class="v">Open 24 hours, Monday – Sunday</span></div>
+   <div><span class="k">Service area</span><span class="v">All areas of London</span></div>
+   <div><span class="k">Email</span><a class="v" href="mailto:supremeplumbandheat@gmail.com">supremeplumbandheat&#64;gmail.com</a></div>
+  </div>
+ </div>
+</div></section>
+</main>
+
+<footer><div class="wrap foot"><span>Independent redesign concept for Supreme Plumbing and Heating Ltd by Ruslan Belov</span><span class="links"><a class="pill" href="../">Portfolio</a><a class="pill li" href="https://www.linkedin.com/in/ruslan-belov-376970420" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.5c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z"/></svg>LinkedIn</a><a class="pill" href="https://github.com/ruslan-belov" target="_blank" rel="noopener noreferrer">GitHub</a></span></div></footer>
+<a class="mobile-call" href="tel:07506303951"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call 24/7 · 07506 303951</a>
+
+<script>
+(function(){
+ var issues={
+  leak:{code:"P-01",name:"Burst or leaking pipe",tip:"Turn off the internal stopcock, usually under the kitchen sink, to stop the water supply.",plannedTip:"Note where the leak is and whether it is getting worse, so the engineer knows what to check."},
+  boiler:{code:"B-02",name:"Boiler breakdown",tip:"Check the boiler display for a fault code or pressure reading and have your boiler make ready, for example Vaillant.",plannedTip:"Have your boiler make and model ready, for example Vaillant, and describe the fault or installation you need."},
+  heating:{code:"H-03",name:"Central heating fault",tip:"Check the boiler pressure gauge and whether the programmer or thermostat is calling for heat.",plannedTip:"Note which radiators are affected and whether the boiler shows a fault, so the diagnosis can start faster."},
+  gas:{code:"G-04",name:"Plumbing or gas works",tip:"If you smell gas, call the National Gas Emergency line on 0800 111 999 first and keep flames and switches off.",plannedTip:"Describe the repair or installation you need. Planned work can be discussed by phone or email."}
+ };
+ var urg={
+  now:{code:"U-1",label:"Emergency call-out",cls:"",when:"Call now. The line is open 24 hours, Monday – Sunday.",call:"Call now: 07506 303951"},
+  today:{code:"U-2",label:"Same-day request",cls:" p2",when:"Call today. Open 24 hours, Monday – Sunday, across all areas of London.",call:"Call today: 07506 303951"},
+  planned:{code:"U-3",label:"Scheduled visit",cls:" p3",when:"Call or email to arrange a planned visit at a time that suits you.",call:"Book by phone: 07506 303951"}
+ };
+ var $=function(id){return document.getElementById(id)};
+ function update(){
+  var i=document.querySelector('input[name="issue"]:checked').value;
+  var u=document.querySelector('input[name="urgency"]:checked').value;
+  var I=issues[i],U=urg[u];
+  $("r-ref").textContent=I.code+" / "+U.code;
+  $("r-issue").textContent=I.name;
+  $("r-prio").className="v big prio"+U.cls;
+  $("r-prio").querySelector("span").textContent=U.label;
+  $("r-window").textContent=U.when;
+  $("r-tip-k").textContent=(u==="planned")?"Before you get in touch":"Do this first";
+  $("r-tip").textContent=(u==="planned")?I.plannedTip:I.tip;
+  $("r-call").textContent=U.call;
+ }
+ document.querySelectorAll('input[name="issue"],input[name="urgency"]').forEach(function(el){el.addEventListener("change",update)});
+ update();
+})();
+</script>
+</body>
+</html>
