@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brooks Painting Co. — Interior Painting in Eastern Idaho</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;-webkit-font-smoothing:antialiased}img{max-width:100%;display:block}a{color:inherit}
+.concept{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 20px;font:500 12px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;background:#15171c;color:#c9ced8}
+.concept a{color:#fff}
+.pills{display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);color:#fff!important;text-decoration:none;font:600 12px/1 system-ui,sans-serif;transition:background .15s,transform .15s}
+.pill:hover{background:rgba(255,255,255,.18);transform:translateY(-1px)}
+.pill svg{width:14px;height:14px}
+.pill-li{background:#0a66c2;border-color:#0a66c2}
+.pill-li:hover{background:#08529c}
+.attrib .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+@media(max-width:640px){.wrap{width:calc(100% - 32px)}.concept{padding:8px 16px}.byline{display:none}}
+
+:root{--cream:#f6f0e6;--ink:#2a211c;--red:#d4452f;--sand:#e7dccb;--olive:#5d6b4a}
+body{background:var(--cream);color:var(--ink);font-family:"Nunito Sans",system-ui,sans-serif;line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:550;margin:0;letter-spacing:-.02em}
+.site{background:rgba(246,240,230,.92);backdrop-filter:blur(8px);position:sticky;top:0;z-index:15;border-bottom:1px solid var(--sand)}
+.navin{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:Fraunces,serif;font-size:22px}
+.brand img{width:48px;height:48px;object-fit:cover;border-radius:50%}
+.links{display:flex;gap:18px;align-items:center}
+.links a{text-decoration:none;font-weight:600}
+.links .call{background:var(--red);color:#fff;padding:9px 14px;border-radius:999px}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center;padding:56px 0 30px}
+.eyebrow{color:var(--red);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:12px}
+h1{font-size:clamp(42px,6vw,76px);line-height:.98;margin:10px 0 16px}
+.lead{font-size:19px;max-width:36em}
+.hero figure{margin:0;position:relative}
+.hero img.main{width:100%;height:520px;object-fit:cover;border-radius:180px 180px 18px 18px}
+.hero .badge{position:absolute;left:-10px;bottom:24px;background:#fff;border-radius:16px;padding:12px 14px;box-shadow:0 10px 30px rgba(42,33,28,.12);font-weight:700}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--ink);color:#fff;text-decoration:none;padding:13px 18px;border-radius:999px;font-weight:700;border:0;cursor:pointer;font-family:inherit}
+.btn.red{background:var(--red)}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+section.block{padding:64px 0}
+.sec-head{margin-bottom:24px}
+h2{font-size:clamp(34px,4vw,54px);line-height:1.05}
+.sec-head p{max-width:52ch}
+.tones{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.tone{background:#fff;border:1px solid var(--sand);border-radius:22px;padding:22px;cursor:pointer;text-align:left;font:inherit;color:inherit}
+.tone[aria-pressed="true"]{outline:3px solid var(--red);background:#fff8f4}
+.tone h3{font-size:28px}
+.swatches{display:flex;gap:6px;margin:12px 0}
+.swatches i{width:28px;height:28px;border-radius:50%;display:block;border:1px solid rgba(0,0,0,.08)}
+.calc{margin-top:18px;background:var(--ink);color:#f6f0e6;border-radius:28px;padding:26px;display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
+.calc label{display:block;font-weight:700;margin-bottom:8px}
+.calc input[type=range]{width:100%}
+.calc .num{font-family:Fraunces,serif;font-size:56px;line-height:1}
+.calc small{display:block;opacity:.8;margin-top:8px}
+.mosaic{display:grid;grid-template-columns:1.2fr .8fr .8fr;gap:12px}
+.mosaic img{width:100%;height:280px;object-fit:cover;border-radius:18px}
+.about{display:grid;grid-template-columns:320px 1fr;gap:36px;align-items:center}
+.about img{width:100%;border-radius:24px;aspect-ratio:3/4;object-fit:cover;object-position:top}
+.rates{width:100%;border-collapse:collapse;background:#fff;border-radius:18px;overflow:hidden}
+.rates th,.rates td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--sand)}
+.rates th{background:#efe6d8}
+.brands{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.brands span{background:#fff;border:1px solid var(--sand);border-radius:999px;padding:6px 12px;font-weight:700;font-size:14px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.cardish{background:#fff;border-radius:22px;padding:24px;border:1px solid var(--sand)}
+footer.attrib{background:#15171c;color:#c9ced8;padding:18px 0;font:500 13px/1.4 system-ui,sans-serif}
+.mobile-call{display:none}
+@media(max-width:900px){
+ .hero,.calc,.about,.contact,.tones,.mosaic{grid-template-columns:1fr}
+ .hero img.main{height:380px;border-radius:120px 120px 16px 16px}
+ .links a:not(.call){display:none}
+ .mosaic img{height:220px}
+}
+@media(max-width:640px){
+ body{padding-bottom:70px}
+ .mobile-call{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;background:var(--red);color:#fff;justify-content:center;padding:13px;border-radius:999px;text-decoration:none;font-weight:700}
+}
+</style>
+</head>
+<body id="top">
+<div class="concept"><span>Brooks Painting Co. · Eastern Idaho</span><span class="pills"><span class="byline">Redesign concept by <a href="https://ruslan-belov.github.io/redesign-previews/">Ruslan Belov</a></span><a class="pill pill-li" href="https://www.linkedin.com/in/ruslan-belov-376970420" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>LinkedIn</a><a class="pill" href="https://github.com/ruslan-belov" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>GitHub</a></span></div>
+<header class="site">
+  <div class="wrap navin">
+    <a class="brand" href="#top"><img src="img/logo.png" alt="Brooks Painting Co. logo" width="248" height="248">Brooks Painting Co.</a>
+    <nav class="links">
+      <a href="#estimate">Estimate</a>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a class="call" href="tel:+12089574575">208.957.4575</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="wrap hero">
+  <div>
+    <div class="eyebrow">Quality · Affordable · Eastern Idaho</div>
+    <h1>Paint that lets the house tell its story.</h1>
+    <p class="lead">Brooks Painting Co. focuses on quality work and affordable prices in the Eastern Idaho region. New construction is priced by the square foot, by how many tones you want.</p>
+    <div class="cta">
+      <a class="btn red" href="#estimate">Estimate a new-construction job</a>
+      <a class="btn" href="mailto:brookspaintingcompany@gmail.com">Email Tony</a>
+    </div>
+  </div>
+  <figure>
+    <img class="main" src="img/blue-island.jpg" alt="Kitchen with a blue painted island and dark cabinets">
+    <div class="badge">Tony Brooks · (208) 957-4575</div>
+  </figure>
+</section>
+
+<section class="block" id="estimate">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>New construction tones</h2>
+      <p>Listed prices include prep for a new construction paint job: nail holes filled and sanded, caulking, vacuuming, a second prep before top coats, and touch-ups at the end.</p>
+    </div>
+    <div class="tones" id="tones">
+      <button class="tone" type="button" data-rate="1.35" aria-pressed="true">
+        <h3>1 tone</h3>
+        <div class="swatches"><i style="background:#d9cbb8"></i></div>
+        <strong>$1.35 / sq. ft.</strong>
+        <p>A spray-out. Ceilings, trim, doors and walls are all one color. Faster, and the lower-cost option.</p>
+      </button>
+      <button class="tone" type="button" data-rate="1.55" aria-pressed="false">
+        <h3>2 tone</h3>
+        <div class="swatches"><i style="background:#d9cbb8"></i><i style="background:#8ea0a8"></i></div>
+        <strong>$1.55 / sq. ft.</strong>
+        <p>Ceilings, trim and doors in one color, walls in another.</p>
+      </button>
+      <button class="tone" type="button" data-rate="1.80" aria-pressed="false">
+        <h3>3 tone</h3>
+        <div class="swatches"><i style="background:#efe6d6"></i><i style="background:#c4b49a"></i><i style="background:#6f7d62"></i></div>
+        <strong>$1.80 / sq. ft.</strong>
+        <p>Ceilings one color, trim and doors another, walls a third.</p>
+      </button>
+    </div>
+    <div class="calc">
+      <div>
+        <label for="sqft">Approximate square footage: <span id="sqftLabel">1,800</span> sq. ft.</label>
+        <input id="sqft" type="range" min="400" max="5000" step="50" value="1800">
+        <p>This uses the published new-construction rates only. Repaints and re-stains are quoted in person.</p>
+      </div>
+      <div>
+        <div class="num" id="total">$2,430</div>
+        <small id="formula">1,800 sq. ft. × $1.35</small>
+        <p><a class="btn red" id="mail" href="mailto:brookspaintingcompany@gmail.com">Email this estimate request</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="work" style="padding-top:8px">
+  <div class="wrap">
+    <div class="sec-head"><h2>Rooms from the gallery</h2><p>Interior photos from the Brooks Painting Co. site, including painted walls, doors and cabinets.</p></div>
+    <div class="mosaic">
+      <img src="img/kitchen-white.jpg" alt="Kitchen with white painted cabinets">
+      <img src="img/bedroom.jpg" alt="Painted stairwell and landing">
+      <img src="img/room-06.jpg" alt="Painted stairwell and loft railing">
+    </div>
+    <div class="mosaic" style="margin-top:12px;grid-template-columns:1fr 1fr">
+      <img src="img/kitchen-oak.jpg" alt="Kitchen with oak cabinets">
+      <img src="img/room-09.jpg" alt="Hallway with freshly painted doors">
+    </div>
+  </div>
+</section>
+
+<section class="block" id="rates">
+  <div class="wrap">
+    <div class="sec-head"><h2>Repaint guide</h2><p>Repaints and re-stains are quoted in person. These figures are a general idea, not a final bid.</p></div>
+    <table class="rates">
+      <thead><tr><th>Service</th><th>Paint</th><th>Stain</th></tr></thead>
+      <tbody>
+        <tr><td>Doors</td><td>$60 / door</td><td>$85 / door</td></tr>
+        <tr><td>Trim</td><td>$1.25 / sq. ft.</td><td>$1.50 / sq. ft.</td></tr>
+        <tr><td>Walls and ceilings</td><td colspan="2">$50 to $85 / wall or ceiling</td></tr>
+        <tr><td>Cabinets, painted or stained</td><td colspan="2">$500 to $2,500 · free quote</td></tr>
+      </tbody>
+    </table>
+    <div class="brands"><span>Sherwin-Williams</span><span>Rodda</span><span>Purdy</span><span>Graco</span><span>ScotchBlue</span><span>Bondo</span></div>
+  </div>
+</section>
+
+<section class="block" id="about">
+  <div class="wrap about">
+    <img src="img/tony.jpg" alt="Tony Brooks of Brooks Painting Co.">
+    <div>
+      <h2>An Idaho painter</h2>
+      <p>Brooks Painting Co. is there for the mom who has to run to Cub Scouts, or the dad who says he’ll paint it next week. Tony writes that he took Nate Berkus’s line to heart: your home should tell a story of who you are, and be a collection of what you love.</p>
+      <p>He is an Idaho boy, and serving Southeast Idaho is his passion. He describes himself as licensed, certified, and determined to show that there really is no place like home.</p>
+      <p>Products named on the site include Sherwin-Williams, Rodda, Purdy, Graco, ScotchBlue and Bondo.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="contact">
+  <div class="wrap contact">
+    <div class="cardish">
+      <h2>Free bid</h2>
+      <p>Tony Brooks · <a href="tel:+12089574575">(208) 957-4575</a></p>
+      <p><a href="mailto:brookspaintingcompany@gmail.com">brookspaintingcompany@gmail.com</a></p>
+      <p><a href="mailto:tonybrooks1993@icloud.com">tonybrooks1993@icloud.com</a></p>
+    </div>
+    <div class="cardish">
+      <h2>Eastern Idaho</h2>
+      <p>Quality and affordable painting for the Eastern Idaho region, with a focus on serving Southeast Idaho.</p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="attrib"><div class="wrap"><span>Redesign concept for Brooks Painting Co., prepared by Ruslan Belov. Not the live business website.</span><span class="pills"><a class="pill pill-li" href="https://www.linkedin.com/in/ruslan-belov-376970420" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="pill" href="https://github.com/ruslan-belov" target="_blank" rel="noopener noreferrer">GitHub</a></span></div></footer>
+<a class="mobile-call" href="tel:+12089574575">Call 208.957.4575</a>
+<script>
+let rate=1.35, tone="1 tone";
+const sq=document.getElementById("sqft");
+function money(n){return n.toLocaleString("en-US",{style:"currency",currency:"USD",maximumFractionDigits:0});}
+function render(){
+  const n=Number(sq.value);
+  document.getElementById("sqftLabel").textContent=n.toLocaleString("en-US");
+  const total=n*rate;
+  document.getElementById("total").textContent=money(total);
+  document.getElementById("formula").textContent=n.toLocaleString("en-US")+" sq. ft. × $"+rate.toFixed(2)+" · "+tone;
+  const body="Hello Tony,%0D%0A%0D%0AI would like a bid for a new construction "+tone+" paint job, about "+n+" sq. ft. The published rate works out to about "+money(total)+".%0D%0A%0D%0AThank you.";
+  document.getElementById("mail").href="mailto:brookspaintingcompany@gmail.com?subject="+encodeURIComponent("New construction paint estimate")+"&body="+body;
+}
+document.querySelectorAll(".tone").forEach(b=>b.addEventListener("click",()=>{
+  document.querySelectorAll(".tone").forEach(x=>x.setAttribute("aria-pressed","false"));
+  b.setAttribute("aria-pressed","true");
+  rate=Number(b.dataset.rate);
+  tone=b.querySelector("h3").textContent;
+  render();
+}));
+sq.addEventListener("input",render);
+render();
+</script>
+</body>
+</html>

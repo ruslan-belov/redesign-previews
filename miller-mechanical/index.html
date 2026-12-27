@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Miller Mechanical LLC — Heating, Plumbing & Property Maintenance, Philadelphia</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fjalla+One&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;-webkit-font-smoothing:antialiased}img{max-width:100%;display:block}a{color:inherit}
+.concept{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 20px;font:500 12px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;background:#15171c;color:#c9ced8}
+.concept a{color:#fff}
+.pills{display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);color:#fff!important;text-decoration:none;font:600 12px/1 system-ui,sans-serif;transition:background .15s,transform .15s}
+.pill:hover{background:rgba(255,255,255,.18);transform:translateY(-1px)}
+.pill svg{width:14px;height:14px}
+.pill-li{background:#0a66c2;border-color:#0a66c2}
+.pill-li:hover{background:#08529c}
+.attrib .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+@media(max-width:640px){.wrap{width:calc(100% - 32px)}.concept{padding:8px 16px}.byline{display:none}}
+
+:root{--paper:#f2ede3;--ink:#1b1a17;--rust:#b23a24;--line:#d8d0c2}
+body{background:var(--paper);color:var(--ink);font-family:"Source Sans 3",system-ui,sans-serif;font-size:17px;line-height:1.55}
+h1,h2,h3{font-family:"Fjalla One",Impact,sans-serif;font-weight:400;letter-spacing:.01em;margin:0}
+.site{border-bottom:3px solid var(--ink);background:var(--paper);position:sticky;top:0;z-index:20}
+.navin{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.brand{font-family:"Fjalla One",sans-serif;font-size:22px;text-decoration:none;text-transform:uppercase;display:flex;align-items:center;gap:10px}
+.brand i{width:14px;height:14px;background:var(--rust);display:inline-block;transform:rotate(45deg)}
+.links{display:flex;gap:22px;align-items:center}
+.links a{text-decoration:none;font-weight:600;font-size:15px}
+.links .call{background:var(--ink);color:var(--paper);padding:9px 14px}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;border-bottom:3px solid var(--ink)}
+.hero-copy{padding:64px 48px 56px max(20px,calc((100vw - 1180px)/2))}
+.kicker{display:inline-block;font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:12px;border:2px solid var(--ink);padding:6px 10px;margin-bottom:22px}
+h1{font-size:clamp(44px,6.4vw,86px);line-height:.95;text-transform:uppercase}
+h1 em{font-style:normal;color:var(--rust)}
+.lead{font-size:19px;max-width:34em;margin:22px 0 28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 20px;text-decoration:none;font-weight:700;border:2px solid var(--rust);background:var(--rust);color:#fff}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.hero-media{position:relative;min-height:520px;border-left:3px solid var(--ink)}
+.hero-media img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.stamp{position:absolute;left:18px;bottom:18px;background:var(--paper);border:2px solid var(--ink);padding:12px 14px;font-weight:700}
+.stamp b{display:block;font-family:"Fjalla One",sans-serif;font-size:28px;line-height:1}
+.areas{border-bottom:3px solid var(--ink)}
+.areas .wrap{display:flex;flex-wrap:wrap}
+.areas span{padding:14px 18px;border-right:1px solid var(--line);font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:13px}
+section.block{padding:72px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:20px;border-bottom:3px solid var(--ink);padding-bottom:14px;margin-bottom:28px}
+h2{font-size:clamp(32px,4vw,52px);text-transform:uppercase;line-height:1}
+.sec-head p{margin:0;max-width:36ch;color:#4a453d}
+.svc{display:grid;grid-template-columns:1fr 1fr;border:2px solid var(--ink)}
+.svc article{padding:26px 24px}
+.svc article+article{border-left:2px solid var(--ink)}
+.svc h3{font-size:28px;text-transform:uppercase;margin-bottom:12px}
+.svc ul{margin:0;padding:0;list-style:none}
+.svc li{padding:8px 0;border-top:1px solid var(--line)}
+.svc li::before{content:"▸ ";color:var(--rust)}
+.gallery{display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:240px 240px;gap:10px}
+.gallery figure{margin:0;position:relative;overflow:hidden;background:#ddd}
+.gallery img{width:100%;height:100%;object-fit:cover}
+.gallery figure:first-child{grid-row:span 2}
+.gallery figcaption{position:absolute;left:0;bottom:0;background:var(--ink);color:var(--paper);font-size:13px;padding:6px 10px;font-weight:600}
+.about{display:grid;grid-template-columns:340px 1fr;gap:40px;align-items:start}
+.about img{width:100%;aspect-ratio:2/3;object-fit:cover;object-position:top;border:3px solid var(--ink)}
+.creds{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.creds span{border:1px solid var(--ink);padding:6px 10px;font-size:13px;font-weight:700}
+.planner{background:var(--ink);color:var(--paper)}
+.planner h2{color:var(--paper)}
+.planner .sec-head{border-color:#4a463e}
+.planner .sec-head p{color:#cfc6b8}
+.plan{display:grid;grid-template-columns:1.1fr .9fr;gap:28px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid #6d675c;background:transparent;color:var(--paper);padding:10px 12px;font:600 15px "Source Sans 3",sans-serif;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--rust);border-color:var(--rust)}
+.summary{border:1px solid #5c564c;padding:22px;background:#24221e}
+.summary h3{font-size:26px;text-transform:uppercase;margin-bottom:8px}
+.summary ul{margin:8px 0 16px;padding-left:18px}
+label.note{display:block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 8px;color:#cfc6b8}
+label.note.later{margin-top:18px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.box{border:2px solid var(--ink);padding:24px}
+.box h3{font-size:26px;text-transform:uppercase}
+.bigphone{font-family:"Fjalla One",sans-serif;font-size:42px;text-decoration:none;display:block;margin:8px 0}
+footer.attrib{background:#15171c;color:#c9ced8;padding:18px 0;font:500 13px/1.4 system-ui,sans-serif}
+.mobile-call{display:none}
+@media(max-width:900px){
+ .hero,.svc,.about,.plan,.contact,.gallery{grid-template-columns:1fr}
+ .hero-copy{padding:36px 20px}
+ .hero-media{min-height:320px;border-left:0;border-top:3px solid var(--ink)}
+ .gallery{grid-template-rows:none}
+ .gallery figure,.gallery figure:first-child{height:220px;grid-row:auto}
+ .svc article+article{border-left:0;border-top:2px solid var(--ink)}
+ .links a:not(.call){display:none}
+ .about img{max-width:320px}
+}
+@media(max-width:640px){
+ body{padding-bottom:64px}
+ .mobile-call{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--rust);color:#fff;justify-content:center;padding:14px;font-weight:700;text-decoration:none}
+ .bigphone{font-size:34px}
+}
+</style>
+</head>
+<body id="top">
+<div class="concept"><span>Miller Mechanical LLC · Philadelphia, PA</span><span class="pills"><span class="byline">Redesign concept by <a href="https://ruslan-belov.github.io/redesign-previews/">Ruslan Belov</a></span><a class="pill pill-li" href="https://www.linkedin.com/in/ruslan-belov-376970420" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>LinkedIn</a><a class="pill" href="https://github.com/ruslan-belov" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>GitHub</a></span></div>
+<header class="site">
+  <div class="wrap navin">
+    <a class="brand" href="#top"><i aria-hidden="true"></i>Miller Mechanical</a>
+    <nav class="links">
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#request">Request</a>
+      <a class="call" href="tel:+12155288539">(215) 528-8539</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-copy">
+    <span class="kicker">Serving Philadelphia since 2006</span>
+    <h1>Heating, plumbing<br>&amp; property<br><em>maintenance.</em></h1>
+    <p class="lead">Miller Mechanical LLC is a licensed independent contractor. Stephen D. Miller works as estimator, salesman and technician — friendly, personable service with quality workmanship.</p>
+    <div class="cta">
+      <a class="btn" href="#request">Build a service request</a>
+      <a class="btn ghost" href="tel:+12155288539">Call for a free estimate</a>
+    </div>
+  </div>
+  <div class="hero-media">
+    <img src="img/skyline.jpg" alt="Philadelphia skyline" width="1600" height="631">
+    <div class="stamp"><span>Philadelphia License</span><b>#12265</b></div>
+  </div>
+</section>
+<div class="areas"><div class="wrap">
+  <span>North Philly</span><span>Northwest Philly</span><span>East Falls</span><span>Roxborough</span><span>Manayunk</span><span>East &amp; West Oak Lane</span>
+</div></div>
+
+<section class="block" id="services">
+  <div class="wrap">
+    <div class="sec-head"><h2>What we take on</h2><p>Residential and small-business mechanical work, plus construction management for building projects.</p></div>
+    <div class="svc">
+      <article>
+        <h3>Homes &amp; small business</h3>
+        <ul>
+          <li>Furnace and boiler repair, installation and servicing</li>
+          <li>Water heater servicing and installation</li>
+          <li>Water leaks and pipe maintenance</li>
+          <li>Kitchen and bathroom system servicing</li>
+          <li>Emergency heating and water issues</li>
+          <li>Oil-to-gas and electric-to-gas conversions</li>
+          <li>Gas line repair or replacement</li>
+        </ul>
+      </article>
+      <article>
+        <h3>Construction services</h3>
+        <ul>
+          <li>Project and construction management</li>
+          <li>Heating systems for small to mid-sized building projects</li>
+          <li>Estimating, consulting and pre-construction</li>
+          <li>Procurement of trades and materials</li>
+          <li>Budgets, schedules and quality control</li>
+          <li>Testing, inspections and project turnover</li>
+          <li>Safety management</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="work" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><h2>From the job gallery</h2><p>Photos published on the Miller Mechanical site, including mechanical rooms, radiant floors and site work.</p></div>
+    <div class="gallery">
+      <figure><img src="img/steel-frame.jpg" alt="Steel framing on a construction site"><figcaption>Building structure work</figcaption></figure>
+      <figure><img src="img/mechanical-room.jpg" alt="Mechanical room equipment"><figcaption>Mechanical room</figcaption></figure>
+      <figure><img src="img/radiant-floor.jpg" alt="Radiant floor tubing"><figcaption>Radiant floor</figcaption></figure>
+      <figure><img src="img/excavation.jpg" alt="Excavation on a job site"><figcaption>Site excavation</figcaption></figure>
+      <figure><img src="img/drilling.jpg" alt="Drilling equipment on site"><figcaption>Drilling</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="about" style="padding-top:10px">
+  <div class="wrap about">
+    <img src="img/owner.jpg" alt="Stephen D. Miller, owner of Miller Mechanical LLC">
+    <div>
+      <div class="sec-head"><h2>Stephen D. Miller</h2></div>
+      <p>Founded in 2006 by Stephen D. Miller, who was raised in North Philadelphia. He has been a combat engineer for the United States Army, a construction inspector, a construction and project manager, and an independent heating contractor. He started as a young HVAC apprentice and later supervised building structures and systems for retail, healthcare, education and hospitality projects in Philadelphia and New Jersey.</p>
+      <p>The company was formed to fill a local need for high-quality general and mechanical contracting at a cost reasonable to customers. Miller Mechanical also works with other small, reputable businesses from a contractor list compiled over Mr. Miller’s 20 years in general contracting.</p>
+      <div class="creds">
+        <span>OSHA training</span>
+        <span>Building Performance Institute</span>
+        <span>Multi-family Building Analyst</span>
+        <span>CMAA member</span>
+        <span>License #12265</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block planner" id="request">
+  <div class="wrap">
+    <div class="sec-head"><h2>Service request</h2><p>Pick the jobs that match what you need. The note opens in your email to Miller Mechanical.</p></div>
+    <div class="plan">
+      <div>
+        <label class="note">Select services</label>
+        <div class="chips" id="chips"></div>
+        <label class="note later">Neighborhood</label>
+        <div class="chips" id="hoods"></div>
+      </div>
+      <div class="summary">
+        <h3>Your request</h3>
+        <p id="sumText">Choose at least one service.</p>
+        <ul id="sumList"></ul>
+        <a class="btn" id="mailBtn" href="mailto:miller_mechanicalllc@comcast.net">Email this request</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="contact">
+  <div class="wrap contact">
+    <div class="box">
+      <h3>Free estimate</h3>
+      <a class="bigphone" href="tel:+12155288539">(215) 528-8539</a>
+      <p>Call, or email <a href="mailto:miller_mechanicalllc@comcast.net">miller_mechanicalllc@comcast.net</a>.</p>
+      <p>Integrity, ethics and affordability.</p>
+    </div>
+    <div class="box">
+      <h3>Where we work</h3>
+      <p>Specializing in heating, plumbing and property maintenance in North Philly, Northwest Philly, East Falls, Roxborough, Manayunk, and East and West Oak Lane.</p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="attrib"><div class="wrap"><span>Redesign concept for Miller Mechanical LLC, prepared by Ruslan Belov. Not the live business website.</span><span class="pills"><a class="pill pill-li" href="https://www.linkedin.com/in/ruslan-belov-376970420" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="pill" href="https://github.com/ruslan-belov" target="_blank" rel="noopener noreferrer">GitHub</a></span></div></footer>
+<a class="mobile-call" href="tel:+12155288539">Call (215) 528-8539</a>
+<script>
+const services=["Furnace / boiler","Water heater","Water leak or pipes","Kitchen or bathroom","Emergency heating or water","Oil to gas conversion","Electric to gas conversion","Gas line repair","Construction management"];
+const hoods=["North Philly","Northwest Philly","East Falls","Roxborough","Manayunk","East or West Oak Lane"];
+const picked=new Set(); let hood="";
+const chips=document.getElementById("chips");
+services.forEach(s=>{const b=document.createElement("button");b.type="button";b.className="chip";b.textContent=s;b.setAttribute("aria-pressed","false");b.onclick=()=>{picked.has(s)?picked.delete(s):picked.add(s);b.setAttribute("aria-pressed",picked.has(s)?"true":"false");render();};chips.appendChild(b);});
+const hb=document.getElementById("hoods");
+hoods.forEach(s=>{const b=document.createElement("button");b.type="button";b.className="chip";b.textContent=s;b.setAttribute("aria-pressed","false");b.onclick=()=>{hood=hood===s?"":s;[...hb.children].forEach(x=>x.setAttribute("aria-pressed",x.textContent===hood?"true":"false"));render();};hb.appendChild(b);});
+function render(){
+  const list=[...picked];
+  document.getElementById("sumList").innerHTML=list.map(s=>"<li>"+s+"</li>").join("");
+  document.getElementById("sumText").textContent=list.length? (hood?"Neighborhood: "+hood : "Add a neighborhood if you like.") : "Choose at least one service.";
+  const body="Hello Miller Mechanical,%0D%0A%0D%0AI would like a free estimate for:%0D%0A"+list.map(s=>"- "+s).join("%0D%0A")+(hood?"%0D%0ANeighborhood: "+hood:"")+"%0D%0A%0D%0AThank you.";
+  document.getElementById("mailBtn").href="mailto:miller_mechanicalllc@comcast.net?subject="+encodeURIComponent("Estimate request")+"&body="+body;
+}
+render();
+</script>
+</body>
+</html>

@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Botkins Electric & Plumbing — Botkins, Ohio, since 1951</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;-webkit-font-smoothing:antialiased}img{max-width:100%;display:block}a{color:inherit}
+.concept{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 20px;font:500 12px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;background:#15171c;color:#c9ced8}
+.concept a{color:#fff}
+.pills{display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);color:#fff!important;text-decoration:none;font:600 12px/1 system-ui,sans-serif;transition:background .15s,transform .15s}
+.pill:hover{background:rgba(255,255,255,.18);transform:translateY(-1px)}
+.pill svg{width:14px;height:14px}
+.pill-li{background:#0a66c2;border-color:#0a66c2}
+.pill-li:hover{background:#08529c}
+.attrib .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+@media(max-width:640px){.wrap{width:calc(100% - 32px)}.concept{padding:8px 16px}.byline{display:none}}
+
+:root{--green:#1c3b31;--cream:#f3efe4;--paper:#faf7f0;--brass:#b0893e;--ink:#1a211c;--line:#ddd4c2}
+body{background:var(--cream);color:var(--ink);font-family:Karla,system-ui,sans-serif;font-size:17px;line-height:1.6}
+h1,h2,h3{font-family:"Libre Baskerville",Georgia,serif;font-weight:400;margin:0}
+.site{background:var(--green);color:#f6f1e6}
+.navin{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 0}
+.brand{font-family:"Libre Baskerville",serif;text-decoration:none;font-size:20px}
+.brand small{display:block;font-family:Karla,sans-serif;letter-spacing:.16em;text-transform:uppercase;font-size:11px;color:#d7c39a}
+.links{display:flex;gap:18px;align-items:center}
+.links a{color:#f6f1e6;text-decoration:none;font-weight:500}
+.links .call{border:1px solid #d7c39a;padding:8px 12px;color:#f3e2b8}
+.hero{background:var(--green);color:#f6f1e6;padding:28px 0 64px}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.eyebrow{letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#d7c39a;font-weight:700}
+h1{font-size:clamp(40px,5.6vw,72px);line-height:1.05;margin:12px 0 16px}
+.lead{font-size:18px;max-width:38em;color:#e4ddd0}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--brass);color:#1a211c;text-decoration:none;padding:13px 18px;font-weight:700;border:0;cursor:pointer;font-family:inherit}
+.btn.light{background:transparent;color:#f6f1e6;border:1px solid #d7c39a}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.photo-stack{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.photo-stack figure{margin:0;background:#143028;padding:8px;border:1px solid rgba(215,195,154,.35)}
+.photo-stack img{width:100%;height:150px;object-fit:cover}
+.photo-stack figcaption{font-size:12px;padding-top:6px;color:#d7c39a}
+.photo-stack figure:first-child{grid-column:span 2}
+.photo-stack figure:first-child img{height:190px}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--paper)}
+.facts div{padding:18px 16px;border-right:1px solid var(--line)}
+.facts b{display:block;font-family:"Libre Baskerville",serif;font-size:22px}
+.facts span{font-size:14px;color:#5c564c}
+section.block{padding:68px 0}
+h2{font-size:clamp(32px,4vw,48px);line-height:1.15}
+.sec-head{margin-bottom:22px}
+.tabs{display:flex;gap:0;border-bottom:1px solid var(--green);margin-bottom:0}
+.tab{flex:1;background:transparent;border:0;border-bottom:3px solid transparent;padding:14px 10px;font:700 15px Karla,sans-serif;cursor:pointer;color:#5c564c}
+.tab[aria-selected="true"]{color:var(--green);border-bottom-color:var(--brass)}
+.panel{background:var(--paper);border:1px solid var(--line);border-top:0;padding:28px;display:grid;grid-template-columns:1.2fr .8fr;gap:28px}
+.panel ul{columns:2;margin:12px 0 0;padding-left:18px}
+.clients{display:flex;flex-wrap:wrap;gap:8px}
+.clients span{border:1px solid var(--line);padding:6px 10px;background:#fff;font-size:14px}
+.store{display:grid;grid-template-columns:.8fr 1.2fr;gap:32px;align-items:start}
+.hours{background:var(--green);color:#f6f1e6;padding:26px}
+.hours h3{font-size:28px;margin-bottom:8px}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.box{border:1px solid var(--line);background:var(--paper);padding:24px}
+footer.attrib{background:#15171c;color:#c9ced8;padding:18px 0;font:500 13px/1.4 system-ui,sans-serif}
+.mobile-call{display:none}
+@media(max-width:900px){
+ .hero-grid,.panel,.store,.contact-grid,.facts{grid-template-columns:1fr}
+ .facts div{border-right:0;border-bottom:1px solid var(--line)}
+ .panel ul{columns:1}
+ .links a:not(.call){display:none}
+}
+@media(max-width:640px){
+ body{padding-bottom:68px}
+ .mobile-call{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--brass);color:#1a211c;justify-content:center;padding:14px;text-decoration:none;font-weight:700}
+}
+</style>
+</head>
+<body id="top">
+<div class="concept"><span>Botkins Electric & Plumbing · Botkins, OH</span><span class="pills"><span class="byline">Redesign concept by <a href="https://ruslan-belov.github.io/redesign-previews/">Ruslan Belov</a></span><a class="pill pill-li" href="https://www.linkedin.com/in/ruslan-belov-376970420" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>LinkedIn</a><a class="pill" href="https://github.com/ruslan-belov" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>GitHub</a></span></div>
+<header class="site">
+  <div class="wrap navin">
+    <a class="brand" href="#top">Botkins Electric &amp; Plumbing<small>Since 1951 · Botkins, Ohio</small></a>
+    <nav class="links">
+      <a href="#services">Services</a>
+      <a href="#hardware">Hardware</a>
+      <a href="#visit">Visit</a>
+      <a class="call" href="tel:+19376932521">937.693.2521</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Prompt, professional service at an affordable price</div>
+      <h1>Family owned electrical and plumbing, serving since 1951.</h1>
+      <p class="lead">Botkins Electric &amp; Plumbing has strong ties to the community and a reputation for quality, reliability and value — from a large commercial installation with a general contractor to a smaller project for a homeowner.</p>
+      <div class="cta">
+        <a class="btn" href="#services">Browse services</a>
+        <a class="btn light" href="mailto:steve@botkinselectric.com">Email Steve</a>
+      </div>
+    </div>
+    <div class="photo-stack">
+      <figure><img src="img/storefront.jpg" alt="Botkins Electric and Plumbing storefront"><figcaption>103 W. State St., Botkins</figcaption></figure>
+      <figure><img src="img/hardware-aisle.jpg" alt="Hardware store aisle"><figcaption>Hardware store</figcaption></figure>
+      <figure><img src="img/home-exterior.jpg" alt="Residential home exterior"><figcaption>Residential work</figcaption></figure>
+    </div>
+  </div>
+</section>
+<div class="facts"><div class="wrap" style="display:contents">
+  <div><b>1951</b><span>Family owned, serving customers since</span></div>
+  <div><b>#21992</b><span>Ohio license</span></div>
+  <div><b>BBB</b><span>Better Business Bureau member</span></div>
+  <div><b>Licensed</b><span>Insured, state of Ohio</span></div>
+</div></div>
+
+<section class="block" id="services">
+  <div class="wrap">
+    <div class="sec-head"><h2>Three sides of the business</h2><p>Commercial and industrial work, residential electrical and plumbing, and a full-service hardware store.</p></div>
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" aria-selected="true" data-tab="com">Commercial</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="res">Residential</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="hw">Hardware</button>
+    </div>
+    <div class="panel" id="panel"></div>
+  </div>
+</section>
+
+<section class="block" id="hardware" style="padding-top:0">
+  <div class="wrap store">
+    <div class="hours">
+      <h3>Store hours</h3>
+      <p>Monday–Friday 8–5<br>Saturday 8–12</p>
+      <p>103 W. State St.<br>P.O. Box 33<br>Botkins, OH 45306-0033</p>
+      <p>About one mile west of I-75, exit 104, in north central Shelby County.</p>
+      <img src="img/bbb.png" alt="Better Business Bureau member" width="113" height="58" style="background:#fff;padding:6px;margin-top:8px">
+    </div>
+    <div>
+      <h2>After hours, call Steve</h2>
+      <p>If you need something when the store is closed, call Steve Heuker at <a href="tel:+19375386105">937.538.6105</a>.</p>
+      <p>The hardware store carries electrical and plumbing supplies, water heaters, furnace filters, fasteners, hand tools, lawn and garden supplies, painting supplies, and more. Services include key cutting, Rug Doctor rental, and Village Trash and Recycle Bags.</p>
+      <p>Technicians take part in continuing education, safety training and random drug tests.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="visit" style="padding-top:0">
+  <div class="wrap contact-grid">
+    <div class="box">
+      <h2>Contact</h2>
+      <p>Store: <a href="tel:+19376932521">937.693.2521</a><br>Fax: 937.693.3078<br><a href="mailto:steve@botkinselectric.com">steve@botkinselectric.com</a></p>
+      <p>Quotes are free. Call to set up an appointment.</p>
+    </div>
+    <div class="box">
+      <h2>Employment</h2>
+      <p>If you share a commitment to customer satisfaction, quality workmanship and continuing improvement, call 937.693.2521 to discuss employment opportunities.</p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="attrib"><div class="wrap"><span>Redesign concept for Botkins Electric & Plumbing, prepared by Ruslan Belov. Not the live business website.</span><span class="pills"><a class="pill pill-li" href="https://www.linkedin.com/in/ruslan-belov-376970420" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="pill" href="https://github.com/ruslan-belov" target="_blank" rel="noopener noreferrer">GitHub</a></span></div></footer>
+<a class="mobile-call" href="tel:+19376932521">Call 937.693.2521</a>
+<script>
+const panels={
+ com:{h:"Commercial and industrial",p:"Commercial and industrial projects are the majority of the work. Employees are used to those job sites and work to the customer’s specifications, with safety as a priority.",list:["Re-purposing an existing building","New structures","Bids for upcoming projects","Continuing education and safety programs"],side:"<h3>Customers named on the site</h3><div class='clients'><span>Dollar General</span><span>EMI Corp.</span><span>Family Dollar</span><span>Farmer’s Alliance</span><span>Koenig Equipment</span><span>Lacal Equipment</span><span>Only Believe Ministries</span><span>O’Reilly Auto Parts</span><span>Precision Strip</span><span>RRR Tire Center</span><span>White Allen of Dayton</span></div>"},
+ res:{h:"Residential",p:"New construction, upgrades to existing homes, or small repairs. Electricians and plumbers work from an engineer’s blueprint, with contractors, or by explaining newer technology.",list:["New construction and renovations","Electric panels and breakers","Rewiring and GFI outlets","Hot water heaters, gas or electric","On-demand hot water systems","Service calls and troubleshooting","Water main repair and gas service lines","Virtual inspection of pipelines","GPS location of sewer lines","In-line camera and GPS locator"],side:"<h3>Free estimates</h3><p>If you have an upcoming project, call 937.693.2521 to set up an appointment.</p>"},
+ hw:{h:"Hardware store",p:"A full-service hardware store for residential, agricultural and commercial use. Staff help find the right products, and new items are added to the shelves.",list:["Electrical and plumbing supplies","Water heaters and furnace filters","Fasteners, hand tools, dowel rods","Tarps, bungee cords, tie downs","Hose repair kits and batteries","Silicone sealers and caulk","Painting supplies","Key cutting","Rug Doctor rental","Village Trash and Recycle Bags"],side:"<h3>Visit</h3><p>Monday–Friday 8–5, Saturday 8–12, at 103 W. State St.</p>"}
+};
+function show(k){
+  const d=panels[k];
+  document.getElementById("panel").innerHTML="<div><h3>"+d.h+"</h3><p>"+d.p+"</p><ul>"+d.list.map(x=>"<li>"+x+"</li>").join("")+"</ul></div><div>"+d.side+"</div>";
+}
+document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>{
+  document.querySelectorAll(".tab").forEach(x=>x.setAttribute("aria-selected","false"));
+  b.setAttribute("aria-selected","true");
+  show(b.dataset.tab);
+}));
+show("com");
+</script>
+</body>
+</html>

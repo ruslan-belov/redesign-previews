@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>After Image Detailing — Detailing & Plasti Dipping, South Florida</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;-webkit-font-smoothing:antialiased}img{max-width:100%;display:block}a{color:inherit}
+.concept{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 20px;font:500 12px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;background:#15171c;color:#c9ced8}
+.concept a{color:#fff}
+.pills{display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);color:#fff!important;text-decoration:none;font:600 12px/1 system-ui,sans-serif;transition:background .15s,transform .15s}
+.pill:hover{background:rgba(255,255,255,.18);transform:translateY(-1px)}
+.pill svg{width:14px;height:14px}
+.pill-li{background:#0a66c2;border-color:#0a66c2}
+.pill-li:hover{background:#08529c}
+.attrib .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+@media(max-width:640px){.wrap{width:calc(100% - 32px)}.concept{padding:8px 16px}.byline{display:none}}
+
+:root{--bg:#101114;--panel:#181a1f;--text:#f4f1ea;--muted:#b7b1a6;--red:#e23b3b;--line:#2c2f36}
+body{background:var(--bg);color:var(--text);font-family:Outfit,system-ui,sans-serif;font-weight:300;line-height:1.6}
+h1,h2,h3{font-family:Italiana,serif;font-weight:400;margin:0;letter-spacing:.01em}
+.site{border-bottom:1px solid var(--line)}
+.navin{display:flex;justify-content:space-between;align-items:center;padding:16px 0;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{height:46px;width:auto;background:#fff}
+.links{display:flex;gap:20px;align-items:center}
+.links a{text-decoration:none;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.links .book{color:var(--text);border:1px solid var(--red);padding:8px 14px;border-radius:999px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:72px 0 40px}
+.eyebrow{color:var(--red);letter-spacing:.22em;text-transform:uppercase;font-size:12px;font-weight:500}
+h1{font-size:clamp(48px,7vw,92px);line-height:.95;margin:12px 0 18px}
+.lead{color:var(--muted);font-size:18px;max-width:38em}
+.hero-card{background:var(--panel);border:1px solid var(--line);padding:18px}
+.hero-card img{width:100%;height:340px;object-fit:contain;background:#0b0c0e}
+.hero-card p{margin:12px 0 0;color:var(--muted);font-size:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--red);color:#fff;text-decoration:none;padding:13px 18px;border-radius:999px;font-weight:500;border:0;cursor:pointer;font-family:inherit}
+.btn.ghost{background:transparent;border:1px solid #4a4e57;color:var(--text)}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+section.block{padding:64px 0}
+.sec-head{display:flex;justify-content:space-between;gap:20px;align-items:end;margin-bottom:24px}
+h2{font-size:clamp(36px,4.5vw,60px);line-height:1}
+.sec-head p{margin:0;color:var(--muted);max-width:38ch}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.tab{background:transparent;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:9px 16px;cursor:pointer;font:500 14px Outfit,sans-serif}
+.tab[aria-selected="true"]{background:var(--text);color:#111;border-color:var(--text)}
+.packs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.pack{background:var(--panel);border:1px solid var(--line);padding:18px;display:flex;flex-direction:column}
+.pack.hot{border-color:var(--red)}
+.pack h3{font-size:32px}
+.price{color:var(--red);font-weight:500;margin:6px 0 10px}
+.pack ul{margin:0;padding-left:18px;color:var(--muted);font-size:14px}
+.pack .tag{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.split{display:grid;grid-template-columns:.9fr 1.1fr;gap:36px;align-items:center}
+.dip-photos{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.dip-photos img{width:100%;height:220px;object-fit:cover;background:#fff}
+.dip-photos img:first-child{grid-column:span 2;height:260px;object-fit:contain}
+.prices{width:100%;border-collapse:collapse;margin-top:12px}
+.prices td{border-bottom:1px solid var(--line);padding:8px 0;color:var(--muted)}
+.prices td:last-child{text-align:right;color:var(--text)}
+.faq details{border-top:1px solid var(--line);padding:14px 0}
+.faq summary{cursor:pointer;font-weight:500;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--red);font-size:22px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq p{color:var(--muted);margin:8px 0 0}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.quote{border-left:2px solid var(--red);padding-left:18px;font-family:Italiana,serif;font-size:28px;line-height:1.25;margin:0}
+.contact{background:var(--panel);border:1px solid var(--line);padding:32px;display:grid;grid-template-columns:1.2fr .8fr;gap:20px}
+footer.attrib{background:#0b0c0e;color:#c9ced8;padding:18px 0;font:500 13px/1.4 system-ui,sans-serif;margin-top:40px}
+.mobile-call{display:none}
+@media(max-width:980px){
+ .hero,.split,.about,.contact{grid-template-columns:1fr}
+ .packs{grid-template-columns:1fr 1fr}
+ .links a:not(.book){display:none}
+}
+@media(max-width:640px){
+ .packs{grid-template-columns:1fr}
+ body{padding-bottom:72px}
+ .mobile-call{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;background:var(--red);color:#fff;justify-content:center;padding:13px;border-radius:999px;text-decoration:none;font-weight:500}
+}
+</style>
+</head>
+<body id="top">
+<div class="concept"><span>After Image Detailing · Miami & Hollywood, FL</span><span class="pills"><span class="byline">Redesign concept by <a href="https://ruslan-belov.github.io/redesign-previews/">Ruslan Belov</a></span><a class="pill pill-li" href="https://www.linkedin.com/in/ruslan-belov-376970420" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>LinkedIn</a><a class="pill" href="https://github.com/ruslan-belov" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>GitHub</a></span></div>
+<header class="site">
+  <div class="wrap navin">
+    <a class="brand" href="#top"><img src="img/logo.jpg" alt="After Image Detailing logo" width="571" height="380"></a>
+    <nav class="links">
+      <a href="#packages">Packages</a>
+      <a href="#dip">Plasti Dip</a>
+      <a href="#faq">FAQ</a>
+      <a class="book" href="mailto:afterimagedetailing@gmail.com">Email to book</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="wrap hero">
+  <div>
+    <div class="eyebrow">Detailing and Plasti Dipping of South Florida</div>
+    <h1>Better than new,<br>protected for longer.</h1>
+    <p class="lead">After Image is an independently owned and operated auto detailing service. Full detailing, à la carte work and Plasti Dip for the South Florida area — from daily drivers to trailer queens and race cars.</p>
+    <div class="cta">
+      <a class="btn" href="#packages">See package prices</a>
+      <a class="btn ghost" href="mailto:afterimagedetailing@gmail.com">Email After Image</a>
+    </div>
+  </div>
+  <div class="hero-card">
+    <img src="img/dip-cans.jpg" alt="Plasti Dip colors offered by After Image Detailing">
+    <p>Plasti Dip changes color without permanently altering the paint, and peels off when you want the original finish back.</p>
+  </div>
+</section>
+
+<section class="block" id="packages">
+  <div class="wrap">
+    <div class="sec-head"><h2>Packages</h2><p>Starting prices from the current detailing menu. Final charges depend on the vehicle’s condition at inspection.</p></div>
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" aria-selected="true" data-tab="cars">Vehicles</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="bikes">Motorcycles</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="boats">Boats &amp; RVs</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="extra">Add-ons</button>
+    </div>
+    <div class="packs" id="packs"></div>
+  </div>
+</section>
+
+<section class="block" id="dip" style="padding-top:10px">
+  <div class="wrap split">
+    <div class="dip-photos">
+      <img src="img/dip-colors.jpg" alt="Assorted Plasti Dip spray colors">
+      <img src="img/dip-gallon.jpg" alt="Plasti Dip gallon can">
+      <img src="img/logo.jpg" alt="After Image Detailing mark">
+    </div>
+    <div>
+      <div class="eyebrow">Plasti Dipping</div>
+      <h2>A new color that peels off.</h2>
+      <p class="lead">Plasti Dip is a rubberized coating sprayed over the car. It peels clean, unlike vinyl, and leaves no residue. With proper care a dip can last up to 3+ years. Starting prices below are for basic colors, plus tax.</p>
+      <table class="prices">
+        <tr><td>Subcompact car</td><td>from $500</td></tr>
+        <tr><td>Compact car</td><td>from $550</td></tr>
+        <tr><td>Midsized 2dr / 4dr</td><td>from $625 / $655</td></tr>
+        <tr><td>Full-sized sedan</td><td>from $725</td></tr>
+        <tr><td>SUVs</td><td>$725 – $1,200</td></tr>
+        <tr><td>Wheels (all 4)</td><td>$125</td></tr>
+        <tr><td>Bug bra</td><td>$80 / $140</td></tr>
+      </table>
+      <p class="lead" style="font-size:15px">Base colors include black, white, gunmetal gray, red, light blue and yellow. Blaze, camo, metalizer and pearl finishes are also listed. For a dip quote, email a picture of the vehicle and the color you want.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="about">
+  <div class="wrap about">
+    <p class="quote">The goal is to make your vehicle look better than new while protecting it for longer.</p>
+    <div>
+      <h2>Home-based, by appointment</h2>
+      <p class="lead">After Image is operated out of a home in the Miami area and a location in Hollywood, FL. Each vehicle gets undivided attention. Vehicles are scheduled for weekends and must be booked in advance. Drop-off for a new customer takes about 15–20 minutes, to go over the vehicle and finalize the quote.</p>
+      <p class="lead">Major credit cards are accepted: Visa, MasterCard, American Express and Discover, plus cash.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="faq">
+  <div class="wrap">
+    <div class="sec-head"><h2>Questions</h2><p>Answers taken from the After Image FAQ.</p></div>
+    <div class="faq">
+      <details open><summary>How long does a custom detail take?</summary><p>A custom detail can take 2–14 hours, depending on the services required. Vehicles in poor condition may need more time.</p></details>
+      <details><summary>What is the 2-bucket wash method?</summary><p>A separate rinse bucket and wash bucket with grit guards keep the mitt from putting grit back onto the paint, so washing does not add swirls.</p></details>
+      <details><summary>Does Plasti Dip really peel off?</summary><p>Yes. A minimum of 4–5 coats is suggested for durability and so it peels off in large pieces. Wheels can be dipped in 2–3 hours, and a car’s color can be changed in as short as one day, depending on the car.</p></details>
+      <details><summary>Can all headlights be restored?</summary><p>About 85% of automotive headlights can be restored. If the headlight is cracked or hazed from the inside out, it should be replaced.</p></details>
+      <details><summary>Can detailing help me sell my car?</summary><p>If you are thinking of selling, a detail can help the car show in the condition dealers aim for. The Silver or Gold packages are suggested for that.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="contact">
+  <div class="wrap contact">
+    <div>
+      <h2>Book a weekend slot</h2>
+      <p class="lead">Call or email to ask questions, inquire about services and schedule. For Plasti Dip quotes, email a picture of the vehicle, wheels or item and a short description of the color.</p>
+    </div>
+    <div>
+      <p><a href="mailto:afterimagedetailing@gmail.com">afterimagedetailing@gmail.com</a></p>
+      <p>Miami area &amp; Hollywood, Florida</p>
+      <a class="btn" href="mailto:afterimagedetailing@gmail.com">Email After Image</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="attrib"><div class="wrap"><span>Redesign concept for After Image Detailing, prepared by Ruslan Belov. Not the live business website.</span><span class="pills"><a class="pill pill-li" href="https://www.linkedin.com/in/ruslan-belov-376970420" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="pill" href="https://github.com/ruslan-belov" target="_blank" rel="noopener noreferrer">GitHub</a></span></div></footer>
+<a class="mobile-call" href="mailto:afterimagedetailing@gmail.com">Email to book</a>
+<script>
+const data={
+ cars:[
+  {t:"Bronze",p:"From $45 · $55 SUV",d:["2-bucket exterior wash","Spray wax","Rims and tires washed and dressed","Windows inside and out","Interior quick vacuum and wipe down"],n:"Maintenance wash"},
+  {t:"Silver",p:"From $100 · $135 SUV",d:["2-step paint decontamination","Wax or sealant","Interior thoroughly vacuumed","Spot cleaning of floor mats","Headliner wiped down"],n:"Most popular",hot:true},
+  {t:"Gold",p:"From $300 · $350 SUV",d:["Everything in Silver","Pre-soak","1-step polish / paint correction","Chrome and metal polished","Interior and seats protected with UV protectant"],n:"Light to moderate swirls"},
+  {t:"Show Car",p:"From $60/hr · $70/hr SUV",d:["Everything in Gold","Carpet, mats and seats shampooed","3–4 step compound and polish","Wheels removed","Undercarriage and engine cleaned"],n:"Inspected before quote"}
+ ],
+ bikes:[
+  {t:"Wash",p:"From $25",d:["2-bucket wash","Chrome and metals wiped down, not polished"],n:"Well maintained bike"},
+  {t:"Silver",p:"From $65",d:["2-step paint decontamination","Wax or sealant","Rims and tires cleaned","Leather or vinyl cleaned and protected"],n:"Motorcycle"},
+  {t:"Detail",p:"From $125",d:["Everything in Silver","1-step paint correction","Deep cleaning of the engine area","Premium sealant and leather care"],n:"Most popular · neglected bikes",hot:true},
+  {t:"Show Bike",p:"From $40/hr",d:["3–4 step paint correction","Premium protective coating","Optional Opti-Coat Pro or CQuartz"],n:"Inspected before quote"}
+ ],
+ boats:[
+  {t:"Boat exterior",p:"$12 / ft",d:["Exterior wash and wax"],n:"Boat"},
+  {t:"Boat interior",p:"$12 / ft",d:["Interior only"],n:"Boat"},
+  {t:"Boat both",p:"$20 / ft",d:["Interior and exterior"],n:"Boat",hot:true},
+  {t:"RV",p:"$15–$25 / ft",d:["Exterior wash and wax $15/ft","Interior only $15/ft","Interior and exterior $25/ft","Compounding for oxidation is extra"],n:"RV"}
+ ],
+ extra:[
+  {t:"Interior",p:"From $60 · $80 SUV",d:["Panels cleaned and treated","Seats wiped and treated","Full interior and trunk vacuum","Spot cleaning and shampooing"],n:"Add-on"},
+  {t:"Engine",p:"From $25",d:["Engine degreased and cleaned","Plastics dressed","Metal repolished and sealed","Underside of hood cleaned"],n:"Add-on"},
+  {t:"Wheels",p:"From $65 · $80 for 19 inch+",d:["Wheel and wheel well package"],n:"Add-on"},
+  {t:"Headlights",p:"From $50 / set",d:["Headlight restoration","Glass package from $35"],n:"Add-on"}
+ ]
+};
+const packs=document.getElementById("packs");
+function show(key){
+  packs.innerHTML=data[key].map(p=>'<article class="pack'+(p.hot?' hot':'')+'"><div class="tag">'+p.n+'</div><h3>'+p.t+'</h3><div class="price">'+p.p+'</div><ul>'+p.d.map(x=>'<li>'+x+'</li>').join('')+'</ul></article>').join('');
+}
+document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>{
+  document.querySelectorAll(".tab").forEach(x=>x.setAttribute("aria-selected","false"));
+  b.setAttribute("aria-selected","true");
+  show(b.dataset.tab);
+}));
+show("cars");
+</script>
+</body>
+</html>
