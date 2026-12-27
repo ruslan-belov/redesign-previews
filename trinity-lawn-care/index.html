@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trinity Lawn Care — Weekly Mowing &amp; Lawn Care in Louisville, KY</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--grass:#1f6b3a;--grass2:#2f8a4c;--deep:#143d24;--cream:#f7f3e8;--paper:#fffdf7;--stripe:#e7f0df;--ink:#1c2a20;--muted:#5c6b60;--line:#d9e2d2;--gold:#c4a15a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font-family:"Nunito Sans",system-ui,sans-serif;font-size:17px;line-height:1.6;background:repeating-linear-gradient(90deg,var(--cream) 0 72px,var(--stripe) 72px 144px)}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1140px,100% - 40px);margin-inline:auto}
+.concept{display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:space-between;align-items:center;padding:8px 20px;background:var(--deep);color:#e7f0df;font-size:12.5px}
+.concept a{color:#f0d79a}
+.pills{display:inline-flex;flex-wrap:wrap;gap:8px;align-items:center}
+.pill{display:inline-flex;padding:3px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.35);color:#fff!important;text-decoration:none;font-size:12px;font-weight:700}
+.pill-li{background:#0a66c2;border-color:#0a66c2}
+header{background:rgba(255,253,247,.92);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:12}
+.navin{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:74px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{width:36px;height:40px;object-fit:contain}
+.brand b{font-family:"Libre Baskerville",serif;font-size:20px;letter-spacing:.01em}
+.brand small{display:block;font-family:"Nunito Sans",sans-serif;font-size:12px;color:var(--muted);font-weight:600}
+nav{display:flex;gap:20px;align-items:center}
+nav a{text-decoration:none;font-weight:700;font-size:15px}
+.navcta{background:var(--grass);color:#fff!important;padding:9px 14px;border-radius:8px}
+.hero{padding:56px 0 30px}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:36px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:28px;overflow:hidden;box-shadow:0 20px 50px rgba(20,61,36,.08)}
+.hero-copy{padding:48px 12px 48px 46px}
+.kicker{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--grass);font-weight:800}
+h1{font-family:"Libre Baskerville",serif;font-weight:400;font-size:clamp(36px,4.8vw,62px);line-height:1.08;margin:12px 0 16px;color:var(--deep)}
+h1 em{font-style:italic;color:var(--grass)}
+.lead{font-size:18px;color:#3d4d42;max-width:500px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 18px;border-radius:8px;text-decoration:none;font-weight:800;border:1px solid transparent}
+.btn-g{background:var(--grass);color:#fff}
+.btn-o{border-color:var(--grass);color:var(--deep)}
+.hero-photo{position:relative;min-height:460px}
+.hero-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-photo .chip{position:absolute;left:18px;bottom:18px;background:var(--paper);padding:10px 14px;border-radius:10px;font-weight:800;font-size:14px}
+section{padding:70px 0}
+h2{font-family:"Libre Baskerville",serif;font-weight:400;font-size:clamp(30px,3.6vw,46px);line-height:1.12;margin:8px 0 12px;color:var(--deep)}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:36px}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:24px}
+.svc{background:var(--cream);border:1px solid var(--line);border-radius:14px;padding:16px 16px 14px}
+.svc b{display:block;font-size:17px}
+.svc span{color:var(--muted);font-size:14.5px}
+.builder{display:grid;grid-template-columns:1fr .9fr;gap:22px;margin-top:26px}
+.choices{display:grid;gap:8px}
+.choice{display:flex;gap:12px;align-items:flex-start;padding:13px 14px;border:1px solid var(--line);border-radius:12px;background:#fff;cursor:pointer}
+.choice input{margin-top:4px;width:18px;height:18px;accent-color:var(--grass)}
+.ticket{background:var(--deep);color:#f4f7ef;border-radius:18px;padding:24px}
+.ticket h3{font-family:"Libre Baskerville",serif;font-weight:400;margin:0 0 8px;font-size:26px}
+.ticket ul{margin:0 0 14px;padding-left:18px;min-height:70px}
+.ticket .note{font-size:14px;color:#d5e4d0}
+.ticket label{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin:10px 0 6px;color:#f0d79a;font-weight:800}
+.ticket input,.ticket textarea{width:100%;border:0;border-radius:8px;padding:10px 12px;font:inherit}
+.ticket .btn{width:100%;margin-top:14px;background:#f0d79a;color:var(--deep)}
+.priceband{display:grid;grid-template-columns:.8fr 1.2fr;gap:28px;align-items:center}
+.pricebox{background:var(--grass);color:#fff;border-radius:22px;padding:32px}
+.pricebox .big{font-family:"Libre Baskerville",serif;font-size:64px;line-height:1}
+.pricebox p{margin:8px 0 0}
+.gallery{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:220px 220px;gap:12px;margin-top:24px}
+.gallery img{width:100%;height:100%;object-fit:cover;border-radius:16px}
+.g1{grid-row:span 2}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.policies details{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:2px 16px;margin-top:10px}
+.policies summary{cursor:pointer;font-weight:800;padding:12px 0}
+.policies p{margin:0 0 14px;color:#3d4d42}
+.contact .panel{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
+footer{padding:22px 0 30px;font-size:13px;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center;background:var(--paper);border-radius:14px;padding:14px 16px}
+footer .pill{border-color:#c9d6c4;color:var(--deep)!important}
+footer .pill-li{color:#fff!important}
+@media (max-width:900px){
+  .hero .wrap,.builder,.priceband,.about,.contact .panel{grid-template-columns:1fr}
+  .hero-copy{padding:32px 24px 8px}
+  .hero-photo{min-height:280px}
+  .hero-photo img{position:relative}
+  .services{grid-template-columns:1fr 1fr}
+  .gallery{grid-template-columns:1fr 1fr;grid-template-rows:none}
+  .gallery img{height:180px}
+  .g1{grid-row:auto;grid-column:span 2}
+  .g1 img{height:240px}
+  nav a:not(.navcta){display:none}
+}
+@media (max-width:560px){.services{grid-template-columns:1fr}.brand b{font-size:17px}.navcta{white-space:nowrap;padding:8px 10px;font-size:13px}.brand img{width:30px;height:34px}}
+</style>
+</head>
+<body id="top">
+<div class="concept"><span>Trinity Lawn Care · Louisville, KY</span><span class="pills"><span>Redesign concept by <a href="https://ruslan-belov.github.io/redesign-previews/">Ruslan Belov</a></span><a class="pill pill-li" href="https://www.linkedin.com/in/ruslan-belov-376970420" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="pill" href="https://github.com/ruslan-belov" target="_blank" rel="noopener noreferrer">GitHub</a></span></div>
+<header>
+  <div class="wrap navin">
+    <a class="brand" href="#top"><img src="img/logo.png" alt="Trinity Lawn Care logo" width="93" height="100"><span><b>Trinity Lawn Care</b><small>Proudly serving Louisville since 2018</small></span></a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#estimate">Estimate</a>
+      <a href="#prices">Prices</a>
+      <a href="#about">About</a>
+      <a class="navcta" href="tel:+15028216083">502-821-6083</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <div class="kicker">Louisville, Kentucky · Since 2018</div>
+      <h1>Caring for your lawn, <em>so you can care for other things.</em></h1>
+      <p class="lead">A fully insured local Christian company seeking to brighten lives one lawn at a time. Over 100 five-star Google reviews and counting.</p>
+      <div class="cta">
+        <a class="btn btn-g" href="#estimate">Request a free estimate</a>
+        <a class="btn btn-o" href="tel:+15028216083">Call or text 502-821-6083</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <img src="img/stripes-house.jpg" alt="Freshly mowed lawn with stripes in front of a Louisville home" width="1067" height="800">
+      <div class="chip">“Caring, one lawn at a time.”</div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap panel">
+    <div class="kicker">Services</div>
+    <h2>More than mowing</h2>
+    <p>Weekly lawn mowing, landscaping, mulching, shrub trimming, leaf clean ups, edging, debris haul away, fence clearing, bed maintenance, lower limb pruning, shrub and bush tear out, and weeding. Depending on what you need, they may be able to do more — just ask.</p>
+    <div class="services">
+      <div class="svc"><b>Weekly lawn mowing</b><span>Scheduled lawn service through the season.</span></div>
+      <div class="svc"><b>Landscape projects</b><span>Landscaping and mulching.</span></div>
+      <div class="svc"><b>Hedge &amp; shrub trimming</b><span>Shrub trimming and bed maintenance.</span></div>
+      <div class="svc"><b>Brush clearing</b><span>Brush clearing, fence clearing and haul away.</span></div>
+      <div class="svc"><b>Leaf clean up</b><span>Weekly, every two weeks, or one time.</span></div>
+      <div class="svc"><b>Edging &amp; weeding</b><span>Edging, weeding and debris haul away.</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="estimate" style="padding-top:0">
+  <div class="wrap panel">
+    <div class="kicker">Free estimate</div>
+    <h2>What do you need?</h2>
+    <p>Choose the services from Trinity’s own estimate form. This builds a text or email you can send — it does not submit anything by itself.</p>
+    <div class="builder">
+      <div class="choices" id="choices"></div>
+      <div class="ticket">
+        <h3>Estimate request</h3>
+        <ul id="picked"><li>No services selected yet.</li></ul>
+        <label for="addr">Address, city, state, zip</label>
+        <input id="addr" type="text" placeholder="Louisville, KY">
+        <p class="note">They use this information to create a more accurate quote. They will not annoy you with pointless emails, and they contact you once you accept an estimate.</p>
+        <a class="btn" id="smsBtn" href="sms:+15028216083">Text this request</a>
+        <a class="btn" id="mailBtn" href="mailto:trinitylawncarelouisville@gmail.com" style="background:transparent;color:#f4f7ef;border:1px solid rgba(255,255,255,.35);margin-top:8px">Email this request</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="prices" style="padding-top:0">
+  <div class="wrap priceband">
+    <div class="pricebox">
+      <div class="kicker" style="color:#f0d79a">Lawn service prices</div>
+      <div class="big">$48</div>
+      <p>Weekly mowing prices start at $48.00 per service, plus an additional 6% sales tax.</p>
+    </div>
+    <div class="panel">
+      <h2>Every Louisville lawn is unique</h2>
+      <p>Prices vary based on the distinctness of each lot. Trinity shares the minimum price because they know the value they bring.</p>
+      <p><em>“We may be beaten on price, but we will NOT be beaten on service!!”</em></p>
+    </div>
+  </div>
+</section>
+
+<section id="pictures" style="padding-top:0">
+  <div class="wrap">
+    <div class="kicker">Snap shots of TLC</div>
+    <h2>Lawns they care for</h2>
+    <div class="gallery">
+      <img class="g1" src="img/stripes-long.jpg" alt="Long striped lawn beside a sidewalk" loading="lazy">
+      <img src="img/front-yard.jpg" alt="Front yard with trimmed shrubs" loading="lazy">
+      <img src="img/hedge.jpg" alt="Trimmed hedge along a driveway" loading="lazy">
+      <img src="img/stripes-walk.jpg" alt="Mowing stripes along a walkway" loading="lazy">
+      <img src="img/mower.jpg" alt="Lawn mower on a residential lawn" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about">
+    <div class="panel">
+      <div class="kicker">About</div>
+      <h2>Caring for properties is a way to care for others</h2>
+      <p>Trinity Lawn Care is a Christian company whose aim is to provide top quality lawn and landscape services to folks in the Louisville area. Since 2018, they have taken this call to care for their neighbor seriously, with competent, professional, dependable crew members.</p>
+      <p><em>From our family to yours, God bless you.</em></p>
+    </div>
+    <div class="panel policies">
+      <div class="kicker">Policies</div>
+      <h2>Clear expectations</h2>
+      <details open><summary>Billing and payment</summary><p>They use a card-on-file payment system through Stripe. Once the property is serviced on the given day of the week, the card is charged.</p></details>
+      <details><summary>Tall grass policy</summary><p>When grass grows too tall, the lawn may need to be double or even triple mowed. Prices for double cuts are at least 50% more than the standard price per cut. They communicate this before servicing the property.</p></details>
+      <details><summary>Mowing schedule</summary><p>They strive to service lawns on the same day each week. If conditions do not permit safe mowing or risk damage to the property, service is delayed and resumes when conditions improve.</p></details>
+      <details><summary>Initial service</summary><p>The initial service is mowed at the quoted price. If a later price change is needed because of extended time on site, they communicate it first. If the customer does not approve, they agree to part ways and can refer another business.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact" style="padding-top:0">
+  <div class="wrap panel">
+    <div>
+      <div class="kicker">Contact</div>
+      <h2>Call or text Trinity Lawn Care</h2>
+      <p>Proudly serving Louisville since 2018.</p>
+      <div class="cta">
+        <a class="btn btn-g" href="tel:+15028216083">502-821-6083</a>
+        <a class="btn btn-o" href="mailto:trinitylawncarelouisville@gmail.com">Email Trinity</a>
+      </div>
+    </div>
+    <div>
+      <p><b>Call or text:</b> <a href="tel:+15028216083">502-821-6083</a></p>
+      <p><b>Email:</b> <a href="mailto:trinitylawncarelouisville@gmail.com">trinitylawncarelouisville@gmail.com</a></p>
+      <p><b>Area:</b> Louisville, Kentucky</p>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>Redesign concept for Trinity Lawn Care, prepared by Ruslan Belov. Not the live business website.</span><span class="pills"><a class="pill pill-li" href="https://www.linkedin.com/in/ruslan-belov-376970420" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="pill" href="https://github.com/ruslan-belov" target="_blank" rel="noopener noreferrer">GitHub</a></span></div></footer>
+<script>
+const opts=["Weekly Lawn Mowing Services","Landscape Project","Hedge/Shrub Trimming","Brush Clearing Project","Leaf Clean Up (every week)","Leaf Clean Up (every two weeks)","Leaf Clean Up (one time cleaning)"];
+const box=document.getElementById('choices');
+opts.forEach(o=>{
+  const l=document.createElement('label'); l.className='choice';
+  l.innerHTML='<input type="checkbox" value="'+o+'"><span>'+o+'</span>';
+  box.appendChild(l);
+});
+function update(){
+  const picked=[...box.querySelectorAll('input:checked')].map(i=>i.value);
+  document.getElementById('picked').innerHTML=picked.length?picked.map(s=>'<li>'+s+'</li>').join(''):'<li>No services selected yet.</li>';
+  const addr=document.getElementById('addr').value.trim();
+  const msg='Hi Trinity Lawn Care, I would like a free estimate for: '+(picked.length?picked.join(', '):'(please advise)')+(addr?'. Address: '+addr:'');
+  document.getElementById('smsBtn').href='sms:+15028216083?body='+encodeURIComponent(msg);
+  document.getElementById('mailBtn').href='mailto:trinitylawncarelouisville@gmail.com?subject='+encodeURIComponent('Free estimate request')+'&body='+encodeURIComponent(msg);
+}
+box.addEventListener('change',update);
+document.getElementById('addr').addEventListener('input',update);
+update();
+</script>
+</body>
+</html>

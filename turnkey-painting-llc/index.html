@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Turnkey Painting, LLC — Residential &amp; Commercial Painting · Newport News, VA</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--plaster:#f3ece3;--paper:#fbf7f2;--ink:#2a2420;--muted:#6d625a;--line:#e2d6c8;--clay:#9c4a32;--clay2:#c46a4a;--umber:#3d2c26;--gold:#b08958}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--plaster);color:var(--ink);font-family:Manrope,system-ui,sans-serif;font-size:16.5px;line-height:1.65}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.concept{display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:space-between;align-items:center;padding:8px 20px;background:var(--umber);color:#f3ece3;font-size:12.5px}
+.concept a{color:#e7c7a4}
+.pills{display:inline-flex;flex-wrap:wrap;gap:8px;align-items:center}
+.pill{display:inline-flex;padding:3px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.35);color:#fff!important;text-decoration:none;font-size:12px;font-weight:700}
+.pill-li{background:#0a66c2;border-color:#0a66c2}
+header{border-bottom:1px solid var(--line);background:rgba(243,236,227,.94);position:sticky;top:0;z-index:12}
+.navin{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:76px}
+.brand{text-decoration:none;font-family:"Cormorant Garamond",serif;font-size:28px;font-weight:600;letter-spacing:.01em}
+.brand span{display:block;font-family:Manrope,sans-serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--clay);font-weight:700}
+nav{display:flex;gap:22px;align-items:center}
+nav a{text-decoration:none;font-size:14.5px;font-weight:600}
+.navcta{border-bottom:1px solid var(--clay);color:var(--clay)}
+.hero{padding:48px 0 20px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:stretch}
+.hero-copy{padding:28px 8px 20px 0;display:flex;flex-direction:column;justify-content:center}
+.kicker{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--clay);font-weight:700}
+h1{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(46px,6.2vw,84px);line-height:.92;margin:14px 0 18px}
+h1 em{font-style:italic;color:var(--clay)}
+.lead{font-size:18px;color:#4e443e;max-width:520px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;text-decoration:none;font-weight:700;border:1px solid transparent;border-radius:2px}
+.btn-clay{background:var(--clay);color:#fff}
+.btn-line{border-color:var(--ink);color:var(--ink)}
+.hero-photos{display:grid;grid-template-columns:1.2fr .8fr;grid-template-rows:1fr 1fr;gap:10px;min-height:520px}
+.hero-photos img{width:100%;height:100%;object-fit:cover}
+.hp1{grid-row:span 2}
+.meta{display:flex;flex-wrap:wrap;gap:18px 28px;margin-top:28px;padding-top:18px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+.meta b{display:block;color:var(--ink);font-family:"Cormorant Garamond",serif;font-size:22px;font-weight:600}
+section{padding:76px 0}
+h2{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(34px,4vw,56px);line-height:1;margin:8px 0 14px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}
+.filter{background:transparent;border:1px solid var(--line);padding:8px 14px;font:inherit;font-weight:600;cursor:pointer;border-radius:999px;color:var(--ink)}
+.filter[aria-pressed="true"]{background:var(--umber);color:#fff;border-color:var(--umber)}
+.projects{display:grid;grid-template-columns:repeat(12,1fr);gap:12px}
+.shot{margin:0;position:relative;overflow:hidden;background:#ddd}
+.shot img{width:100%;height:100%;object-fit:cover;min-height:240px}
+.shot figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 14px 12px;background:linear-gradient(transparent,rgba(42,36,32,.78));color:#fff;font-size:14px}
+.s1{grid-column:span 5}.s2{grid-column:span 7}.s3{grid-column:span 4}.s4{grid-column:span 4}.s5{grid-column:span 4}
+.shot.hide{display:none}
+.svc-layout{display:grid;grid-template-columns:280px 1fr;gap:28px}
+.svc-list{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.svc-list button{text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:14px 4px;font:inherit;font-family:"Cormorant Garamond",serif;font-size:24px;cursor:pointer;color:var(--ink)}
+.svc-list button[aria-selected="true"]{color:var(--clay);padding-left:10px}
+.svc-panel{background:var(--paper);border:1px solid var(--line);padding:36px;min-height:280px}
+.svc-panel h3{font-family:"Cormorant Garamond",serif;font-size:36px;font-weight:500;margin:0 0 12px}
+.svc-panel p{color:#4e443e;font-size:17.5px}
+.owner{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:center}
+.swatches{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.swatch{aspect-ratio:3/4;border-radius:2px;display:flex;align-items:flex-end;padding:12px;color:#fff;font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:700}
+.quote{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(28px,3.4vw,42px);line-height:1.15;margin:0}
+.quote cite{display:block;margin-top:14px;font-family:Manrope,sans-serif;font-style:normal;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--clay)}
+.contactbox{background:var(--umber);color:#f7f1ea;padding:48px;display:grid;grid-template-columns:1.1fr .9fr;gap:30px}
+.contactbox h2{color:#fff}
+.contactbox a{color:#f7f1ea}
+.btn-light{background:#f3ece3;color:var(--umber)}.contactbox a.btn-light{color:var(--umber)}
+footer{padding:24px 0 32px;font-size:13px;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center}
+footer .pill{border-color:#d3c4b4;color:var(--umber)!important}
+footer .pill-li{color:#fff!important}
+@media (max-width:900px){
+  .hero .wrap,.svc-layout,.owner,.contactbox{grid-template-columns:1fr}
+  .hero-photos{min-height:380px}
+  .s1,.s2,.s3,.s4,.s5{grid-column:span 6}
+  nav a:not(.navcta){display:none}
+  .swatches{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:560px){
+  .s1,.s2,.s3,.s4,.s5{grid-column:span 12}
+  .hero-photos{grid-template-columns:1fr 1fr;min-height:300px}
+  .contactbox{padding:28px 20px}
+}
+</style>
+</head>
+<body id="top">
+<div class="concept"><span>Turnkey Painting, LLC · Newport News, VA</span><span class="pills"><span>Redesign concept by <a href="https://ruslan-belov.github.io/redesign-previews/">Ruslan Belov</a></span><a class="pill pill-li" href="https://www.linkedin.com/in/ruslan-belov-376970420" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="pill" href="https://github.com/ruslan-belov" target="_blank" rel="noopener noreferrer">GitHub</a></span></div>
+<header>
+  <div class="wrap navin">
+    <a class="brand" href="#top">Turnkey Painting<span>LLC · Newport News</span></a>
+    <nav>
+      <a href="#projects">Projects</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a class="navcta" href="tel:+17579456592">757-945-6592</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <div class="kicker">Newport News &amp; Hampton Roads, VA</div>
+      <h1>Improving the quality of life through <em>color.</em></h1>
+      <p class="lead">Your painting contractor in Newport News and Hampton Roads. Fully licensed general contractor in Virginia, serving the region since 2017.</p>
+      <div class="cta">
+        <a class="btn btn-clay" href="tel:+17579456592">Request a free estimate</a>
+        <a class="btn btn-line" href="#projects">View projects</a>
+      </div>
+      <div class="meta">
+        <div><b>2017</b>Established</div>
+        <div><b>Woman-owned</b>100% woman and minority owned</div>
+        <div><b>25 years</b>Founder Kim Wright’s painting experience</div>
+      </div>
+    </div>
+    <div class="hero-photos">
+      <img class="hp1" src="img/french-doors.jpg" alt="Interior hallway with French doors and painted trim" width="566" height="800">
+      <img src="img/coffered.jpg" alt="Coffered ceiling and painted interior" loading="lazy">
+      <img src="img/porch.jpg" alt="Exterior porch with white railing and painted trim" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="kicker">Our projects</div>
+    <h2>Work from their project gallery</h2>
+    <p>Filter the photos published on Turnkey Painting’s projects page. Captions use the labels from that page.</p>
+    <div class="filters" id="filters">
+      <button class="filter" data-f="all" aria-pressed="true">All</button>
+      <button class="filter" data-f="interior" aria-pressed="false">Interior</button>
+      <button class="filter" data-f="exterior" aria-pressed="false">Exterior</button>
+    </div>
+    <div class="projects">
+      <figure class="shot s1" data-cat="interior"><img src="img/french-doors.jpg" alt="Interior with French doors" loading="lazy"><figcaption>Interior painting</figcaption></figure>
+      <figure class="shot s2" data-cat="interior"><img src="img/coffered.jpg" alt="Coffered ceiling interior" loading="lazy"><figcaption>Ceilings — texture removed to a smooth finish</figcaption></figure>
+      <figure class="shot s3" data-cat="interior"><img src="img/hall-gold.jpg" alt="Hallway with warm painted walls" loading="lazy"><figcaption>Interior painting</figcaption></figure>
+      <figure class="shot s4" data-cat="interior"><img src="img/hall-trim.jpg" alt="Hallway with white trim and doors" loading="lazy"><figcaption>Repaint</figcaption></figure>
+      <figure class="shot s5" data-cat="exterior"><img src="img/porch.jpg" alt="Exterior porch railing" loading="lazy"><figcaption>Windows and exteriors</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="services" style="padding-top:10px">
+  <div class="wrap">
+    <div class="kicker">Services</div>
+    <h2>Painting, prep, and advice</h2>
+    <div class="svc-layout">
+      <div class="svc-list" role="tablist" aria-label="Painting services" id="svcList"></div>
+      <div class="svc-panel" role="tabpanel">
+        <h3 id="svcTitle"></h3>
+        <p id="svcText"></p>
+        <a class="btn btn-clay" href="mailto:turnkeypaints@gmail.com?subject=Free%20estimate">Request a free estimate</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap owner">
+    <div class="swatches" aria-hidden="true">
+      <div class="swatch" style="background:#9c4a32">Clay</div>
+      <div class="swatch" style="background:#c4a882;color:#2a2420">Plaster</div>
+      <div class="swatch" style="background:#3d2c26">Umber</div>
+      <div class="swatch" style="background:#6e7f6a">Sage</div>
+    </div>
+    <div>
+      <div class="kicker">About the owner, Kim Wright</div>
+      <h2>From ship coating to homes</h2>
+      <p>Turnkey Painting, LLC is a 100% woman and minority owned small business providing residential and commercial painting in Newport News, Virginia. The company was established in 2017 and began operations in 2018.</p>
+      <p>Kim Wright was first introduced to painting in April of 1998 while employed with a contractor in the Newport News Shipyard, where she learned marine painting from beginning to finish and worked in marine painting for 5 years. She then began residential and eventually commercial painting. Her experience covers residential, commercial and marine painting.</p>
+      <blockquote class="quote">“Turnkey is very professional!”<cite>— Cindy Fenner Ballard</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="padding-top:0">
+  <div class="wrap contactbox">
+    <div>
+      <div class="kicker" style="color:#e7c7a4">Contact</div>
+      <h2>Let’s get your painting project started.</h2>
+      <p>Call to schedule residential or commercial painting in Newport News and Hampton Roads.</p>
+      <div class="cta">
+        <a class="btn btn-light" href="tel:+17579456592">757-945-6592</a>
+        <a class="btn btn-line" style="border-color:#f3ece3;color:#f3ece3" href="mailto:turnkeypaints@gmail.com">Email Turnkey</a>
+      </div>
+    </div>
+    <div>
+      <p><b>Phone</b><br><a href="tel:+17579456592">757-945-6592</a></p>
+      <p><b>Email</b><br><a href="mailto:turnkeypaints@gmail.com">turnkeypaints@gmail.com</a></p>
+      <p><b>Address</b><br>654 33rd St, Newport News, VA 23607</p>
+      <p><b>Service areas</b><br>Newport News · Hampton Roads Area</p>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>Redesign concept for Turnkey Painting, LLC, prepared by Ruslan Belov. Not the live business website.</span><span class="pills"><a class="pill pill-li" href="https://www.linkedin.com/in/ruslan-belov-376970420" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="pill" href="https://github.com/ruslan-belov" target="_blank" rel="noopener noreferrer">GitHub</a></span></div></footer>
+<script>
+document.querySelectorAll('.filter').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    document.querySelectorAll('.filter').forEach(b=>b.setAttribute('aria-pressed', b===btn?'true':'false'));
+    const f=btn.dataset.f;
+    document.querySelectorAll('.shot').forEach(s=>s.classList.toggle('hide', f!=='all' && s.dataset.cat!==f));
+  });
+});
+const services=[
+ {t:"Interior and exterior painting",p:"Refresh your space with a fresh coat of paint. Interior and exterior painting helps keep moisture out and prevents mold and mildew buildup, while also serving as a barrier to dirt and allergens."},
+ {t:"Residential painting",p:"Whether it's a bedroom makeover or a two-story home project, Turnkey Painting provides residential painting with an eye for detail. Your home, your vibe."},
+ {t:"Commercial painting",p:"Commercial properties include office buildings, restaurants, warehouses, hotels and others. The team helps business owners save time and improve the appearance of the property."},
+ {t:"New construction painting",p:"New construction painting is done directly on the drywall rather than over an existing paint job. The team paints new builds in Newport News and Hampton Roads."},
+ {t:"Custom color matching",p:"Turnkey partners with top paint suppliers to offer product options that fit each client's painting needs, including custom color matching."},
+ {t:"Drywall repair, staining & more",p:"Also offered: repaints, drywall repair, staining, power washing and advisory consultation. Projects also mention flooring, cabinets, refinished stairs and custom deck painting."}
+];
+const list=document.getElementById('svcList');
+services.forEach((s,i)=>{
+  const b=document.createElement('button');
+  b.type='button'; b.setAttribute('role','tab'); b.textContent=s.t;
+  b.addEventListener('click',()=>show(i));
+  list.appendChild(b);
+});
+function show(i){
+  [...list.children].forEach((b,k)=>b.setAttribute('aria-selected',k===i?'true':'false'));
+  document.getElementById('svcTitle').textContent=services[i].t;
+  document.getElementById('svcText').textContent=services[i].p;
+}
+show(0);
+</script>
+</body>
+</html>

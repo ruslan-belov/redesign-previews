@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Pool Pump Pros — Pool Equipment, Repair &amp; Weekly Service · Rocklin &amp; South Placer</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#06343c;--teal:#0b6b74;--aqua:#1fb6c1;--foam:#e7f6f6;--sand:#f4f7f6;--ink:#10262a;--muted:#4d666b;--line:#d5e4e4;--coral:#ff6b4a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--sand);color:var(--ink);font-family:"DM Sans",system-ui,sans-serif;font-size:16.5px;line-height:1.6}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.concept{display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:space-between;align-items:center;padding:8px 20px;background:#04262c;color:#d5ecec;font-size:12.5px}
+.concept a{color:#8fe3e8}
+.pills{display:inline-flex;flex-wrap:wrap;gap:8px;align-items:center}
+.pill{display:inline-flex;padding:3px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.35);color:#fff!important;text-decoration:none;font-size:12px;font-weight:700}
+.pill-li{background:#0a66c2;border-color:#0a66c2}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:15}
+.navin{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:70px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:20px;letter-spacing:-.02em}
+.drop{width:28px;height:34px;background:linear-gradient(180deg,var(--aqua),var(--teal));border-radius:50% 50% 50% 50% / 62% 62% 38% 38%;transform:rotate(0deg)}
+nav{display:flex;gap:22px;align-items:center}
+nav a{text-decoration:none;font-weight:500;font-size:15px}
+.navcta{background:var(--coral);color:#fff!important;padding:9px 14px;border-radius:999px;font-weight:700!important;white-space:nowrap}
+.hero{background:linear-gradient(160deg,#06343c 0%,#0b5c66 58%,#12808a 100%);color:#f4fbfb;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:70px;background:var(--sand);clip-path:ellipse(70% 100% at 50% 100%)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:68px 0 110px;position:relative;z-index:1}
+.eyebrow{font-family:"Space Grotesk",sans-serif;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#8fe3e8;font-weight:600}
+h1{font-family:"Space Grotesk",sans-serif;font-size:clamp(40px,5.6vw,72px);line-height:.98;letter-spacing:-.04em;margin:14px 0 18px}
+.lead{font-size:18.5px;color:#d7eef0;max-width:540px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 20px;border-radius:999px;text-decoration:none;font-weight:700;border:1px solid transparent}
+.btn-coral{background:var(--coral);color:#fff}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#fff}
+.btn-teal{background:var(--teal);color:#fff}
+.hero-photo{position:relative}
+.hero-photo img{width:100%;aspect-ratio:4/3.2;object-fit:cover;border-radius:28px 28px 80px 28px;border:6px solid rgba(255,255,255,.18)}
+.badge{position:absolute;right:16px;bottom:18px;background:#fff;color:var(--deep);border-radius:16px;padding:12px 14px;font-size:13px;font-weight:700;box-shadow:0 12px 30px rgba(0,0,0,.2)}
+.badge span{display:block;font-weight:500;color:var(--muted)}
+section{padding:78px 0}
+h2{font-family:"Space Grotesk",sans-serif;font-size:clamp(30px,3.8vw,48px);line-height:1.05;letter-spacing:-.03em;margin:8px 0 12px}
+.intro{color:var(--muted);max-width:640px}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
+.plan{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:8px;position:relative}
+.plan.hot{border-color:var(--aqua);box-shadow:0 16px 40px rgba(11,107,116,.12)}
+.plan .tag{position:absolute;top:-12px;right:18px;background:var(--aqua);color:#04343a;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px}
+.plan h3{font-family:"Space Grotesk",sans-serif;margin:0;font-size:24px}
+.price{font-family:"Space Grotesk",sans-serif;font-size:46px;font-weight:700;letter-spacing:-.04em;line-height:1}
+.price small{font-size:15px;font-weight:500;color:var(--muted);letter-spacing:0}
+.plan ul{margin:8px 0 12px;padding:0;list-style:none;flex:1}
+.plan li{padding:7px 0;border-top:1px solid var(--line);font-size:15px}
+.plan li.no{color:#9aadaf;text-decoration:line-through}
+.compare{margin-top:18px;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.compare table{width:100%;border-collapse:collapse;font-size:15px}
+.compare th,.compare td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line)}
+.compare th{background:var(--foam);font-family:"Space Grotesk",sans-serif}
+.compare td.c,.compare th.c{text-align:center}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 16px}
+.tab{border:1px solid var(--line);background:#fff;border-radius:999px;padding:10px 16px;font:inherit;font-weight:700;cursor:pointer}
+.tab[aria-selected="true"]{background:var(--deep);color:#fff;border-color:var(--deep)}
+.equip{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px}
+.equip img{width:100%;max-height:340px;object-fit:contain;background:var(--foam);border-radius:16px}
+.equip h3{font-family:"Space Grotesk",sans-serif;font-size:28px;margin:0 0 8px}
+.jobs{display:grid;grid-template-columns:1.2fr .8fr;gap:16px;margin-top:28px}
+.jobs figure{margin:0;background:#fff;border-radius:20px;overflow:hidden;border:1px solid var(--line)}
+.jobs img{width:100%;height:280px;object-fit:cover}
+.jobs figcaption{padding:14px 16px 16px;font-size:15px;color:#31484c}
+.diag{background:var(--deep);color:#eef8f8}
+.diag h2{color:#fff}
+.diag .intro{color:#c5e4e6}
+.symptoms{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:24px 0 16px}
+.sym{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);color:#fff;border-radius:16px;padding:16px 14px;text-align:left;font:inherit;cursor:pointer}
+.sym[aria-pressed="true"]{background:#fff;color:var(--deep);border-color:#fff}
+.sym b{display:block;font-family:"Space Grotesk",sans-serif;font-size:17px;margin-bottom:4px}
+.sym span{font-size:13.5px;opacity:.85}
+.answer{background:#fff;color:var(--ink);border-radius:18px;padding:22px 24px;min-height:120px}
+.answer h3{margin:0 0 8px;font-family:"Space Grotesk",sans-serif}
+.answer p{margin:0;color:#31484c}
+.brands{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.brands span{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;font-size:14px;font-weight:700}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:4px 18px;margin-top:10px}
+.faq summary{cursor:pointer;font-weight:700;padding:12px 0;font-family:"Space Grotesk",sans-serif}
+.faq details p{margin:0 0 14px;color:#31484c}
+.contact{padding-top:0}
+.contactbox{background:linear-gradient(135deg,#0b6b74,#0e8a90);color:#fff;border-radius:28px;padding:42px;display:grid;grid-template-columns:1.1fr .9fr;gap:30px}
+.contactbox h2{color:#fff}
+.cinfo{background:rgba(255,255,255,.1);border-radius:18px;padding:22px}
+.cinfo p{margin:0 0 10px}
+footer{padding:24px 0 32px;font-size:13px;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center}
+footer .pill{border-color:#b7cccc;color:var(--deep)!important}
+footer .pill-li{color:#fff!important;border-color:#0a66c2}
+@media (max-width:900px){
+  .hero .wrap,.equip,.jobs,.contactbox{grid-template-columns:1fr}
+  .plans{grid-template-columns:1fr}
+  .symptoms{grid-template-columns:1fr 1fr}
+  nav a:not(.navcta){display:none}
+  .compare{overflow-x:auto}
+  .hero .wrap{padding-top:46px}
+}
+@media (max-width:560px){
+  .brand{font-size:17px}
+  .navcta{padding:8px 12px;font-size:13px}
+
+  .symptoms{grid-template-columns:1fr}
+  .contactbox{padding:26px 20px}
+}
+</style>
+</head>
+<body id="top">
+<div class="concept"><span>The Pool Pump Pros · Rocklin, CA</span><span class="pills"><span>Redesign concept by <a href="https://ruslan-belov.github.io/redesign-previews/">Ruslan Belov</a></span><a class="pill pill-li" href="https://www.linkedin.com/in/ruslan-belov-376970420" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="pill" href="https://github.com/ruslan-belov" target="_blank" rel="noopener noreferrer">GitHub</a></span></div>
+<header>
+  <div class="wrap navin">
+    <a class="brand" href="#top"><span class="drop" aria-hidden="true"></span>The Pool Pump Pros</a>
+    <nav>
+      <a href="#service">Weekly service</a>
+      <a href="#equipment">Equipment</a>
+      <a href="#diagnose">Pump problems</a>
+      <a href="#faq">FAQ</a>
+      <a class="navcta" href="tel:+19162926525">(916) 292-6525</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Expert pool service and repair · South Placer &amp; Sacramento</div>
+      <h1>Your go-to pool specialists.</h1>
+      <p class="lead">Weekly pool service for inground pools and spas, plus professional advice and excellent pricing on new pool equipment and repairs. Mobile business — we come to you.</p>
+      <div class="cta">
+        <a class="btn btn-coral" href="tel:+19162926525">Call or text (916) 292-6525</a>
+        <a class="btn btn-ghost" href="sms:+19162926525">Text photos of your system</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <img src="img/poolside.jpg" alt="Backyard swimming pool with clear blue water" width="1600" height="1067">
+      <div class="badge">CA License #1010415<span>6 days a week · 7am to 7pm</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="service">
+  <div class="wrap">
+    <div class="eyebrow" style="color:var(--teal)">Weekly service</div>
+    <h2>Take the hassle out of pool care</h2>
+    <p class="intro">Reliable, professional pool service with attention to detail. Compare the Silver, Gold and Diamond packages published on The Pool Pump Pros website.</p>
+    <div class="tabs" role="tablist" aria-label="Highlight a package">
+      <button class="tab" role="tab" data-plan="0" aria-selected="false">Silver · $135</button>
+      <button class="tab" role="tab" data-plan="1" aria-selected="true">Gold · $155</button>
+      <button class="tab" role="tab" data-plan="2" aria-selected="false">Diamond · $175</button>
+    </div>
+    <div class="plans" id="plans"></div>
+    <div class="compare">
+      <table>
+        <thead><tr><th>Included</th><th class="c">Silver</th><th class="c">Gold</th><th class="c">Diamond</th></tr></thead>
+        <tbody id="cmp"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="equipment" style="padding-top:10px">
+  <div class="wrap">
+    <div class="eyebrow" style="color:var(--teal)">Pool equipment experts</div>
+    <h2>All four major brands, not just one</h2>
+    <p class="intro">Pool pumps, heaters, automation, smartphone upgrades, electric heat pumps, filters, salt systems, plumbing and electrical for inground pools and spas. They work with Pentair, Hayward, Jandy and Waterway, so the quote is matched to the pool rather than to one brand.</p>
+    <div class="tabs" role="tablist" aria-label="Equipment">
+      <button class="tab eq" data-eq="0" aria-selected="true">Variable speed pumps</button>
+      <button class="tab eq" data-eq="1" aria-selected="false">Heaters</button>
+      <button class="tab eq" data-eq="2" aria-selected="false">Equipment pads</button>
+    </div>
+    <div class="equip">
+      <div>
+        <h3 id="eqTitle"></h3>
+        <p id="eqText"></p>
+        <div class="brands"><span>Pentair</span><span>Hayward</span><span>Jandy</span><span>Waterway</span></div>
+      </div>
+      <img id="eqImg" src="img/intelliflo.jpg" alt="Variable speed pool pump">
+    </div>
+  </div>
+</section>
+
+<section id="jobs" style="padding-top:0">
+  <div class="wrap">
+    <div class="eyebrow" style="color:var(--teal)">Before &amp; after</div>
+    <h2>A few of their equipment jobs</h2>
+    <div class="jobs">
+      <figure><img src="img/pad-1.jpg" alt="Pool equipment pad with pumps and plumbing" loading="lazy"><figcaption>Removed an old single speed pump and installed a new Waterway variable speed pump with a new 425 sq ft cartridge filter, new plumbing, new 3-way valves and new electrical conduit.</figcaption></figure>
+      <figure><img src="img/pad-2.jpg" alt="Pool pumps and filter equipment beside a house" loading="lazy"><figcaption>Removed an old booster pump and an old single speed Hayward Super Pump, installed a Pentair/Sta-Rite IntelliPro VSF variable speed pump, relocated the pump and cleaned up the plumbing.</figcaption></figure>
+      <figure><img src="img/pad-3.jpg" alt="Close view of pool plumbing and equipment" loading="lazy"><figcaption>Pentair remodel with new smartphone automation to control the system with the app and Alexa.</figcaption></figure>
+      <figure><img src="img/heater.jpg" alt="Pool and spa heater" loading="lazy"><figcaption>“We do our best to keep you in hot water.” Gas heater diagnostics, repairs, and new professional-grade heater installs.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="diag" id="diagnose">
+  <div class="wrap">
+    <div class="eyebrow">Pump problems</div>
+    <h2>What is your pump doing?</h2>
+    <p class="intro">Tap a symptom. The notes below are taken from The Pool Pump Pros pump-problems page.</p>
+    <div class="symptoms" id="symptoms"></div>
+    <div class="answer" aria-live="polite"><h3 id="ansTitle"></h3><p id="ansText"></p></div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div class="eyebrow" style="color:var(--teal)">FAQ</div>
+    <h2>Questions they answer on the site</h2>
+    <details open><summary>How soon can you fix my pump?</summary><p>Usually the same day or the next day. If you need a package with a new automation/control system, a filter, or multiple pumps, the job is scheduled for a full day’s opening.</p></details>
+    <details><summary>Why do I need a variable speed pump?</summary><p>It is the law now — a federal energy efficiency law. Old single speed pumps use on average 2800 watts while running. Variable speeds use about 150 watts on low speed. If your main filter pump goes out, the replacement is variable speed, running from 600 rpm to 3450 rpm.</p></details>
+    <details><summary>What is the best brand out there?</summary><p>All 4 brands they deal with — Pentair, Hayward, Jandy and Waterway — are described as amazing pumps. They are not locked in or partial to any brand.</p></details>
+    <details><summary>Can you repair my existing pump?</summary><p>Yes. If it is a water feature pump, a booster pump, or a pump that is not used for filtration, the motor can be changed with a standard OEM single speed pump legally. A main filtration pump can often be upgraded to the same variable speed motors used on new pumps, for less than the cost of an entire new pump. Not all pumps can be repaired — send pictures.</p></details>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap contactbox">
+    <div>
+      <div class="eyebrow">Contact</div>
+      <h2>Call or text today</h2>
+      <p>Please text or email photos of your pool’s system for fastest service. Available 6 days a week, from 7am to 7pm.</p>
+      <div class="cta">
+        <a class="btn btn-coral" href="tel:+19162926525">(916) 292-6525</a>
+        <a class="btn btn-ghost" href="mailto:thepoolpumppros@gmail.com">Email the Pool Pump Pros</a>
+      </div>
+    </div>
+    <div class="cinfo">
+      <p><b>Mobile business — we come to you</b></p>
+      <p>Serving Roseville, Rocklin, Granite Bay, Lincoln, Auburn, Loomis, Carmichael, Northern Sacramento, Antelope, Citrus Heights and Arden Park.</p>
+      <p>California Contractors License #1010415</p>
+      <p><a href="mailto:thepoolpumppros@gmail.com">thepoolpumppros@gmail.com</a></p>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>Redesign concept for The Pool Pump Pros, prepared by Ruslan Belov. Not the live business website.</span><span class="pills"><a class="pill pill-li" href="https://www.linkedin.com/in/ruslan-belov-376970420" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="pill" href="https://github.com/ruslan-belov" target="_blank" rel="noopener noreferrer">GitHub</a></span></div></footer>
+<script>
+const plans=[
+ {name:"Silver Package",price:"135",hot:false,items:["Weekly visits","Test water chemistry","Add and adjust chemicals","Visual equipment check","Autopay, ACH or credit card","Email confirmation of visit"]},
+ {name:"Gold Package",price:"155",hot:true,items:["Weekly visits","Test water chemistry","Add and adjust chemicals","Visual equipment check","Autopay, ACH or credit card","Email confirmation of visit","Skimmer baskets & pump baskets emptied","Empty pool cleaner bag / canister","Brush steps, shelves, seats"]},
+ {name:"Diamond Package",price:"175",hot:false,items:["Weekly visits","Test water chemistry","Add and adjust chemicals","Visual equipment check","Autopay, ACH or credit card","Email confirmation of visit","Skimmer baskets & pump baskets emptied","Empty pool cleaner bag / canister","Brush steps, shelves, seats","Net the surface and bottom of pool"]}
+];
+const rows=[
+ ["Weekly visits",1,1,1],
+ ["Test water chemistry",1,1,1],
+ ["Add and adjust chemicals",1,1,1],
+ ["Visual equipment check",1,1,1],
+ ["Autopay, ACH or credit card",1,1,1],
+ ["Email confirmation of visit",1,1,1],
+ ["Skimmer & pump baskets emptied",0,1,1],
+ ["Empty pool cleaner bag / canister",0,1,1],
+ ["Brush steps, shelves, seats",0,1,1],
+ ["Net the surface and bottom of pool",0,0,1]
+];
+function renderPlans(sel){
+  document.getElementById('plans').innerHTML=plans.map((p,i)=>'<article class="plan'+(p.hot?' hot':'')+'" style="'+(i===sel?'outline:3px solid #1fb6c1;outline-offset:2px':'')+'">'+(p.hot?'<span class="tag">Most popular pick</span>':'')+'<h3>'+p.name+'</h3><div class="price">$'+p.price+' <small>per month</small></div><ul>'+p.items.map(x=>'<li>'+x+'</li>').join('')+'</ul><a class="btn btn-teal" href="tel:+19162926525">Start plan</a></article>').join('');
+  document.querySelectorAll('.tab[data-plan]').forEach(b=>b.setAttribute('aria-selected', b.dataset.plan==sel?'true':'false'));
+}
+document.getElementById('cmp').innerHTML=rows.map(r=>'<tr><td>'+r[0]+'</td>'+[1,2,3].map(i=>'<td class="c">'+(r[i]?'✓':'—')+'</td>').join('')+'</tr>').join('');
+document.querySelectorAll('.tab[data-plan]').forEach(b=>b.addEventListener('click',()=>renderPlans(+b.dataset.plan)));
+renderPlans(1);
+
+const eqs=[
+ {t:"Brand new variable speed pumps",p:"Install included, and up to a 3 year manufacturer warranty. They carry the newest trade grade pumps with 2 and 3 year warranties that you can't get online. CA Title 20 energy laws require a multi-speed or variable speed pump.",img:"img/intelliflo.jpg",alt:"Variable speed pool pump"},
+ {t:"Pool and spa heater repairs",p:"Gas heater diagnostic work and repairs for most makes and models, including Pentair, Sta-Rite, Jandy, Hayward, Purex, Raypak, Rheem, Lochinvar and Laars. New professional-grade heater installs include gas line, electrical and plumbing work.",img:"img/heater.jpg",alt:"Pool heater"},
+ {t:"Equipment pad upgrades",p:"Before and after jobs include new variable speed pumps, cartridge filters, plumbing, 3-way valves, electrical conduit, and smartphone automation that can be controlled with an app and Alexa.",img:"img/pad-1.jpg",alt:"Pool equipment pad"}
+];
+function showEq(i){
+  const e=eqs[i];
+  document.getElementById('eqTitle').textContent=e.t;
+  document.getElementById('eqText').textContent=e.p;
+  const im=document.getElementById('eqImg'); im.src=e.img; im.alt=e.alt;
+  document.querySelectorAll('.eq').forEach(b=>b.setAttribute('aria-selected', b.dataset.eq==i?'true':'false'));
+}
+document.querySelectorAll('.eq').forEach(b=>b.addEventListener('click',()=>showEq(+b.dataset.eq)));
+showEq(0);
+
+const symptoms=[
+ {t:"No flow",s:"Starts and runs, but no water",d:"A clogged pump may start and run fine. Everything sounds normal but there is no water flow. This could be a clogged pump, common with broken or missing pump baskets, or a vacuum leak on the inlet side preventing the pump from priming. This can almost always be repaired by replumbing or a pump teardown to clear the clog."},
+ {t:"Buzzing",s:"Buzzing sound, no flow",d:"A buzzing sound with no flow could mean the start or run capacitor has blown. It can also be a damaged impeller that is locked up, preventing the motor shaft from rotating. Most times the pump can be repaired in this situation."},
+ {t:"Totally dead",s:"No noise, no flow",d:"If the pump is completely dead, it could be an electrical issue and the pump is not receiving power, which can be repaired. If it does have power but is completely broken, a new pump will need to be installed."},
+ {t:"Noisy",s:"Squealing or grinding",d:"A noisy pump can be a sign of bearings going bad, from overheating, improper pH over time, water damage, or worn bearings. It often starts with a squeal for the first few minutes, then a loud squeal, then grinding, and can finish with a seized motor."}
+];
+const sb=document.getElementById('symptoms');
+symptoms.forEach((s,i)=>{
+  const b=document.createElement('button');
+  b.className='sym'; b.type='button'; b.setAttribute('aria-pressed', i===0?'true':'false');
+  b.innerHTML='<b>'+s.t+'</b><span>'+s.s+'</span>';
+  b.addEventListener('click',()=>showSym(i));
+  sb.appendChild(b);
+});
+function showSym(i){
+  [...sb.children].forEach((b,k)=>b.setAttribute('aria-pressed',k===i?'true':'false'));
+  document.getElementById('ansTitle').textContent=symptoms[i].t;
+  document.getElementById('ansText').textContent=symptoms[i].d;
+}
+showSym(0);
+</script>
+</body>
+</html>
