@@ -190,6 +190,7 @@ footer{padding:28px 0 36px;background:var(--bg)}
  .mobile-call{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--amber);color:var(--ink);border-top:2px solid var(--ink);min-height:60px;align-items:center;justify-content:center;gap:10px;font-weight:700;text-decoration:none;font-size:17px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.gas-alert{border:2px solid #991b1b;background:#fff7f5;color:#7f1d1d;padding:14px 16px;margin:0 0 18px;line-height:1.5;font-size:14px}.gas-alert a{font-weight:700;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}.gas-alert strong{display:block;margin-bottom:4px}.r-actions [hidden]{display:none!important}
 </style>
 </head>
 <body>
@@ -223,7 +224,7 @@ footer{padding:28px 0 36px;background:var(--bg)}
 
  <div class="dispatch" aria-labelledby="dispatch-title">
   <div class="d-head"><h2 id="dispatch-title">Emergency triage &amp; dispatch check</h2><span class="tag mono"><i aria-hidden="true"></i>Open 24/7</span></div>
-  <div class="d-body">
+  <div class="d-body"><aside class="gas-alert" role="note"><strong>Smell gas or suspect a gas or carbon monoxide emergency?</strong> Leave the property and call the National Gas Emergency Service immediately from a safe place: <a href="tel:0800111999">0800 111 999</a>. Do not use electrical switches or naked flames. <a href="https://www.nationalgas.com/emergency-contacts" target="_blank" rel="noopener noreferrer">Official safety advice</a>. Do not wait for a plumbing appointment.</aside>
    <fieldset>
     <legend><b>01</b> What is the problem?</legend>
     <div class="opts" id="issue-opts">
@@ -231,6 +232,7 @@ footer{padding:28px 0 36px;background:var(--bg)}
      <div class="opt"><input type="radio" name="issue" id="i-boiler" value="boiler"><label for="i-boiler"><span class="code">B-02</span><span><strong>Boiler breakdown</strong><small>No hot water, fault code or leak</small></span></label></div>
      <div class="opt"><input type="radio" name="issue" id="i-heating" value="heating"><label for="i-heating"><span class="code">H-03</span><span><strong>Central heating fault</strong><small>Radiators cold or system not running</small></span></label></div>
      <div class="opt"><input type="radio" name="issue" id="i-gas" value="gas"><label for="i-gas"><span class="code">G-04</span><span><strong>Plumbing or gas works</strong><small>Repair, installation or planned job</small></span></label></div>
+     <div class="opt"><input type="radio" name="issue" id="i-gas-emergency" value="gasEmergency"><label for="i-gas-emergency"><span class="code">G-00</span><span><strong>Suspected gas leak or carbon monoxide</strong><small>Emergency service, not a plumbing appointment</small></span></label></div>
     </div>
    </fieldset>
    <fieldset>
@@ -252,9 +254,9 @@ footer{padding:28px 0 36px;background:var(--bg)}
     </div>
     <div class="r-actions">
      <a class="btn btn-amber" id="r-call" href="tel:07506303951">Call 07506 303951</a>
-     <a class="btn btn-ghost" href="mailto:supremeplumbandheat@gmail.com">Email instead</a>
+     <a class="btn btn-ghost" id="r-email" href="mailto:supremeplumbandheat@gmail.com">Email instead</a>
     </div>
-    <p class="r-note">General first-step guidance only. Availability and price are confirmed by the engineer on the call.</p>
+    <p class="r-note">General first-step guidance only. This demo does not dispatch an engineer or book a visit. For ordinary plumbing work, availability and price are confirmed by the engineer.</p>
    </div>
   </div>
  </div>
@@ -304,7 +306,8 @@ footer{padding:28px 0 36px;background:var(--bg)}
   leak:{code:"P-01",name:"Burst or leaking pipe",tip:"Turn off the internal stopcock, usually under the kitchen sink, to stop the water supply.",plannedTip:"Note where the leak is and whether it is getting worse, so the engineer knows what to check."},
   boiler:{code:"B-02",name:"Boiler breakdown",tip:"Check the boiler display for a fault code or pressure reading and have your boiler make ready, for example Vaillant.",plannedTip:"Have your boiler make and model ready, for example Vaillant, and describe the fault or installation you need."},
   heating:{code:"H-03",name:"Central heating fault",tip:"Check the boiler pressure gauge and whether the programmer or thermostat is calling for heat.",plannedTip:"Note which radiators are affected and whether the boiler shows a fault, so the diagnosis can start faster."},
-  gas:{code:"G-04",name:"Plumbing or gas works",tip:"If you smell gas, call the National Gas Emergency line on 0800 111 999 first and keep flames and switches off.",plannedTip:"Describe the repair or installation you need. Planned work can be discussed by phone or email."}
+  gas:{code:"G-04",name:"Plumbing or gas works",tip:"Describe the repair or installation you need. If you suspect a gas or carbon monoxide emergency, use the emergency option above.",plannedTip:"Describe the planned repair or installation. If you suspect a gas or carbon monoxide emergency, use the emergency option above."},
+  gasEmergency:{code:"G-00",name:"Suspected gas leak or carbon monoxide",tip:"Leave the property and call 0800 111 999 from a safe place. Do not use electrical switches or naked flames."}
  };
  var urg={
   now:{code:"U-1",label:"Emergency call-out",cls:"",when:"Call now. The line is open 24 hours, Monday – Sunday.",call:"Call now: 07506 303951"},
@@ -316,6 +319,18 @@ footer{padding:28px 0 36px;background:var(--bg)}
   var i=document.querySelector('input[name="issue"]:checked').value;
   var u=document.querySelector('input[name="urgency"]:checked').value;
   var I=issues[i],U=urg[u];
+  var emergency=i==="gasEmergency";
+  document.querySelectorAll('input[name="urgency"]').forEach(function(el){el.disabled=emergency});
+  $("r-email").hidden=emergency;
+  $("r-call").setAttribute("href",emergency?"tel:0800111999":"tel:07506303951");
+  $("r-price").textContent=emergency?"Emergency gas service, not a plumbing quote.":"Transparent local pricing. Fixed price repairs from £80.";
+  if(emergency){
+   $("r-ref").textContent="G-00 / EMERGENCY";$("r-issue").textContent=I.name;
+   $("r-prio").className="v big prio";$("r-prio").querySelector("span").textContent="Gas emergency";
+   $("r-window").textContent="Call the National Gas Emergency Service immediately. Do not wait for a plumbing appointment.";
+   $("r-tip-k").textContent="Do this now";$("r-tip").textContent=I.tip;
+   $("r-call").textContent="Call Gas Emergency: 0800 111 999";return;
+  }
   $("r-ref").textContent=I.code+" / "+U.code;
   $("r-issue").textContent=I.name;
   $("r-prio").className="v big prio"+U.cls;
