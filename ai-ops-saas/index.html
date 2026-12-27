@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23111827'/%3E%3Cpath d='M8 11h9a5 5 0 0 1 0 10h-2' fill='none' stroke='%2334D399' stroke-width='2.5'/%3E%3Ccircle cx='23' cy='11' r='3' fill='%232563EB'/%3E%3Ccircle cx='9' cy='21' r='3' fill='%23fff'/%3E%3C/svg%3E">
+<title>RelayOps — AI Inbox &amp; Lead Routing Engine | Interactive SaaS &amp; AI Automation Case Study by Ruslan Belov</title>
+<meta name="description" content="Interactive SaaS and AI automation case study by Ruslan Belov: a working workflow simulator and ROI calculator for AI inbox and lead routing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FAFAFA;--surface:#FFFFFF;--ink:#111827;--text:#374151;--muted:#6B7280;--line:#E5E7EB;--line-2:#D1D5DB;--emerald:#059669;--emerald-bg:#ECFDF5;--blue:#2563EB;--blue-bg:#EFF6FF;--amber:#B45309;--sans:"Plus Jakarta Sans",Inter,system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button{font:inherit;color:inherit}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+h1,h2,h3,p,ul,ol,dl,dd,figure,pre{margin:0}
+ul,ol{padding:0;list-style:none}
+.wrap{width:min(1200px,calc(100% - 64px));margin-inline:auto}
+.mono{font-family:var(--mono)}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:500}
+
+/* attribution */
+.attrib{border-bottom:1px solid var(--line);background:var(--surface);font-size:13px;color:var(--text)}
+.attrib .wrap{display:flex;justify-content:space-between;align-items:center;gap:8px 20px;padding:8px 0;flex-wrap:wrap}
+.attrib .links{display:flex;gap:8px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line-2);border-radius:8px;padding:5px 11px;font-size:13px;font-weight:600;text-decoration:none;background:var(--surface);color:var(--ink);line-height:1.3}
+.pill:hover{border-color:var(--ink)}
+.pill.li{background:#0A66C2;border-color:#0A66C2;color:#fff}
+.pill.li:hover{background:#084f96;border-color:#084f96}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:10;background:rgba(250,250,250,.88);backdrop-filter:saturate(160%) blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;letter-spacing:-.02em;font-size:17px}
+.logo small{font-family:var(--mono);font-weight:500;font-size:11px;color:var(--muted);border:1px solid var(--line);border-radius:5px;padding:1px 6px;margin-left:2px}
+.nav nav{display:flex;gap:28px}
+.nav nav a{text-decoration:none;font-size:14px;font-weight:500;color:var(--text)}
+.nav nav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:9px;padding:0 18px;min-height:44px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:background .15s,border-color .15s,transform .05s}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--ink);color:#fff}
+.btn-primary:hover{background:#1F2937}
+.btn-primary[disabled]{background:#6B7280;cursor:progress}
+.btn-secondary{background:var(--surface);border-color:var(--line-2);color:var(--ink)}
+.btn-secondary:hover{border-color:var(--ink)}
+.btn-sm{min-height:38px;padding:0 14px;font-size:14px}
+
+/* hero */
+.hero{padding:72px 0 40px;border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:56px;align-items:end}
+.badge{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:5px 12px 5px 8px;font-size:13px;font-weight:600;color:var(--text)}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--emerald);box-shadow:0 0 0 3px var(--emerald-bg)}
+h1{font-size:clamp(40px,5.4vw,68px);line-height:1.02;letter-spacing:-.04em;font-weight:800;margin:22px 0 20px}
+h1 span{color:var(--blue)}
+.lede{font-size:19px;color:var(--text);max-width:600px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.hero-side{border-left:1px solid var(--line);padding-left:32px}
+.hero-side dl div{display:grid;grid-template-columns:1fr;padding:14px 0;border-top:1px solid var(--line)}
+.hero-side dl div:first-child{border-top:0;padding-top:0}
+.hero-side dt{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.hero-side dd{font-size:16px;font-weight:600;margin-top:3px}
+
+/* simulator */
+section.block{padding:80px 0;border-bottom:1px solid var(--line);scroll-margin-top:64px}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:32px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(30px,3.6vw,44px);line-height:1.08;letter-spacing:-.035em;font-weight:800;margin-top:10px;max-width:720px}
+.sec-head p{color:var(--text);max-width:420px}
+
+.sim{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);border:1px solid var(--line);border-radius:16px;background:var(--surface);overflow:hidden;box-shadow:0 1px 2px rgba(17,24,39,.04),0 12px 32px -20px rgba(17,24,39,.18)}
+.sim-controls{padding:24px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:24px;background:var(--surface)}
+.ctl-label{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px}
+.ctl-label span{font-size:14px;font-weight:700}
+.ctl-label small{font-family:var(--mono);font-size:11px;color:var(--muted)}
+.scenarios{display:flex;flex-direction:column;gap:8px}
+.scenario{position:relative}
+.scenario input{position:absolute;opacity:0;inset:0;cursor:pointer;margin:0}
+.scenario label{display:grid;grid-template-columns:28px 1fr auto;gap:12px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:11px 12px;cursor:pointer;transition:border-color .12s,background .12s}
+.scenario label .n{font-family:var(--mono);font-size:11px;color:var(--muted)}
+.scenario label strong{display:block;font-size:14.5px;font-weight:600;line-height:1.3}
+.scenario label small{display:block;font-size:12.5px;color:var(--muted);line-height:1.35}
+.scenario label .dot{width:14px;height:14px;border-radius:50%;border:1.5px solid var(--line-2)}
+.scenario label:hover{border-color:var(--line-2)}
+.scenario input:checked+label{border-color:var(--ink);background:#F9FAFB}
+.scenario input:checked+label .dot{border-color:var(--ink);background:radial-gradient(circle,var(--ink) 0 3.5px,transparent 4px)}
+.scenario input:focus-visible+label{outline:2px solid var(--blue);outline-offset:2px}
+
+.steps{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.step{display:grid;grid-template-columns:32px 1fr auto;gap:12px;align-items:center;padding:11px 12px;border-top:1px solid var(--line);cursor:pointer;position:relative}
+.step:first-child{border-top:0}
+.step .idx{font-family:var(--mono);font-size:11px;color:var(--muted)}
+.step strong{display:block;font-size:14px;font-weight:600;line-height:1.3}
+.step small{display:block;font-size:12px;color:var(--muted)}
+.step input{position:absolute;opacity:0;width:1px;height:1px}
+.switch{width:36px;height:20px;border-radius:999px;background:var(--line-2);position:relative;transition:background .15s;flex:none}
+.switch:after{content:"";position:absolute;top:2px;left:2px;width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.2);transition:transform .15s}
+.step input:checked~.switch{background:var(--emerald)}
+.step input:checked~.switch:after{transform:translateX(16px)}
+.step input:focus-visible~.switch{outline:2px solid var(--blue);outline-offset:2px}
+.step input:disabled~.switch{opacity:.55}
+.step.locked{cursor:default;background:#F9FAFB}
+.run-row{display:flex;gap:10px;align-items:center}
+.run-row .btn{flex:1}
+.run-row .btn-secondary{flex:none}
+
+.sim-output{background:#0B1220;color:#D1D5DB;display:flex;flex-direction:column;min-width:0}
+.term-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 18px;border-bottom:1px solid #1F2937;font-family:var(--mono);font-size:12px;color:#9CA3AF}
+.term-bar .status{display:inline-flex;align-items:center;gap:8px}
+.term-bar .status i{width:8px;height:8px;border-radius:50%;background:#6B7280}
+.term-bar .status.running i{background:#F59E0B}
+.term-bar .status.done i{background:#34D399}
+.inbound{padding:16px 18px;border-bottom:1px solid #1F2937;display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:13px}
+.inbound .k{font-family:var(--mono);font-size:11px;color:#6B7280;text-transform:uppercase;letter-spacing:.06em;padding-top:2px}
+.inbound .v{color:#E5E7EB;min-width:0;overflow-wrap:anywhere}
+.inbound .v.subj{font-weight:600;color:#fff}
+.log{list-style:none;padding:14px 18px;font-family:var(--mono);font-size:12.5px;line-height:1.65;flex:1;min-height:330px}
+.log li{display:grid;grid-template-columns:74px 92px 1fr;gap:10px;padding:3px 0;animation:fade .25s ease both}
+.log li .t{color:#6B7280}
+.log li .s{color:#93C5FD}
+.log li .m{color:#D1D5DB;overflow-wrap:anywhere;white-space:pre-wrap}
+.log li.ok .s{color:#34D399}
+.log li.skip .s,.log li.skip .m{color:#6B7280}
+.log li.warn .s{color:#FBBF24}
+.log li.placeholder{display:block;color:#6B7280}
+.log .json{color:#A7F3D0}
+@keyframes fade{from{opacity:0;transform:translateY(3px)}to{opacity:1;transform:none}}
+.outputs{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #1F2937}
+.out{padding:16px 18px;min-width:0}
+.out+.out{border-left:1px solid #1F2937}
+.out h3{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#9CA3AF;font-weight:500;margin-bottom:10px;display:flex;justify-content:space-between;gap:8px}
+.out h3 b{color:#34D399;font-weight:500}
+.out pre{font-family:var(--mono);font-size:12px;line-height:1.6;color:#E5E7EB;white-space:pre-wrap;overflow-wrap:anywhere}
+.out pre .key{color:#93C5FD}
+.out pre .str{color:#A7F3D0}
+.out pre .num{color:#FBBF24}
+.draft{font-family:var(--sans);font-size:13.5px;line-height:1.55;color:#E5E7EB;white-space:pre-wrap}
+.summary{display:flex;gap:18px;flex-wrap:wrap;padding:12px 18px;border-top:1px solid #1F2937;font-family:var(--mono);font-size:12px;color:#9CA3AF}
+.summary b{color:#fff;font-weight:500}
+
+/* ROI */
+.roi{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border:1px solid var(--line);border-radius:16px;background:var(--surface);overflow:hidden}
+.roi-inputs{padding:28px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:28px}
+.slider-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:12px}
+.slider-head label{font-weight:700;font-size:15px}
+.slider-head output{font-family:var(--mono);font-size:15px;font-weight:600;border:1px solid var(--line);border-radius:7px;padding:3px 10px;background:var(--bg);min-width:84px;text-align:right}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:6px;border-radius:999px;background:linear-gradient(to right,var(--ink) 0 var(--p,50%),var(--line) var(--p,50%) 100%);outline-offset:6px;margin:8px 0;cursor:pointer}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;border-radius:50%;background:#fff;border:2px solid var(--ink);box-shadow:0 1px 3px rgba(17,24,39,.2);cursor:grab}
+input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:#fff;border:2px solid var(--ink);cursor:grab}
+.range-scale{display:flex;justify-content:space-between;font-family:var(--mono);font-size:11px;color:var(--muted)}
+.assume{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;line-height:1.55}
+.roi-results{display:grid;grid-template-columns:1fr 1fr;background:var(--bg)}
+.metric{padding:26px 28px;border-left:1px solid var(--line);border-top:1px solid var(--line);background:var(--surface)}
+.metric:nth-child(-n+2){border-top:0}
+.metric:nth-child(odd){border-left:0}
+.metric .k{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.metric .v{font-size:clamp(34px,3.6vw,46px);font-weight:800;letter-spacing:-.04em;line-height:1.1;margin-top:10px;font-variant-numeric:tabular-nums}
+.metric .v small{font-size:16px;font-weight:600;color:var(--muted);letter-spacing:0;margin-left:4px}
+.metric .d{font-size:13px;color:var(--text);margin-top:6px}
+.metric.accent .v{color:var(--emerald)}
+.metric.wide{grid-column:1/-1;border-left:0;display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center}
+.bars{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+.bar{display:grid;grid-template-columns:120px 1fr 70px;gap:12px;align-items:center;font-size:13px;color:var(--text)}
+.bar .track{height:10px;background:var(--line);border-radius:999px;overflow:hidden}
+.bar .fill{height:100%;background:var(--ink);border-radius:999px;transition:width .25s}
+.bar.auto .fill{background:var(--emerald)}
+.bar .val{font-family:var(--mono);font-size:12px;text-align:right}
+
+/* build notes */
+.notes{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--surface)}
+.note{padding:26px;border-left:1px solid var(--line)}
+.note:first-child{border-left:0}
+.note .n{font-family:var(--mono);font-size:12px;color:var(--blue)}
+.note h3{font-size:18px;font-weight:700;letter-spacing:-.02em;margin:12px 0 8px}
+.note p{color:var(--text);font-size:15px}
+.note ul{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px}
+.note li{font-family:var(--mono);font-size:11.5px;border:1px solid var(--line);border-radius:6px;padding:2px 8px;color:var(--text);background:var(--bg)}
+
+/* contact */
+.cta{padding:80px 0;background:var(--ink);color:#fff}
+.cta .wrap{display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:center}
+.cta h2{font-size:clamp(30px,3.8vw,46px);letter-spacing:-.035em;line-height:1.08;font-weight:800}
+.cta p{color:#D1D5DB;margin-top:14px;max-width:560px;font-size:17px}
+.cta .eyebrow{color:#9CA3AF}
+.cta-actions{display:flex;flex-direction:column;gap:10px}
+.cta .btn-primary{background:#fff;color:var(--ink)}
+.cta .btn-primary:hover{background:#E5E7EB}
+.cta .btn-secondary{background:transparent;color:#fff;border-color:#374151}
+.cta .btn-secondary:hover{border-color:#fff}
+.cta .btn.li{background:#0A66C2;color:#fff}
+.cta .btn.li:hover{background:#084f96}
+
+footer{padding:26px 0;border-top:1px solid var(--line);background:var(--surface);font-size:13.5px;color:var(--text)}
+footer .wrap{display:flex;justify-content:space-between;gap:14px 24px;align-items:center;flex-wrap:wrap}
+footer .links{display:flex;gap:8px;flex-wrap:wrap}
+
+@media(max-width:1024px){
+ .hero-grid{grid-template-columns:1fr;gap:36px}
+ .hero-side{border-left:0;border-top:1px solid var(--line);padding:20px 0 0}
+ .hero-side dl{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+ .hero-side dl div{border-top:0;padding:0}
+ .sim{grid-template-columns:1fr}
+ .sim-controls{border-right:0;border-bottom:1px solid var(--line)}
+ .scenarios{display:grid;grid-template-columns:repeat(3,1fr)}
+ .scenario label{grid-template-columns:1fr auto;height:100%}
+ .scenario label .n{display:none}
+ .roi{grid-template-columns:1fr}
+ .roi-inputs{border-right:0;border-bottom:1px solid var(--line)}
+}
+@media(max-width:720px){
+ .wrap{width:calc(100% - 32px)}
+ .nav nav{display:none}
+ .nav .logo small{display:none}
+ .hero{padding:44px 0 32px}
+ .lede{font-size:17px}
+ .hero-side dl{grid-template-columns:1fr;gap:0}
+ .hero-side dl div{padding:12px 0;border-top:1px solid var(--line)}
+ .hero-side dl div:first-child{border-top:0}
+ section.block{padding:56px 0}
+ .sim-controls{padding:18px}
+ .scenarios{grid-template-columns:1fr}
+ .scenario label{grid-template-columns:28px 1fr auto}
+ .scenario label .n{display:block}
+ .outputs{grid-template-columns:1fr}
+ .out+.out{border-left:0;border-top:1px solid #1F2937}
+ .log{padding:12px 14px;min-height:280px}
+ .log li{grid-template-columns:62px 1fr;gap:4px 8px}
+ .log li .m{grid-column:1/-1}
+ .inbound{padding:14px}
+ .roi-inputs{padding:20px}
+ .roi-results{grid-template-columns:1fr}
+ .metric{border-left:0;border-top:1px solid var(--line);padding:20px}
+ .metric:nth-child(2){border-top:1px solid var(--line)}
+ .metric.wide{grid-template-columns:1fr}
+ .bar{grid-template-columns:96px 1fr 60px;gap:8px}
+ .notes{grid-template-columns:1fr}
+ .note{border-left:0;border-top:1px solid var(--line)}
+ .note:first-child{border-top:0}
+ .cta{padding:56px 0}
+ .cta .wrap{grid-template-columns:1fr}
+ .run-row{flex-wrap:wrap}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<div class="attrib"><div class="wrap"><span><strong>Interactive SaaS &amp; AI Automation Case Study by Ruslan Belov</strong> · RelayOps is a fictional demo product · scripted examples, no live AI or integrations</span><span class="links"><a class="pill li" href="https://www.linkedin.com/in/ruslan-belov-376970420" target="_blank" rel="noopener noreferrer"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.5c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z"/></svg>LinkedIn</a><a class="pill" href="https://github.com/ruslan-belov" target="_blank" rel="noopener noreferrer">GitHub</a></span></div></div>
+
+<header class="nav"><div class="wrap">
+ <a class="logo" href="#top"><svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#111827"/><path d="M8 11h9a5 5 0 0 1 0 10h-2" fill="none" stroke="#34D399" stroke-width="2.5"/><circle cx="23" cy="11" r="3" fill="#60A5FA"/><circle cx="9" cy="21" r="3" fill="#fff"/></svg>RelayOps<small>case study</small></a>
+ <nav aria-label="Sections"><a href="#simulator">Workflow simulator</a><a href="#roi">ROI calculator</a><a href="#build">How it's built</a></nav>
+ <a class="btn btn-primary btn-sm" href="#simulator">Run a simulated trace</a>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap hero-grid">
+ <div>
+  <span class="badge"><i aria-hidden="true"></i>Interactive SaaS &amp; AI Automation Case Study by Ruslan Belov</span>
+  <h1>Every inbound email, <span>classified, enriched and routed.</span></h1>
+  <p class="lede">RelayOps is a concept AI inbox and lead-routing engine. Pick a real-world inbound scenario, switch pipeline steps on or off, and watch a simulated execution trace classify the message, enrich the contact, draft a reply and escalate what matters.</p>
+  <div class="hero-cta"><a class="btn btn-primary" href="#simulator">Open the simulator</a><a class="btn btn-secondary" href="#roi">Calculate hours saved</a></div>
+ </div>
+ <aside class="hero-side" aria-label="Case study summary">
+  <dl>
+   <div><dt>Product concept</dt><dd>RelayOps — AI Inbox &amp; Lead Routing Engine</dd></div>
+   <div><dt>Demonstrates</dt><dd>Workflow automation, AI classification, CRM sync, alerting</dd></div>
+   <div><dt>Built with</dt><dd>HTML, CSS, vanilla JavaScript · no backend required</dd></div>
+  </dl>
+ </aside>
+</div></section>
+
+<section class="block" id="simulator"><div class="wrap">
+ <div class="sec-head"><div><span class="eyebrow">01 · Workflow simulator</span><h2>Run a simulated trace through the routing pipeline</h2></div><p>This local demo uses scripted scenarios, example confidence scores and simulated timing; it does not contact AI, CRM, Slack or Telegram. Toggle the other three steps to explore the workflow.</p></div>
+ <div class="sim">
+  <div class="sim-controls">
+   <div>
+    <div class="ctl-label"><span>Incoming scenario</span><small>1 of 3</small></div>
+    <div class="scenarios" role="radiogroup" aria-label="Incoming scenario" id="scenario-group">
+     <div class="scenario"><input type="radio" name="scenario" id="s-quote" value="quote" checked><label for="s-quote"><span class="n">A</span><span><strong>New website quote request</strong><small>Form submission from a pricing page</small></span><span class="dot" aria-hidden="true"></span></label></div>
+     <div class="scenario"><input type="radio" name="scenario" id="s-support" value="support"><label for="s-support"><span class="n">B</span><span><strong>Urgent support ticket</strong><small>Customer blocked, asks for help now</small></span><span class="dot" aria-hidden="true"></span></label></div>
+     <div class="scenario"><input type="radio" name="scenario" id="s-partner" value="partner"><label for="s-partner"><span class="n">C</span><span><strong>Cold partnership inquiry</strong><small>Unsolicited agency outreach</small></span><span class="dot" aria-hidden="true"></span></label></div>
+    </div>
+   </div>
+   <div>
+    <div class="ctl-label"><span>Pipeline steps</span><small id="steps-on">4 of 4 on</small></div>
+    <div class="steps">
+     <label class="step locked"><span class="idx">01</span><span><strong>AI intent classification</strong><small>Always on · detects intent and priority</small></span><input type="checkbox" id="st-classify" checked disabled aria-label="AI intent classification (always on)"><span class="switch" aria-hidden="true"></span></label>
+     <label class="step"><span class="idx">02</span><span><strong>CRM enrichment</strong><small>Match contact, company and history</small></span><input type="checkbox" id="st-crm" data-step="crm" checked><span class="switch" aria-hidden="true"></span></label>
+     <label class="step"><span class="idx">03</span><span><strong>Instant draft reply</strong><small>Write a reply for human approval</small></span><input type="checkbox" id="st-draft" data-step="draft" checked><span class="switch" aria-hidden="true"></span></label>
+     <label class="step"><span class="idx">04</span><span><strong>Slack / Telegram escalation</strong><small>Alert the right channel by priority</small></span><input type="checkbox" id="st-alert" data-step="alert" checked><span class="switch" aria-hidden="true"></span></label>
+    </div>
+   </div>
+   <div class="run-row">
+    <button class="btn btn-primary" id="run" type="button"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5v14l11-7z"/></svg>Run simulated trace</button>
+    <button class="btn btn-secondary" id="reset" type="button">Reset</button>
+   </div>
+  </div>
+
+  <div class="sim-output" aria-live="polite">
+   <div class="term-bar"><span>simulated trace · relayops/pipeline</span><span class="status" id="status"><i aria-hidden="true"></i><span id="status-text">idle</span></span></div>
+   <div class="inbound">
+    <span class="k">from</span><span class="v" id="in-from"></span>
+    <span class="k">subject</span><span class="v subj" id="in-subject"></span>
+    <span class="k">message</span><span class="v" id="in-body"></span>
+   </div>
+   <ol class="log" id="log"><li class="placeholder">Press “Run simulated trace” to execute the pipeline.</li></ol>
+   <div class="outputs">
+    <div class="out"><h3><span>Extracted fields</span><b id="json-state">—</b></h3><pre id="json">Waiting for a trace…</pre></div>
+    <div class="out"><h3><span>Draft reply</span><b id="draft-state">—</b></h3><div class="draft" id="draft">Waiting for a trace…</div></div>
+   </div>
+   <div class="summary"><span>steps run <b id="sum-steps">0</b></span><span>simulated latency <b id="sum-latency">0 ms</b></span><span>routed to <b id="sum-route">—</b></span></div>
+  </div>
+ </div>
+</div></section>
+
+<section class="block" id="roi"><div class="wrap">
+ <div class="sec-head"><div><span class="eyebrow">02 · ROI calculator</span><h2>Weekly hours saved on inbound handling</h2></div><p>Move the sliders to match your inbox volume. Results update live.</p></div>
+ <div class="roi">
+  <div class="roi-inputs">
+   <div>
+    <div class="slider-head"><label for="leads">Inbound leads &amp; emails per day</label><output id="leads-out" for="leads">40</output></div>
+    <input type="range" id="leads" min="5" max="300" step="5" value="40">
+    <div class="range-scale"><span>5</span><span>300</span></div>
+   </div>
+   <div>
+    <div class="slider-head"><label for="minutes">Manual minutes per lead</label><output id="minutes-out" for="minutes">8 min</output></div>
+    <input type="range" id="minutes" min="2" max="30" step="1" value="8">
+    <div class="range-scale"><span>2 min</span><span>30 min</span></div>
+   </div>
+   <div>
+    <div class="slider-head"><label for="rate">Hourly cost of that time</label><output id="rate-out" for="rate">$35/h</output></div>
+    <input type="range" id="rate" min="10" max="120" step="5" value="35">
+    <div class="range-scale"><span>$10/h</span><span>$120/h</span></div>
+   </div>
+   <p class="assume">Assumption: automation handles about 70% of the manual sorting, data entry and first-draft work; a person still reviews and approves replies. 22 working days per month. Illustrative estimate, not a guarantee.</p>
+  </div>
+  <div class="roi-results">
+   <div class="metric"><div class="k">Manual hours / week</div><div class="v" id="m-manual">26.7<small>h</small></div><div class="d" id="m-manual-d">200 leads × 8 min</div></div>
+   <div class="metric accent"><div class="k">Hours saved / week</div><div class="v" id="m-week">18.7<small>h</small></div><div class="d">70% of manual handling time</div></div>
+   <div class="metric accent"><div class="k">Hours saved / month</div><div class="v" id="m-month">82.1<small>h</small></div><div class="d">Based on 22 working days</div></div>
+   <div class="metric"><div class="k">Cost saved / month</div><div class="v" id="m-cost">$2,875</div><div class="d" id="m-cost-d">At $35 per hour</div></div>
+   <div class="metric wide"><div style="width:100%"><div class="k">Weekly handling time</div>
+    <div class="bars">
+     <div class="bar"><span>Manual today</span><span class="track"><span class="fill" id="bar-manual" style="width:100%"></span></span><span class="val" id="bar-manual-v">26.7 h</span></div>
+     <div class="bar auto"><span>With RelayOps</span><span class="track"><span class="fill" id="bar-auto" style="width:30%"></span></span><span class="val" id="bar-auto-v">8.0 h</span></div>
+    </div></div></div>
+  </div>
+ </div>
+</div></section>
+
+<section class="block" id="build"><div class="wrap">
+ <div class="sec-head"><div><span class="eyebrow">03 · How it's built</span><h2>What this prototype illustrates</h2></div></div>
+ <div class="notes">
+  <div class="note"><span class="n">01 / Intake</span><h3>Capture every inbound message</h3><p>Website forms, shared inboxes and support addresses feed one queue, so nothing waits in a personal inbox.</p><ul><li>Webhooks</li><li>Gmail / IMAP</li><li>Forms</li></ul></div>
+  <div class="note"><span class="n">02 / Decide</span><h3>Classify, enrich, draft</h3><p>An AI step labels intent and priority, CRM data adds context, and a draft reply is prepared for a human to approve.</p><ul><li>LLM classification</li><li>CRM lookup</li><li>Human approval</li></ul></div>
+  <div class="note"><span class="n">03 / Route</span><h3>Escalate what matters</h3><p>Urgent items ping the right Slack or Telegram channel with the extracted fields, while low-priority mail is filed quietly.</p><ul><li>Slack</li><li>Telegram</li><li>n8n / Make</li></ul></div>
+ </div>
+</div></section>
+
+<section class="cta" id="contact"><div class="wrap">
+ <div><span class="eyebrow">Work with me</span><h2>Need an AI workflow or SaaS interface like this?</h2><p>I build landing pages, SaaS front-ends, AI workflows and bots. Start with a small paid task or request a fixed-scope quote; new builds use an agreed deposit or funded escrow.</p></div>
+ <div class="cta-actions"><a class="btn btn-primary" href="mailto:r.bilovol94@gmail.com?subject=AI%20workflow%20project%20inquiry">Request a fixed-scope quote</a>
+  <a class="btn li" href="https://www.linkedin.com/in/ruslan-belov-376970420" target="_blank" rel="noopener noreferrer"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.5c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z"/></svg>Message on LinkedIn</a>
+  <a class="btn btn-secondary" href="https://github.com/ruslan-belov" target="_blank" rel="noopener noreferrer">GitHub · ruslan-belov</a>
+  <a class="btn btn-secondary" href="../">View portfolio</a>
+ </div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>Interactive SaaS &amp; AI Automation Case Study by Ruslan Belov · demo data only, no real customer information</span><span class="links"><a class="pill" href="../">Portfolio</a><a class="pill li" href="https://www.linkedin.com/in/ruslan-belov-376970420" target="_blank" rel="noopener noreferrer"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.5c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z"/></svg>LinkedIn</a><a class="pill" href="https://github.com/ruslan-belov" target="_blank" rel="noopener noreferrer">GitHub</a></span></div></footer>
+
+<script>
+(function(){
+"use strict";
+var S={
+ quote:{from:"Maya R. <maya@brightpath.example>",subject:"Quote request: landing page + booking form",body:"Hi, we run a small studio and need a new landing page with a booking form. Could you send a quote and timeline?",
+  intent:"sales_quote",priority:"high",confidence:0.94,crm:{contact:"Maya R.",company:"Brightpath Studio",lifecycle:"new_lead",owner:"sales"},route:"#sales-leads (Slack)",
+  draft:"Hi Maya,\n\nThanks for reaching out about a new landing page with a booking form. I can put together a working preview so you can see the direction before committing. Could you share any sites you like and your target launch date?\n\nBest regards"},
+ support:{from:"Daniel K. <daniel@northwind.example>",subject:"URGENT: checkout returns an error",body:"Our checkout has been failing since this morning and customers can't pay. Please help as soon as possible.",
+  intent:"support_urgent",priority:"critical",confidence:0.97,crm:{contact:"Daniel K.",company:"Northwind",lifecycle:"customer",owner:"support"},route:"#support-urgent (Slack) + Telegram on-call",
+  draft:"Hi Daniel,\n\nSorry for the trouble. I've flagged this as urgent and our team is looking at the checkout errors now. Could you send a screenshot of the error and roughly when it started? We'll update you as soon as we have a fix.\n\nBest regards"},
+ partner:{from:"Growth Team <hello@outreach.example>",subject:"Partnership opportunity for your agency",body:"We help agencies scale with outsourced link building. Open to a quick call next week?",
+  intent:"partnership_cold",priority:"low",confidence:0.89,crm:{contact:"Growth Team",company:"Unknown",lifecycle:"unqualified",owner:"none"},route:"Archive · weekly digest",
+  draft:"Hi,\n\nThanks for getting in touch. We're not looking for link-building services at the moment, but we'll keep your details on file.\n\nBest regards"}
+};
+var $=function(id){return document.getElementById(id)};
+var log=$("log"), runBtn=$("run"), timers=[], runId=0;
+var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+function scenario(){return document.querySelector('input[name="scenario"]:checked').value}
+function steps(){return {crm:$("st-crm").checked,draft:$("st-draft").checked,alert:$("st-alert").checked}}
+function showInbound(){var s=S[scenario()];$("in-from").textContent=s.from;$("in-subject").textContent=s.subject;$("in-body").textContent=s.body;
+ var n=["quote","support","partner"].indexOf(scenario())+1;$("scenario-group").parentNode.querySelector("small").textContent=n+" of 3";}
+function countSteps(){var st=steps();var c=1+(st.crm?1:0)+(st.draft?1:0)+(st.alert?1:0);$("steps-on").textContent=c+" of 4 on"}
+function setStatus(cls,txt){$("status").className="status "+cls;$("status-text").textContent=txt}
+function clearTimers(){timers.forEach(clearTimeout);timers=[]}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function addLog(t,step,msg,cls){var li=document.createElement("li");if(cls)li.className=cls;li.innerHTML='<span class="t">+'+t+' ms</span><span class="s">'+esc(step)+'</span><span class="m">'+msg+'</span>';log.appendChild(li)}
+function highlight(obj){var raw=JSON.stringify(obj,null,2),rx=/"(?:\\.|[^"\\])*"|-?\b\d+(?:\.\d+)?\b/g,out="",last=0,m;while((m=rx.exec(raw))){out+=esc(raw.slice(last,m.index));var tok=m[0],cls=tok[0]==='"'?(/^\s*:/.test(raw.slice(rx.lastIndex))?"key":"str"):"num";out+='<span class="'+cls+'">'+esc(tok)+'</span>';last=rx.lastIndex}return out+esc(raw.slice(last))}
+
+function reset(keepStatus){clearTimers();runId++;log.innerHTML='<li class="placeholder">Press “Run simulated trace” to execute the pipeline.</li>';$("json").textContent="Waiting for a trace…";$("draft").textContent="Waiting for a trace…";$("json-state").textContent="—";$("draft-state").textContent="—";$("sum-steps").textContent="0";$("sum-latency").textContent="0 ms";$("sum-route").textContent="—";runBtn.disabled=false;if(!keepStatus)setStatus("","idle")}
+
+function run(){
+ reset(true);
+ var id=runId, s=S[scenario()], st=steps();
+ log.innerHTML="";
+ setStatus("running","running");
+ runBtn.disabled=true;
+ var jitter=function(base){return base+Math.floor(Math.random()*60)};
+ var events=[], t=0, ran=1;
+ t+=12; events.push([t,"webhook",esc("inbound message received · "+s.from.replace(/.*<|>.*/g,"")),""]);
+ var c1=jitter(380); t+=c1;
+ events.push([t,"classify",'intent=<span class="json">'+s.intent+'</span> priority=<span class="json">'+s.priority+'</span> example confidence=<span class="json">'+s.confidence.toFixed(2)+'</span>',"ok"]);
+ var fields={intent:s.intent,priority:s.priority,confidence:s.confidence};
+ if(st.crm){ran++;var c2=jitter(210);t+=c2;events.push([t,"crm",'matched <span class="json">'+esc(s.crm.company)+'</span> · lifecycle=<span class="json">'+s.crm.lifecycle+'</span> · owner=<span class="json">'+s.crm.owner+'</span>',"ok"]);}
+ else{events.push([t,"crm","skipped · step disabled",'skip']);}
+ if(st.draft){ran++;var c3=jitter(640);t+=c3;events.push([t,"draft",'reply drafted ('+s.draft.split(/\s+/).length+' words) · awaiting human approval',"ok"]);}
+ else{events.push([t,"draft","skipped · step disabled","skip"]);}
+ var route;
+ if(st.alert){ran++;var c4=jitter(120);t+=c4;
+  if(s.priority==="low"){route="Archive · weekly digest";events.push([t,"escalate","priority low · would be filed in weekly digest","ok"]);}
+  else{route=s.route;events.push([t,"escalate",'simulated alert to <span class="json">'+esc(s.route)+'</span>',s.priority==="critical"?"warn":"ok"]);}
+ } else {events.push([t,"escalate","skipped · step disabled","skip"]);route="Manual review queue";}
+ t+=18; events.push([t,"done","pipeline complete · "+ran+" step"+(ran>1?"s":"")+" executed","ok"]);
+
+ var gap=reduce?0:420;
+ events.forEach(function(e,i){
+  timers.push(setTimeout(function(){
+   if(id!==runId)return;
+   addLog(e[0],e[1],e[2],e[3]);
+   if(e[1]==="crm"&&st.crm){fields.crm=s.crm;}
+   if(e[1]==="classify"||e[1]==="crm"){$("json").innerHTML=highlight(fields);$("json-state").textContent="partial";}
+   if(e[1]==="draft"){if(st.draft){$("draft").textContent=s.draft;$("draft-state").textContent="ready for review";}else{$("draft").textContent="Draft step disabled. Reply left for manual writing.";$("draft-state").textContent="skipped";}}
+   if(i===events.length-1){
+    if(!st.crm){fields.crm="skipped";}
+    $("json").innerHTML=highlight(fields);$("json-state").textContent="complete";
+    if(!st.draft){$("draft").textContent="Draft step disabled. Reply left for manual writing.";$("draft-state").textContent="skipped";}
+    $("sum-steps").textContent=String(ran);$("sum-latency").textContent=t+" ms";$("sum-route").textContent=route;
+    setStatus("done","simulated completion · "+t+" ms");runBtn.disabled=false;
+   }
+  }, gap*(i+1)));
+ });
+}
+document.querySelectorAll('input[name="scenario"]').forEach(function(el){el.addEventListener("change",function(){showInbound();reset()})});
+document.querySelectorAll('.step input[data-step]').forEach(function(el){el.addEventListener("change",function(){countSteps();reset()})});
+runBtn.addEventListener("click",run);
+$("reset").addEventListener("click",function(){reset()});
+showInbound();countSteps();
+
+/* ROI */
+var leads=$("leads"),minutes=$("minutes"),rate=$("rate");
+function fmt(n,d){return n.toLocaleString("en-US",{minimumFractionDigits:d,maximumFractionDigits:d})}
+function paint(el){var p=(el.value-el.min)/(el.max-el.min)*100;el.style.setProperty("--p",p+"%")}
+function roi(){
+ var L=+leads.value,M=+minutes.value,R=+rate.value;
+ var weeklyLeads=L*5;
+ var manual=weeklyLeads*M/60;
+ var saved=manual*0.7;
+ var month=saved*(22/5);
+ var cost=month*R;
+ $("leads-out").textContent=String(L);
+ $("minutes-out").textContent=M+" min";
+ $("rate-out").textContent="$"+R+"/h";
+ $("m-manual").innerHTML=fmt(manual,1)+"<small>h</small>";
+ $("m-manual-d").textContent=fmt(weeklyLeads,0)+" leads/week × "+M+" min";
+ $("m-week").innerHTML=fmt(saved,1)+"<small>h</small>";
+ $("m-month").innerHTML=fmt(month,1)+"<small>h</small>";
+ $("m-cost").textContent="$"+fmt(Math.round(cost),0);
+ $("m-cost-d").textContent="At $"+R+" per hour";
+ $("bar-manual").style.width="100%";
+ $("bar-auto").style.width="30%";
+ $("bar-manual-v").textContent=fmt(manual,1)+" h";
+ $("bar-auto-v").textContent=fmt(manual-saved,1)+" h";
+ [leads,minutes,rate].forEach(paint);
+}
+[leads,minutes,rate].forEach(function(el){el.addEventListener("input",roi)});
+roi();
+})();
+</script>
+</body>
+</html>
