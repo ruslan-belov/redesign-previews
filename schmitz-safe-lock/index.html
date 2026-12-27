@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Schmitz Safe &amp; Lock · Pompton Plains, NJ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#12110f;--panel:#1b1916;--ink:#f4efe6;--muted:#b7ad9e;--brass:#c6a15b;--line:#3a342c;--paper:#efe7d8}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Outfit,system-ui,sans-serif;font-weight:300;font-size:17px;line-height:1.65}
+img{max-width:100%;display:block}
+a{color:inherit}
+.concept{background:#0b0a09;color:#d9d0c2;font-size:12px;letter-spacing:.12em;text-transform:uppercase;padding:8px 22px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.concept a{color:var(--brass)}
+.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+header{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(18,17,15,.94);z-index:10}
+.navin{display:flex;align-items:center;justify-content:space-between;min-height:76px;gap:16px}
+.brand{text-decoration:none;font-family:"Cormorant Garamond",serif;font-size:26px;letter-spacing:.04em}
+.brand small{display:block;font-family:Outfit,sans-serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--brass);font-weight:500}
+nav.links{display:flex;gap:24px;align-items:center}
+nav.links a{text-decoration:none;font-size:14px;letter-spacing:.04em}
+.menu{display:none;background:transparent;color:var(--ink);border:1px solid var(--brass);width:44px;height:44px}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--brass);color:#1a160f;background:var(--brass);text-decoration:none;padding:12px 18px;font:500 14px/1 Outfit,sans-serif;letter-spacing:.04em;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink)}
+.hero{padding:48px 0 20px}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line)}
+.hero-copy{padding:56px 44px;display:flex;flex-direction:column;justify-content:center}
+.kicker{color:var(--brass);letter-spacing:.2em;text-transform:uppercase;font-size:12px;font-weight:500}
+h1,h2,h3{font-family:"Cormorant Garamond",serif;font-weight:500;margin:0;line-height:.95}
+h1{font-size:clamp(52px,7vw,92px);margin:16px 0 18px}
+h1 em{font-style:italic;color:var(--brass)}
+.lead{color:var(--muted);max-width:46ch}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.hero-photo{min-height:560px;position:relative}
+.hero-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.85) contrast(1.05)}
+.hero-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,17,15,.35),transparent 40%)}
+section{padding:78px 0}
+h2{font-size:clamp(40px,5vw,64px)}
+.services{display:grid;grid-template-columns:280px 1fr;border:1px solid var(--line);margin-top:28px}
+.svc-nav{border-right:1px solid var(--line);display:flex;flex-direction:column}
+.svc-nav button{background:transparent;color:var(--ink);border:0;border-bottom:1px solid var(--line);text-align:left;padding:22px 20px;font:500 18px Outfit,sans-serif;cursor:pointer}
+.svc-nav button[aria-selected="true"]{background:var(--panel);color:var(--brass);box-shadow:inset 3px 0 0 var(--brass)}
+.svc-body{padding:32px;display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center}
+.svc-body h3{font-size:42px;margin-bottom:10px}
+.svc-body ul{padding-left:18px;color:var(--muted)}
+.svc-body img{width:100%;height:320px;object-fit:cover;border:1px solid var(--line)}
+.makers{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:28px 0}
+.maker-row{display:flex;flex-wrap:wrap;gap:10px 22px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;font-size:13px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{border:1px solid var(--line);padding:26px;background:var(--panel)}
+.card h3{font-size:34px;margin-bottom:8px}
+.faq details{border-bottom:1px solid var(--line);padding:6px 0}
+.faq summary{cursor:pointer;font-family:"Cormorant Garamond",serif;font-size:28px;padding:12px 0;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.contact{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:stretch}
+.contact img{width:100%;height:100%;min-height:320px;object-fit:cover}
+.box{border:1px solid var(--line);padding:32px}
+.box p{color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:22px 0 36px;color:var(--muted);font-size:13px}
+@media (max-width:860px){
+  .hero-grid,.services,.svc-body,.two,.contact{grid-template-columns:1fr}
+  .hero-photo{min-height:340px}
+  .svc-nav{border-right:0;border-bottom:1px solid var(--line);flex-direction:row;overflow:auto}
+  .svc-nav button{border-bottom:0;border-right:1px solid var(--line);white-space:nowrap}
+  .menu{display:block}
+  nav.links{display:none;position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 20px 18px;flex-direction:column;align-items:flex-start}
+  nav.links.open{display:flex}
+  .hero-copy{padding:36px 22px}
+}
+</style>
+</head>
+<body>
+<div class="concept"><span>Schmitz Safe &amp; Lock, L.L.C. · Pompton Plains, NJ</span><span>Redesign concept by <a href="https://ruslan-belov.github.io/redesign-previews/">Ruslan Belov</a></span></div>
+<header>
+  <div class="wrap navin">
+    <a class="brand" href="#top">Schmitz Safe &amp; Lock<small>L.L.C. · Family business</small></a>
+    <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">☰</button>
+    <nav class="links" id="navLinks">
+      <a href="#services">Services</a>
+      <a href="#emergency">Emergency</a>
+      <a href="#contact">Contact</a>
+      <a class="btn" href="tel:9738394541">(973) 839-4541</a>
+    </nav>
+  </div>
+</header>
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <div class="kicker">Pompton Plains, New Jersey</div>
+        <h1>Locks, keys, and safes, <em>done properly.</em></h1>
+        <p class="lead">Residential and commercial locksmithing, master key and access systems, automotive keys, and new or used fire and burglary safes, with delivery and installation.</p>
+        <div class="actions">
+          <a class="btn" href="tel:9738394541">Call the shop</a>
+          <a class="btn ghost" href="#services">See what we do</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="img/vault.jpg" alt="Vault door photographed for Schmitz Safe and Lock" width="1600" height="1201">
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="kicker">What we can do for you</div>
+      <h2>Three kinds of work.</h2>
+      <div class="services">
+        <div class="svc-nav" role="tablist" aria-label="Services">
+          <button role="tab" aria-selected="true" data-k="locks">Locksmithing</button>
+          <button role="tab" aria-selected="false" data-k="safes">Safes</button>
+          <button role="tab" aria-selected="false" data-k="auto">Automotive keys</button>
+        </div>
+        <div class="svc-body" role="tabpanel" aria-live="polite">
+          <div>
+            <h3 id="sTitle">Locksmithing</h3>
+            <p id="sText"></p>
+            <ul id="sList"></ul>
+          </div>
+          <img id="sImg" src="img/medeco.jpg" alt="Medeco lock hardware" width="800" height="800">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="makers">
+    <div class="wrap">
+      <div class="kicker" style="margin-bottom:10px">Manufacturers named on the current site</div>
+      <div class="maker-row"><span>Adams Rite</span><span>Arrow</span><span>Baldwin</span><span>Emtek</span><span>Kwikset</span><span>LCN</span><span>Medeco</span><span>Norton</span><span>Schlage</span><span>Von Duprin</span><span>American Security</span><span>Gardall</span><span>Hollon</span><span>MegaSafe</span></div>
+    </div>
+  </div>
+
+  <section id="emergency">
+    <div class="wrap two">
+      <article class="card">
+        <div class="kicker">24 hour emergency</div>
+        <h3>After hours, call these numbers.</h3>
+        <p>The contact page lists two 24 hour emergency numbers:</p>
+        <p><a href="tel:9736004531">(973) 600-4531</a><br><a href="tel:9732227420">(973) 222-7420</a></p>
+      </article>
+      <article class="card">
+        <div class="kicker">Shop</div>
+        <h3>30 Evans Place</h3>
+        <p>Pompton Plains, New Jersey 07444<br>Telephone <a href="tel:9738394541">(973) 839-4541</a><br>Fax (973) 839-5131<br><a href="mailto:schmitzlock@gmail.com">schmitzlock@gmail.com</a></p>
+      </article>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <div class="wrap">
+      <h2>Before you call.</h2>
+      <details open><summary>Do you handle commercial access systems?</summary><p>Yes. Services include master key, electronic access, keyless entry, and restricted key systems for commercial, industrial, municipal, and private clients.</p></details>
+      <details><summary>Can you program transponder keys?</summary><p>Yes. Automotive, motorcycle, and boating key services are available, including transponder key programming.</p></details>
+      <details><summary>Do you deliver and install safes?</summary><p>Yes. New and used fire and burglary resistant safes are offered, and delivery and installation are provided.</p></details>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap contact">
+      <div class="box">
+        <div class="kicker">Visit or write</div>
+        <h2>Schmitz Safe &amp; Lock</h2>
+        <p>30 Evans Place, Pompton Plains, New Jersey 07444</p>
+        <p><a class="btn" href="mailto:schmitzlock@gmail.com">Email the shop</a></p>
+      </div>
+      <img src="img/keys.jpg" alt="A locksmith in front of a wall of keys at Schmitz Safe and Lock" width="450" height="800">
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">Redesign concept for Schmitz Safe &amp; Lock, L.L.C., prepared by Ruslan Belov. Not the live business website.</div></footer>
+<script>
+const data={
+  locks:{t:'Locksmithing',p:'Residential and commercial products from manufacturers including Adams Rite, Arrow, Baldwin, Emtek, Kwikset, LCN, Medeco, Norton, Schlage, and Von Duprin.',l:['Master key systems','Electronic access and keyless entry','Restricted key systems'],img:'img/medeco.jpg',alt:'Medeco lock hardware'},
+  safes:{t:'Safes',p:'From jewelry to firearms, money, or personal documents, the shop offers new and used fire and burglary resistant safes.',l:['American Security, Gardall, Hollon, MegaSafe','Fire and burglary resistant products','Delivery and installation'],img:'img/vault.jpg',alt:'Vault door'},
+  auto:{t:'Automotive keys',p:'Automotive, motorcycle, and boating key services are available, including transponder key programming.',l:['Car, motorcycle, and boat keys','Transponder programming','Call the shop to confirm your key type'],img:'img/keys.jpg',alt:'Locksmith in front of a wall of keys'}
+};
+document.querySelectorAll('.svc-nav button').forEach(btn=>btn.addEventListener('click',()=>{
+  document.querySelectorAll('.svc-nav button').forEach(b=>b.setAttribute('aria-selected', b===btn?'true':'false'));
+  const d=data[btn.dataset.k];
+  document.getElementById('sTitle').textContent=d.t;
+  document.getElementById('sText').textContent=d.p;
+  document.getElementById('sList').innerHTML=d.l.map(x=>'<li>'+x+'</li>').join('');
+  const img=document.getElementById('sImg'); img.src=d.img; img.alt=d.alt;
+}));
+document.querySelector('.svc-nav button').click();
+const menuBtn=document.getElementById('menuBtn');
+const nav=document.getElementById('navLinks');
+menuBtn.addEventListener('click',()=>{
+  const open=nav.classList.toggle('open');
+  menuBtn.setAttribute('aria-expanded', open?'true':'false');
+});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}));
+</script>
+</body>
+</html>

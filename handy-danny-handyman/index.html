@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Handy Danny Handyman Services · Mount Juliet, TN</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f7f4;--ink:#111;--muted:#4d4d49;--yellow:#f2c200;--line:#111;--card:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans",system-ui,sans-serif;font-size:16.5px;line-height:1.55}
+img{max-width:100%;display:block}
+a{color:inherit}
+.concept{background:var(--yellow);border-bottom:2px solid var(--ink);font-size:13px;font-weight:600;padding:8px 18px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.wrap{width:min(1160px,calc(100% - 36px));margin:auto}
+header{border-bottom:2px solid var(--ink);background:var(--bg);position:sticky;top:0;z-index:8}
+.navin{display:flex;align-items:center;justify-content:space-between;min-height:70px;gap:12px}
+.brand{text-decoration:none;font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:22px;letter-spacing:-.03em}
+nav.links{display:flex;gap:18px;align-items:center}
+nav.links a{text-decoration:none;font-weight:600;font-size:14px}
+.menu{display:none;border:2px solid var(--ink);background:#fff;width:44px;height:44px}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--ink);color:#fff;text-decoration:none;border:2px solid var(--ink);padding:12px 16px;font:700 14px/1 "Space Grotesk",sans-serif;cursor:pointer}
+.btn.yellow{background:var(--yellow);color:var(--ink)}
+.hero{border-bottom:2px solid var(--ink)}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr}
+.hero-copy{padding:54px 28px 48px 0;border-right:2px solid var(--ink)}
+.tag{display:inline-block;background:var(--yellow);border:2px solid var(--ink);padding:4px 8px;font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+h1,h2,h3{font-family:"Space Grotesk",sans-serif;margin:0;letter-spacing:-.04em;line-height:.95}
+h1{font-size:clamp(48px,7vw,92px);margin:16px 0}
+h2{font-size:clamp(36px,4.6vw,60px)}
+.lead{max-width:48ch;color:var(--muted);font-size:18px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.side{display:grid;grid-template-rows:1fr auto}
+.side img{width:100%;height:100%;object-fit:cover;min-height:280px}
+.hours{border-top:2px solid var(--ink);padding:16px 18px;font-weight:600}
+section{padding:64px 0;border-bottom:2px solid var(--ink)}
+.listhead{display:flex;justify-content:space-between;gap:16px;align-items:end;margin-bottom:18px}
+.checks{display:grid;grid-template-columns:repeat(3,1fr);border:2px solid var(--ink);background:#fff}
+.check{display:flex;gap:10px;align-items:flex-start;padding:14px;border-right:2px solid var(--ink);border-bottom:2px solid var(--ink);cursor:pointer;font-weight:500}
+.check input{margin-top:4px;width:18px;height:18px;accent-color:#111}
+.summary{margin-top:16px;border:2px solid var(--ink);background:var(--yellow);padding:16px 18px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+.summary b{font-family:"Space Grotesk",sans-serif;font-size:28px}
+.photos{display:grid;grid-template-columns:1.3fr .7fr .9fr;gap:0;border:2px solid var(--ink)}
+.photos figure{margin:0;border-right:2px solid var(--ink)}
+.photos figure:last-child{border-right:0}
+.photos img{width:100%;height:280px;object-fit:cover}
+.photos figcaption{padding:10px 12px;border-top:2px solid var(--ink);font-weight:600;font-size:14px}
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.areas span{border:2px solid var(--ink);padding:8px 10px;font-weight:600;background:#fff}
+.faq details{border:2px solid var(--ink);background:#fff;margin-bottom:8px;padding:0 14px}
+.faq summary{cursor:pointer;font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:20px;padding:12px 0}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:0;border:2px solid var(--ink)}
+.contact div{padding:24px}
+.contact div+div{border-left:2px solid var(--ink);background:var(--yellow)}
+footer{padding:20px 0 32px;font-size:13px}
+@media (max-width:860px){
+  .hero-grid,.contact,.photos{grid-template-columns:1fr}
+  .hero-copy{border-right:0;border-bottom:2px solid var(--ink);padding:36px 0}
+  .checks{grid-template-columns:1fr 1fr}
+  .photos figure{border-right:0;border-bottom:2px solid var(--ink)}
+  .contact div+div{border-left:0;border-top:2px solid var(--ink)}
+  .menu{display:block}
+  nav.links{display:none;position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:2px solid var(--ink);padding:12px 18px 16px;flex-direction:column;align-items:flex-start}
+  nav.links.open{display:flex}
+}
+@media (max-width:540px){.checks{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="concept"><span>Handy Danny Handyman Services · Mount Juliet, TN</span><span>Redesign concept by <a href="https://ruslan-belov.github.io/redesign-previews/">Ruslan Belov</a></span></div>
+<header>
+  <div class="wrap navin">
+    <a class="brand" href="#top">Handy Danny</a>
+    <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">☰</button>
+    <nav class="links" id="navLinks">
+      <a href="#list">Honey-do list</a>
+      <a href="#work">Work</a>
+      <a href="#areas">Areas</a>
+      <a class="btn yellow" href="tel:6152602705">Call or text</a>
+    </nav>
+  </div>
+</header>
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <div class="tag">Mount Juliet, Tennessee</div>
+        <h1>You name it, Danny can do it.</h1>
+        <p class="lead">A skilled handyman with over 10 years of experience in Mount Juliet. Quality service at a reasonable rate. Call or text between 10am and 6pm with a description of the work.</p>
+        <div class="actions">
+          <a class="btn" href="tel:6152602705">(615) 260-2705</a>
+          <a class="btn yellow" href="#list">Build a honey-do list</a>
+        </div>
+      </div>
+      <div class="side">
+        <img src="img/kitchen.jpg" alt="Kitchen project from Handy Danny's website" width="1071" height="800">
+        <div class="hours">Call or text 10am–6pm<br>handy.danny@live.com</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="list">
+    <div class="wrap">
+      <div class="listhead">
+        <div>
+          <h2>Got a honey-do list?</h2>
+          <p class="lead">Check what you need. The list is a note for your call or text, not a price.</p>
+        </div>
+      </div>
+      <div class="checks" id="checks">
+        <label class="check"><input type="checkbox" value="Drywall repair"> Drywall install, repair, patch</label>
+        <label class="check"><input type="checkbox" value="Painting"> Interior or exterior painting</label>
+        <label class="check"><input type="checkbox" value="Ceiling fan or fixture"> Ceiling fans, lights, outlets, switches</label>
+        <label class="check"><input type="checkbox" value="Faucet, toilet, or sink"> Faucets, toilets, sinks, disposals</label>
+        <label class="check"><input type="checkbox" value="Tile or flooring"> Tile, wood, or laminate flooring</label>
+        <label class="check"><input type="checkbox" value="Trim or moulding"> Trim, baseboard, crown moulding</label>
+        <label class="check"><input type="checkbox" value="TV mounting"> Mount a flat screen TV</label>
+        <label class="check"><input type="checkbox" value="Appliance install"> Washer, dryer, dishwasher, water heater</label>
+        <label class="check"><input type="checkbox" value="Gutters or pressure washing"> Gutters, deck, pressure washing</label>
+        <label class="check"><input type="checkbox" value="Junk removal"> Demolition or junk removal</label>
+        <label class="check"><input type="checkbox" value="Furniture assembly"> Assemble kit furniture or grills</label>
+        <label class="check"><input type="checkbox" value="Garage storage"> Garage shelving and organization</label>
+      </div>
+      <div class="summary" aria-live="polite">
+        <div><b id="count">0 items</b><div id="picked">Nothing checked yet.</div></div>
+        <a class="btn" id="sms" href="sms:6152602705">Text this list</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <h2>Jobs from the current site.</h2>
+      <div class="photos" style="margin-top:18px">
+        <figure><img src="img/kitchen.jpg" alt="Kitchen interior"><figcaption>Kitchen work</figcaption></figure>
+        <figure><img src="img/door.jpg" alt="Fitting a door frame"><figcaption>Door work</figcaption></figure>
+        <figure><img src="img/floor.jpg" alt="Laminate flooring stacked before installation"><figcaption>Flooring</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="areas">
+    <div class="wrap">
+      <h2>Where Danny works.</h2>
+      <div class="areas">
+        <span>Mount Juliet</span><span>Lebanon (East side)</span><span>Hermitage</span><span>Old Hickory</span><span>Donelson</span><span>Some East Nashville areas</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="wrap">
+      <h2>Quick answers.</h2>
+      <details open><summary>When can I call?</summary><p>Call or text between 10am and 6pm at (615) 260-2705, or email a description of the work.</p></details>
+      <details><summary>What kinds of jobs?</summary><p>Household repairs, drywall, painting, minor plumbing and electrical, tile and flooring, TV mounting, appliance installs, gutters, pressure washing, and more. The homepage says: you name it, Danny can do it.</p></details>
+      <details><summary>Is there a list of reviews?</summary><p>The current site points visitors to reviews and to the Facebook page for Handy Danny Handyman Services.</p></details>
+    </div>
+  </section>
+
+  <section id="contact" style="border-bottom:0">
+    <div class="wrap contact">
+      <div>
+        <h2>Call, text, or email.</h2>
+        <p>Send a description of the work you need done.</p>
+        <p><a class="btn" href="tel:6152602705">(615) 260-2705</a></p>
+      </div>
+      <div>
+        <h3 style="font-size:28px">Handy Danny</h3>
+        <p>Mount Juliet, Tennessee<br><a href="mailto:handy.danny@live.com">handy.danny@live.com</a></p>
+        <p>Quality service at a reasonable rate.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">Redesign concept for Handy Danny Handyman Services, prepared by Ruslan Belov. Not the live business website.</div></footer>
+<script>
+const boxes=[...document.querySelectorAll('#checks input')];
+function render(){
+  const picked=boxes.filter(b=>b.checked).map(b=>b.value);
+  document.getElementById('count').textContent=picked.length+(picked.length===1?' item':' items');
+  document.getElementById('picked').textContent=picked.length?picked.join(' · '):'Nothing checked yet.';
+  const body=picked.length?('Hi Danny, here is my honey-do list: '+picked.join(', ')+'.'):'Hi Danny, I have a honey-do list.';
+  document.getElementById('sms').href='sms:6152602705?body='+encodeURIComponent(body);
+}
+boxes.forEach(b=>b.addEventListener('change',render));
+render();
+const menuBtn=document.getElementById('menuBtn');
+const nav=document.getElementById('navLinks');
+menuBtn.addEventListener('click',()=>{
+  const open=nav.classList.toggle('open');
+  menuBtn.setAttribute('aria-expanded', open?'true':'false');
+});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}));
+</script>
+</body>
+</html>

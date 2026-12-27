@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Denning Well Drilling and Pump Systems · Idaho Falls, ID</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0e2433;--deep:#091820;--sand:#f4efe4;--paper:#fffdf8;--rust:#d4652f;--steel:#d5dde2;--muted:#5c6b73;--line:#d9d1c3}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--sand);color:var(--navy);font-family:Barlow,system-ui,sans-serif;font-size:17px;line-height:1.55}
+img{max-width:100%;display:block}
+a{color:inherit}
+.concept{background:var(--rust);color:#fff;font-size:13px;font-weight:600;padding:8px 20px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.concept a{color:#fff}
+.wrap{width:min(1180px,calc(100% - 40px));margin:auto}
+header{background:var(--navy);color:#fff}
+.navin{display:flex;align-items:center;justify-content:space-between;min-height:74px;gap:16px}
+.brand{text-decoration:none;font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:28px;letter-spacing:.04em;text-transform:uppercase;line-height:.9}
+.brand small{display:block;font-family:Barlow,sans-serif;font-size:12px;letter-spacing:.14em;font-weight:600;color:#f0b089}
+nav.links{display:flex;gap:22px;align-items:center}
+nav.links a{text-decoration:none;font-weight:600;font-size:15px}
+.menu{display:none;background:transparent;color:#fff;border:1px solid #fff;width:44px;height:44px}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--rust);color:#fff;text-decoration:none;border:0;padding:13px 18px;font:700 15px/1 Barlow,sans-serif;cursor:pointer;text-transform:uppercase;letter-spacing:.04em}
+.btn.light{background:#fff;color:var(--navy)}
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;min-height:620px}
+.hero-copy{padding:70px 36px 60px 0;display:flex;flex-direction:column;justify-content:center}
+.kicker{font-family:"Barlow Condensed",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#f0b089;font-weight:700;font-size:18px}
+h1,h2,h3{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.01em;line-height:.9;margin:0;font-weight:800}
+h1{font-size:clamp(58px,8vw,108px);margin:12px 0 18px}
+h2{font-size:clamp(42px,5.5vw,72px)}
+.lead{font-size:19px;max-width:46ch;color:#d5dee4}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.hero-photo{position:relative}
+.hero-photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.stamp{position:absolute;right:18px;bottom:18px;background:var(--rust);color:#fff;padding:14px 16px;font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;font-weight:800;font-size:28px;line-height:.9}
+.stamp span{display:block;font-family:Barlow,sans-serif;font-size:12px;letter-spacing:.08em;font-weight:600}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);background:var(--deep);color:#fff}
+.stats div{padding:20px;border-right:1px solid #1d3948}
+.stats b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:32px;text-transform:uppercase}
+.stats span{color:#c5d0d6;font-size:14px}
+section{padding:76px 0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+.card{background:var(--paper);border:1px solid var(--line);padding:0 0 20px}
+.card img{width:100%;height:210px;object-fit:cover}
+.card div{padding:18px 18px 0}
+.card h3{font-size:32px;margin-bottom:8px}
+.geo{background:var(--navy);color:#fff}
+.geo .lead{color:#d5dee4}
+.geo-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+.geo img{width:100%;height:420px;object-fit:cover}
+.calc{background:var(--paper);border:1px solid var(--line);padding:28px;margin-top:8px}
+.opts{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 18px}
+.opts button{border:1px solid var(--navy);background:#fff;padding:10px 14px;font:700 14px Barlow,sans-serif;cursor:pointer}
+.opts button[aria-pressed="true"]{background:var(--navy);color:#fff}
+.calc label{display:block;font-weight:700;margin-top:8px}
+input[type=range]{width:100%}
+.result{margin-top:16px;background:#f7efe4;border-left:5px solid var(--rust);padding:14px 16px}
+.result b{font-family:"Barlow Condensed",sans-serif;font-size:34px;text-transform:uppercase}
+.people{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.people article{background:var(--paper);border-top:5px solid var(--rust);padding:20px}
+.people h3{font-size:30px}
+.people ul{padding-left:18px}
+.history{display:grid;grid-template-columns:.9fr 1.1fr;gap:30px;align-items:center}
+.history img{width:100%;height:380px;object-fit:cover}
+footer{background:var(--deep);color:#d5dee4;padding:22px 0 34px;font-size:14px}
+@media (max-width:900px){
+  .hero-grid,.geo-grid,.history,.people{grid-template-columns:1fr}
+  .hero-copy{padding:40px 0 28px}
+  .hero-photo{min-height:320px}
+  .hero-photo img{position:relative}
+  .cards,.stats{grid-template-columns:1fr 1fr}
+  .menu{display:block}
+  nav.links{display:none;position:absolute;left:0;right:0;top:100%;background:var(--navy);padding:12px 20px 18px;flex-direction:column;align-items:flex-start;z-index:5}
+  header{position:relative}
+  nav.links.open{display:flex}
+}
+@media (max-width:560px){.cards,.stats{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="concept"><span>Denning Well Drilling and Pump Systems · Idaho Falls, ID</span><span>Redesign concept by <a href="https://ruslan-belov.github.io/redesign-previews/">Ruslan Belov</a></span></div>
+<header>
+  <div class="wrap navin">
+    <a class="brand" href="#top">Denning<small>Well Drilling and Pump Systems</small></a>
+    <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">☰</button>
+    <nav class="links" id="navLinks">
+      <a href="#services">Services</a>
+      <a href="#geo">Geothermal</a>
+      <a href="#quote">Quote</a>
+      <a href="#contact">Contact</a>
+      <a class="btn" href="tel:2085234600">(208) 523-4600</a>
+    </nav>
+  </div>
+</header>
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <div class="kicker">Idaho Falls, Idaho · Since 1962</div>
+        <h1>Wells, pumps, and geothermal.</h1>
+        <p class="lead">Denning Well Drilling was founded in 1962 by Duane Denning. Today the company drills wells, services pumps, and installs geothermal injection wells and vertical loop systems.</p>
+        <div class="actions">
+          <a class="btn" href="#quote">Plan a quote request</a>
+          <a class="btn light" href="tel:2085234600">Office (208) 523-4600</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="img/rig-mountain.jpg" alt="Denning drilling rig with mountains behind it" width="1067" height="800">
+        <div class="stamp">1962<span>Founded by Duane Denning</span></div>
+      </div>
+    </div>
+  </section>
+  <div class="stats">
+    <div><b>Wells</b><span>Drilling for homes and properties</span></div>
+    <div><b>Pumps</b><span>Install, service, constant pressure</span></div>
+    <div><b>Sand control</b><span>Screens, filters, and related products</span></div>
+    <div><b>Geothermal</b><span>Injection wells and vertical loops</span></div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="kicker">Pumps and service</div>
+      <h2>Service you can count on.</h2>
+      <p>The company says it only uses pumps that have been time-tested and proven in the field.</p>
+      <div class="cards">
+        <article class="card"><img src="img/rig-field.jpg" alt="Drilling rig in an open field"><div><h3>Well drilling</h3><p>New wells, with a quote form that asks for the physical address and GPS coordinates if you have them.</p></div></article>
+        <article class="card"><img src="img/rig-truck.jpg" alt="Denning service truck and rig"><div><h3>Pumps</h3><p>Constant pressure systems for small amounts of water used over long periods, plus professional installation.</p></div></article>
+        <article class="card"><img src="img/rig-crew.jpg" alt="Crew working around a drilling rig"><div><h3>Sand control</h3><p>Well screens, filters, and other products to help with problems associated with sand.</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="geo" id="geo">
+    <div class="wrap geo-grid">
+      <div>
+        <div class="kicker">Geothermal</div>
+        <h2>Heating and cooling from the ground.</h2>
+        <p class="lead">Denning has drilled injection wells for customers using the earth's stored energy to heat and cool their houses. Vertical loop systems are available where space is limited. Jody installed a geothermal heat pump in his own house, and his son Jed did the same.</p>
+      </div>
+      <img src="img/rig-sunset.jpg" alt="Drilling rig at sunset">
+    </div>
+  </section>
+
+  <section id="quote">
+    <div class="wrap">
+      <div class="kicker">Get a quote</div>
+      <h2>What should we know before you call?</h2>
+      <div class="calc">
+        <strong>Type of work</strong>
+        <div class="opts" id="opts">
+          <button data-k="well" aria-pressed="true">New well</button>
+          <button data-k="pump" aria-pressed="false">Pump system</button>
+          <button data-k="geo" aria-pressed="false">Geothermal</button>
+        </div>
+        <label for="depth">Approximate depth or scope: <span id="depthLabel">Not sure yet</span></label>
+        <input id="depth" type="range" min="1" max="3" value="1">
+        <div class="result" aria-live="polite">
+          <b id="rTitle">New well</b>
+          <p id="rText"></p>
+        </div>
+        <p><a class="btn" href="tel:2085234600">Call the office</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap history">
+      <img src="img/rig-crew.jpg" alt="Denning crew at a drilling site">
+      <div>
+        <div class="kicker">History</div>
+        <h2>A rig bought for $1,200.</h2>
+        <p>Jed Denning's history on the current site tells how Duane bought a repossessed rig for $1,200, repaired it at night while working days in an autobody shop, and drilled his first well in Ririe. Other drillers bet on whether he would last 30 or 60 days. The company dates to 1962.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="kicker">Contact</div>
+      <h2>Who to call.</h2>
+      <div class="people">
+        <article>
+          <h3>Office</h3>
+          <p>(208) 523-4600<br>4084 East 129 North, Idaho Falls, Idaho 83401<br>Box 460, Ucon, Idaho 83454<br><a href="mailto:denningdrilling@gmail.com">denningdrilling@gmail.com</a></p>
+        </article>
+        <article>
+          <h3>Wells</h3>
+          <ul>
+            <li>Jed Denning · 208-589-4602</li>
+            <li>Jody Denning · 208-589-4601</li>
+            <li>Justin Farmer · 208-201-4188</li>
+            <li>Jake Denning · 208-589-4050</li>
+            <li>Ryan Cook · 208-390-8287</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Pump work</h3>
+          <ul>
+            <li>Brandon Farmer · 208-521-9328</li>
+            <li>Rod Rockwood · 208-569-5954</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Quote details</h3>
+          <p>The current quote form asks for your name, the physical address of the well or pump system, phone, email, and comments or GPS coordinates.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">Redesign concept for Denning Well Drilling and Pump Systems, prepared by Ruslan Belov. Not the live business website.</div></footer>
+<script>
+const labels=['Not sure yet','A typical residential job','A deeper or larger system'];
+const copy={
+  well:{t:'New well',p:'Have the physical address ready, plus GPS coordinates if you can. Wells: Jed Denning 208-589-4602 or the office at (208) 523-4600.'},
+  pump:{t:'Pump system',p:'Mention if you need a constant pressure system or help with sand. Pump work: Brandon Farmer 208-521-9328 or Rod Rockwood 208-569-5954.'},
+  geo:{t:'Geothermal',p:'Say whether the site has room for injection wells or needs a vertical loop. The office can talk through cost savings and incentives.'}
+};
+let kind='well';
+function render(){
+  const n=+document.getElementById('depth').value;
+  document.getElementById('depthLabel').textContent=labels[n-1];
+  document.getElementById('rTitle').textContent=copy[kind].t;
+  document.getElementById('rText').textContent=copy[kind].p+' Scope noted: '+labels[n-1].toLowerCase()+'. This does not calculate a price.';
+}
+document.querySelectorAll('#opts button').forEach(b=>b.addEventListener('click',()=>{
+  kind=b.dataset.k;
+  document.querySelectorAll('#opts button').forEach(x=>x.setAttribute('aria-pressed', x===b?'true':'false'));
+  render();
+}));
+document.getElementById('depth').addEventListener('input',render);
+render();
+const menuBtn=document.getElementById('menuBtn');
+const nav=document.getElementById('navLinks');
+menuBtn.addEventListener('click',()=>{
+  const open=nav.classList.toggle('open');
+  menuBtn.setAttribute('aria-expanded', open?'true':'false');
+});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}));
+</script>
+</body>
+</html>
